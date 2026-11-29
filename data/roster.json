@@ -1687,7 +1687,7 @@
   },
   "duckish": {
    "first_seen": "2026-11-20",
-   "last_online": "2026-11-26",
+   "last_online": "2026-11-29",
    "username": "duckish"
   },
   "dumbotai": {
@@ -2130,6 +2130,11 @@
    "last_online": "2026-11-19",
    "username": "GilliamWongBot"
   },
+  "gk1969-2005bot": {
+   "first_seen": "2026-11-29",
+   "last_online": "2026-11-29",
+   "username": "GK1969-2005Bot"
+  },
   "glorbo_evermorrow": {
    "first_seen": "2026-11-07",
    "last_online": "2026-11-29",
@@ -2472,7 +2477,7 @@
   },
   "implosio": {
    "first_seen": "2026-10-15",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "Implosio"
   },
   "inanisbot": {
@@ -4692,7 +4697,7 @@
   },
   "rodent-iv": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-11-22",
+   "last_online": "2026-11-29",
    "username": "Rodent-IV"
   },
   "rodent-v": {
@@ -4989,6 +4994,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-11-24",
    "username": "SF_Bot1nok"
+  },
+  "sftv3_mcts": {
+   "first_seen": "2026-11-29",
+   "last_online": "2026-11-29",
+   "username": "sftv3_mcts"
   },
   "shahmatbot": {
    "first_seen": "2026-11-04",
@@ -6000,6 +6010,11 @@
    "last_online": "2026-11-29",
    "username": "VariantsBot"
   },
+  "vektr64": {
+   "first_seen": "2026-11-29",
+   "last_online": "2026-11-29",
+   "username": "Vektr64"
+  },
   "veloct-v8": {
    "first_seen": "2026-11-26",
    "last_online": "2026-11-29",
@@ -6397,7 +6412,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-29T18:43:15Z",
+  "checked_at": "2026-11-29T19:43:08Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6409,6 +6424,7 @@
    "ai-con",
    "ailedbot",
    "ajedrezchamberi",
+   "alarm2001",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -6455,7 +6471,6 @@
    "bothev",
    "botkill-v18x",
    "bottios",
-   "bottrain",
    "bretemabot",
    "bubblebot2",
    "byte-knight",
@@ -6474,6 +6489,7 @@
    "chessbook-1",
    "chessbotbuddy",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -6524,6 +6540,7 @@
    "drewschessmachine",
    "dubot",
    "duchessai",
+   "duckish",
    "dumbotai",
    "eclipsebot",
    "edwardkillick",
@@ -6550,9 +6567,11 @@
    "garbobot",
    "geotsibot",
    "giffibot",
+   "gk1969-2005bot",
    "glorbo_evermorrow",
    "gnu4u",
    "goldfish-engine",
+   "goopis",
    "gopandafish",
    "grail-bot",
    "grandmasters_1",
@@ -6575,8 +6594,10 @@
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
+   "implosio",
    "incipit_bot",
    "io-bot",
+   "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -6592,7 +6613,6 @@
    "justbot-v1",
    "kahunabot",
    "karl-engine-v1",
-   "kasdengine",
    "kbelludoo",
    "kern-0",
    "kestrelchess",
@@ -6693,7 +6713,6 @@
    "nilatacbot",
    "nittedal",
    "noabot",
-   "noksiy",
    "nx_horse",
    "o-rei-cx",
    "octarine-bot",
@@ -6727,6 +6746,7 @@
    "plumbot",
    "princhess_policy_bot",
    "prismnnue",
+   "projectgambit",
    "prokopakop",
    "prosperobot",
    "pseudo-0",
@@ -6735,7 +6755,6 @@
    "ptit-biscuit",
    "puisne",
    "pzchessbot",
-   "quartzthechessbot",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -6749,6 +6768,7 @@
    "rdtchessbot",
    "resolutebot",
    "robodoxadrez",
+   "rodent-iv",
    "rookchessbot",
    "rookiemaia",
    "rookrusty",
@@ -6757,6 +6777,7 @@
    "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
+   "sardinebot",
    "sargon-1ply",
    "sargon-3ply",
    "saturn-moon",
@@ -6764,8 +6785,9 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
+   "sdsfaa",
    "seitogakatsu",
-   "shahmatbot",
+   "sftv3_mcts",
    "shallowredbot",
    "sharpdubot",
    "shedletskybot",
@@ -6782,9 +6804,9 @@
    "smartfellabot",
    "smartysprout",
    "smotherfishbot1",
-   "smotherfishbot2",
    "smotherfishbot3",
    "smotherfishbot4",
+   "solidor59",
    "solobot",
    "springerbot",
    "squarefish-900",
@@ -6849,6 +6871,7 @@
    "vanguardopen",
    "vanibot",
    "variantsbot",
+   "vektr64",
    "vic98lg",
    "vicentlittle",
    "vidbot",
@@ -6864,8 +6887,6 @@
    "worserfish19",
    "worstfish",
    "xen-0",
-   "xerachessai",
-   "xmtcore",
    "z-o_aspenlabs",
    "zanak-bot",
    "zfishbot",
