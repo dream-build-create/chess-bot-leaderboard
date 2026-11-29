@@ -1147,7 +1147,7 @@
   },
   "chesstransformerbot": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "ChessTransformerBot"
   },
   "cheszter": {
@@ -1447,7 +1447,7 @@
   },
   "darkvoidreaper": {
    "first_seen": "2026-11-25",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "DarkVoidReaper"
   },
   "darwin-chess-bot": {
@@ -2367,7 +2367,7 @@
   },
   "humanbotrook": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "humanbotrook"
   },
   "humandial1000": {
@@ -2507,7 +2507,7 @@
   },
   "ironfang": {
    "first_seen": "2026-10-24",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "Ironfang"
   },
   "ironrooks": {
@@ -3712,7 +3712,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "Musashi-thebot"
   },
   "mutlubotbetaaccount": {
@@ -5720,6 +5720,11 @@
    "last_online": "2026-11-29",
    "username": "To299d"
   },
+  "tobyalterego": {
+   "first_seen": "2026-11-29",
+   "last_online": "2026-11-29",
+   "username": "TobyAlterEgo"
+  },
   "togaii": {
    "first_seen": "2026-10-03",
    "last_online": "2026-11-29",
@@ -5972,7 +5977,7 @@
   },
   "veloct-v8": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "VeloCT-V8"
   },
   "veloct_base": {
@@ -6367,7 +6372,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-29T06:43:10Z",
+  "checked_at": "2026-11-29T07:43:11Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6388,7 +6393,6 @@
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
-   "apexchess-bot",
    "aposeij",
    "approximationbot",
    "arasanx",
@@ -6427,7 +6431,7 @@
    "bubblebot2",
    "byte-knight",
    "c-t-r-l",
-   "caiporabot",
+   "caesarbot",
    "capabot",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -6447,7 +6451,7 @@
    "chessiverse_raak",
    "chessmindbot",
    "chessmode-go",
-   "chesstitanspro",
+   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -6475,6 +6479,7 @@
    "darkelectronbot",
    "darkonbot",
    "darkonweakbot",
+   "darkvoidreaper",
    "darwin-chess-bot",
    "davidsguterbot",
    "death1234567-hell",
@@ -6533,6 +6538,7 @@
    "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
+   "humanbotrook",
    "humandial1000",
    "hustler_1mb",
    "hustler_2mb",
@@ -6541,12 +6547,13 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
+   "io-bot",
    "ironbishop_bot",
+   "ironfang",
    "ironrooks",
    "iskelt-corax",
    "jangine",
    "jaxman_n",
-   "jester7777",
    "jibbby",
    "jimmy_inc3710",
    "jjugle",
@@ -6565,6 +6572,7 @@
    "kestrelstrike",
    "kira_ai_bot",
    "kirinchessbot",
+   "kittyenginev5",
    "knightstalker_uci",
    "kolmato",
    "kopyto_dev",
@@ -6592,7 +6600,6 @@
    "lilitbot",
    "little-0",
    "littlepatricia",
-   "littleply",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -6622,6 +6629,7 @@
    "matmoi",
    "maximaengine",
    "mayflyengine",
+   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -6640,9 +6648,11 @@
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrkibibyte",
+   "mrtonnerre",
    "mudskipperbot",
    "munzurbot2",
    "muonbot",
+   "musashi-thebot",
    "mutlubotbetaaccount",
    "mutusbot",
    "mychessjava",
@@ -6729,6 +6739,7 @@
    "rust-in-pieces-nnue",
    "rustyrival",
    "ryu-ishigori",
+   "saintengine",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -6757,7 +6768,6 @@
    "smotherfishbot3",
    "smotherfishbot4",
    "solobot",
-   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -6787,15 +6797,16 @@
    "tandavbot",
    "tempocore",
    "tente-v2",
+   "tente8x",
    "territorybot",
    "thechessblazer",
    "throrbjorn",
    "thunfisch-bot",
-   "tichonps5",
    "tigrament",
    "tikifish",
    "tilapiabot",
    "tinyairun",
+   "tobyalterego",
    "togaii",
    "tomahawkbot",
    "tonyengine",
@@ -6823,6 +6834,7 @@
    "vanguardopen",
    "vanibot",
    "variantsbot",
+   "veloct-v8",
    "vic98lg",
    "vicentlittle",
    "vidbot",
