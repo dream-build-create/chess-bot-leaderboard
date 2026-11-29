@@ -1157,7 +1157,7 @@
   },
   "chiral_ebt": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-11-27",
+   "last_online": "2026-11-29",
    "username": "chiral_ebt"
   },
   "chmod-bot": {
@@ -3695,6 +3695,11 @@
    "last_online": "2026-11-28",
    "username": "MunzurBOT2"
   },
+  "muonbot": {
+   "first_seen": "2026-11-29",
+   "last_online": "2026-11-29",
+   "username": "MuonBot"
+  },
   "muralwingsbot": {
    "first_seen": "2026-11-12",
    "last_online": "2026-11-19",
@@ -4452,7 +4457,7 @@
   },
   "queensgambot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "QueensGamBOT"
   },
   "quirkafleeg-pc": {
@@ -4687,7 +4692,7 @@
   },
   "rookchessbot": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "RookChessBot"
   },
   "rookiemaia": {
@@ -4792,7 +4797,7 @@
   },
   "saintengine": {
    "first_seen": "2026-11-21",
-   "last_online": "2026-11-26",
+   "last_online": "2026-11-29",
    "username": "SaintEngine"
   },
   "saisrankarthik_7": {
@@ -6347,7 +6352,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-29T01:43:10Z",
+  "checked_at": "2026-11-29T02:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6394,7 +6399,6 @@
    "blundermind-m3",
    "bobby_pcolla",
    "boberchessbot",
-   "bobettetheengine",
    "bongaclang",
    "boris-trapsky",
    "borkatower",
@@ -6430,6 +6434,7 @@
    "chesstitanspro",
    "cheszter",
    "chill4ce",
+   "chiral_ebt",
    "chuckmate_bot",
    "cinder-bot",
    "classical-leela",
@@ -6622,6 +6627,7 @@
    "mrkibibyte",
    "mrtonnerre",
    "mudskipperbot",
+   "muonbot",
    "mutlubotbetaaccount",
    "mutusbot",
    "mychessjava",
@@ -6661,8 +6667,10 @@
    "peachfruit",
    "pelanca",
    "peppermintpatty",
+   "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
+   "phoenix_engine",
    "pi0w",
    "picosargon",
    "piebot",
@@ -6683,6 +6691,7 @@
    "ptit-biscuit",
    "puisne",
    "pzchessbot",
+   "queensgambot",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -6697,13 +6706,16 @@
    "rdtchessbot",
    "renegadeengine",
    "resolutebot",
+   "rookchessbot",
    "rookiemaia",
    "rookrusty",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
+   "rustyrival",
    "ryu-ishigori",
+   "saintengine",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -6724,7 +6736,6 @@
    "slava20267",
    "sleepish",
    "sleepmindengine",
-   "slychessbot",
    "smartfellabot",
    "smartysprout",
    "smotherfishbot1",
