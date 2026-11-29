@@ -352,7 +352,7 @@
   },
   "atomicenginev1": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "AtomicEngineV1"
   },
   "attackerbotpython": {
@@ -387,7 +387,7 @@
   },
   "azchess-1": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "Azchess-1"
   },
   "azzbot": {
@@ -2365,6 +2365,11 @@
    "last_online": "2026-11-28",
    "username": "humanbotrook"
   },
+  "humandial1000": {
+   "first_seen": "2026-11-29",
+   "last_online": "2026-11-29",
+   "username": "HumanDial1000"
+  },
   "hummus-bot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-11-23",
@@ -2642,7 +2647,7 @@
   },
   "jongsungkim": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "JongsungKim"
   },
   "josefschessenginebot": {
@@ -3702,7 +3707,7 @@
   },
   "mutlubotbetaaccount": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "mutlubotbetaAccount"
   },
   "mutusbot": {
@@ -5712,7 +5717,7 @@
   },
   "tonyengine": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "TonyEngine"
   },
   "topasbot": {
@@ -5777,7 +5782,7 @@
   },
   "trrchessbot": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "TrrChessBot"
   },
   "truezero-bot": {
@@ -6342,7 +6347,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-29T00:43:09Z",
+  "checked_at": "2026-11-29T01:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6370,8 +6375,10 @@
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
+   "atomicenginev1",
    "axiom_bot",
    "azally",
+   "azchess-1",
    "baby_eubos",
    "belzedarian",
    "bernstein-2ply",
@@ -6401,7 +6408,6 @@
    "bubblebot2",
    "byte-knight",
    "c-t-r-l",
-   "caesarbot",
    "caiporabot",
    "capabot",
    "casanchess-nnue",
@@ -6506,6 +6512,7 @@
    "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
+   "humandial1000",
    "hustler_1mb",
    "hustler_2mb",
    "hustler_5mb",
@@ -6524,6 +6531,7 @@
    "jjugle",
    "joan_clone",
    "joey_chessengine",
+   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -6536,7 +6544,6 @@
    "kestrelstrike",
    "kira_ai_bot",
    "kirinchessbot",
-   "kittyenginev5",
    "knightstalker_uci",
    "kolmato",
    "kopyto_dev",
@@ -6615,6 +6622,7 @@
    "mrkibibyte",
    "mrtonnerre",
    "mudskipperbot",
+   "mutlubotbetaaccount",
    "mutusbot",
    "mychessjava",
    "nanozeroorg",
@@ -6653,10 +6661,8 @@
    "peachfruit",
    "pelanca",
    "peppermintpatty",
-   "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
-   "phoenix_engine",
    "pi0w",
    "picosargon",
    "piebot",
@@ -6697,7 +6703,6 @@
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
-   "rustyrival",
    "ryu-ishigori",
    "sargon-1ply",
    "sargon-3ply",
@@ -6714,7 +6719,6 @@
    "silasly",
    "sim3million",
    "simonericafonso",
-   "simple_chess_lab",
    "simpleeval",
    "slate-engine",
    "slava20267",
@@ -6764,24 +6768,23 @@
    "throrbjorn",
    "thunfisch-bot",
    "tigrament",
-   "tikifish",
    "tilapiabot",
    "tinyairun",
-   "to299d",
    "togaii",
    "tomahawkbot",
+   "tonyengine",
    "topasbot",
    "trainer-bot",
    "trenerhetman",
    "trinculobot",
    "troutbot",
+   "trrchessbot",
    "tucuengine",
    "turk_gambit",
    "turochamp-1ply",
    "turochamp-2ply",
    "twosillypandas",
    "ultrabrick",
-   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
