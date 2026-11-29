@@ -1467,7 +1467,7 @@
   },
   "death1234567-hell": {
    "first_seen": "2026-11-15",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "death1234567-hell"
   },
   "debzero": {
@@ -4010,6 +4010,11 @@
    "last_online": "2026-11-29",
    "username": "odonata-bot"
   },
+  "odysseybot": {
+   "first_seen": "2026-11-29",
+   "last_online": "2026-11-29",
+   "username": "OdysseyBot"
+  },
   "olifish": {
    "first_seen": "2026-10-24",
    "last_online": "2026-10-31",
@@ -4962,7 +4967,7 @@
   },
   "shahmatbot": {
    "first_seen": "2026-11-04",
-   "last_online": "2026-11-27",
+   "last_online": "2026-11-29",
    "username": "SHAHMATBOT"
   },
   "shallowredbot": {
@@ -5342,7 +5347,7 @@
   },
   "stockfish_bot2": {
    "first_seen": "2026-10-11",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-29",
    "username": "Stockfish_bot2"
   },
   "stockfishlowdepth": {
@@ -5664,6 +5669,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-11-29",
    "username": "thunfisch-bot"
+  },
+  "tichonps5": {
+   "first_seen": "2026-11-29",
+   "last_online": "2026-11-29",
+   "username": "Tichonps5"
   },
   "tidymazebot": {
    "first_seen": "2026-09-27",
@@ -6357,7 +6367,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-29T05:43:09Z",
+  "checked_at": "2026-11-29T06:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6378,6 +6388,7 @@
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
+   "apexchess-bot",
    "aposeij",
    "approximationbot",
    "arasanx",
@@ -6410,7 +6421,6 @@
    "bot_adario",
    "bothev",
    "botkill-v18x",
-   "botlankeshwara",
    "bottios",
    "bottrain",
    "bretemabot",
@@ -6467,6 +6477,7 @@
    "darkonweakbot",
    "darwin-chess-bot",
    "davidsguterbot",
+   "death1234567-hell",
    "debzero",
    "deepbecky",
    "deepsquare-ai",
@@ -6547,6 +6558,7 @@
    "jurdbird",
    "justbot-v1",
    "kahunabot",
+   "karl-engine-v1",
    "kbelludoo",
    "kern-0",
    "kestrelchess",
@@ -6572,6 +6584,7 @@
    "leelarookodds",
    "leelatroll",
    "leelonardo",
+   "legotechniccontrolpl",
    "lentuschess",
    "less_than_one",
    "levymaia",
@@ -6624,7 +6637,6 @@
    "mostlyhuman1900",
    "motor-0",
    "mr_sandbar",
-   "mrbeaubeauthebot",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrkibibyte",
@@ -6654,6 +6666,7 @@
    "o-rei-cx",
    "octarine-bot",
    "odonata-bot",
+   "odysseybot",
    "onechessbot",
    "onezenpanda",
    "overfitted",
@@ -6684,7 +6697,6 @@
    "polvo_engine",
    "princhess_policy_bot",
    "prismnnue",
-   "projectgambit",
    "prokopakop",
    "prosperobot",
    "pseudo-0",
@@ -6725,6 +6737,7 @@
    "scipio-bot",
    "sdsfaa",
    "seitogakatsu",
+   "shahmatbot",
    "shallowredbot",
    "sharpdubot",
    "shedletskybot",
@@ -6744,6 +6757,7 @@
    "smotherfishbot3",
    "smotherfishbot4",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -6753,6 +6767,7 @@
    "stockcotsfish",
    "stockdory",
    "stockfish19-bot888",
+   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
@@ -6772,12 +6787,13 @@
    "tandavbot",
    "tempocore",
    "tente-v2",
-   "tente8x",
    "territorybot",
    "thechessblazer",
    "throrbjorn",
    "thunfisch-bot",
+   "tichonps5",
    "tigrament",
+   "tikifish",
    "tilapiabot",
    "tinyairun",
    "togaii",
@@ -6814,7 +6830,6 @@
    "virutor",
    "vortex_bot",
    "vortexaurafarm",
-   "vyrchess",
    "vyvrael-chess",
    "waldemar-the-elf",
    "walpurti",
