@@ -652,12 +652,12 @@
   },
   "boris-trapsky": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "Boris-Trapsky"
   },
   "borkatower": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "BorkaTower"
   },
   "bot-kut": {
@@ -1082,7 +1082,7 @@
   },
   "chessgeniusbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "ChessGeniusBot"
   },
   "chessiverse_ethan": {
@@ -2125,6 +2125,11 @@
    "last_online": "2026-11-28",
    "username": "Ghidorah_X"
   },
+  "gianglmao": {
+   "first_seen": "2026-11-30",
+   "last_online": "2026-11-30",
+   "username": "gianglmao"
+  },
   "giffibot": {
    "first_seen": "2026-10-23",
    "last_online": "2026-11-30",
@@ -2822,7 +2827,7 @@
   },
   "kittyenginev5": {
    "first_seen": "2026-10-20",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "KittyEngineV5"
   },
   "kiwi_cube": {
@@ -5417,7 +5422,7 @@
   },
   "stocknafishpa": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "stocknafishpa"
   },
   "stockpapagei": {
@@ -5910,6 +5915,11 @@
    "last_online": "2026-11-30",
    "username": "TwoSillyPandas"
   },
+  "typhoonbot": {
+   "first_seen": "2026-11-30",
+   "last_online": "2026-11-30",
+   "username": "TyphoonBot"
+  },
   "uiagbot": {
    "first_seen": "2026-10-10",
    "last_online": "2026-11-26",
@@ -6127,7 +6137,7 @@
   },
   "vyrchess": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "vyrchess"
   },
   "vyvrael-chess": {
@@ -6367,7 +6377,7 @@
   },
   "zero-dot": {
    "first_seen": "2026-11-20",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "ZERO-DOT"
   },
   "zero3-now": {
@@ -6427,7 +6437,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-30T04:43:08Z",
+  "checked_at": "2026-11-30T05:43:08Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6472,6 +6482,8 @@
    "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
+   "boris-trapsky",
+   "borkatower",
    "bot5551",
    "bot64jaques",
    "bot_adario",
@@ -6482,6 +6494,7 @@
    "bubblebot2",
    "byte-knight",
    "bytefish",
+   "c-t-r-l",
    "capabot",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -6493,6 +6506,7 @@
    "chess_set_manager",
    "chessbook-1",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -6525,6 +6539,7 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "davidsguterbot",
@@ -6548,7 +6563,6 @@
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
-   "enyo_v2",
    "epimetheusbot",
    "erin_brain",
    "escacsgba_1",
@@ -6569,11 +6583,11 @@
    "garbobot",
    "georgii_ai",
    "geotsibot",
+   "gianglmao",
    "giffibot",
    "glorbo_evermorrow",
    "gnu4u",
    "goldfish-engine",
-   "goopis",
    "gopandafish",
    "grail-bot",
    "grandmasters_1",
@@ -6582,7 +6596,6 @@
    "gryndor",
    "guitarfish-engine",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -6622,13 +6635,13 @@
    "kestrelstrike",
    "kira_ai_bot",
    "kirinchessbot",
+   "kittyenginev5",
    "knightstalker_uci",
    "kolmato",
    "kulubot",
    "kurganuci",
    "kybot",
    "lamprook",
-   "lantern_bot",
    "laura-bot",
    "leelaalien",
    "leelaanyodds",
@@ -6677,7 +6690,6 @@
    "matmoi",
    "maximaengine",
    "mayflyengine",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -6798,7 +6810,6 @@
    "silasly",
    "sim3million",
    "simonericafonso",
-   "simple_chess_lab",
    "simpleeval",
    "slate-engine",
    "slava20267",
@@ -6823,6 +6834,7 @@
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
+   "stocknafishpa",
    "stockpapagei",
    "streamervschat",
    "stroberibot",
@@ -6859,6 +6871,7 @@
    "turochamp-1ply",
    "turochamp-2ply",
    "twosillypandas",
+   "typhoonbot",
    "ultrabrick",
    "unimark",
    "ursus_bot",
@@ -6880,6 +6893,7 @@
    "virutor",
    "vortex_bot",
    "vortexaurafarm",
+   "vyrchess",
    "vyvrael-chess",
    "waldemar-the-elf",
    "walpurti",
@@ -6889,6 +6903,7 @@
    "xen-0",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zero-dot",
    "zeval_bot",
    "zfishbot",
    "zion-bot"
