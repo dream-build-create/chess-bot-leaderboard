@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -112,7 +112,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -222,12 +222,12 @@
   },
   "anti-anti": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "anti-anti"
   },
   "anti-bot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "anti-bot"
   },
   "antibotv3-7": {
@@ -862,7 +862,7 @@
   },
   "caesarbot": {
    "first_seen": "2026-11-17",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "CAESARbot"
   },
   "caiporabot": {
@@ -957,7 +957,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -2835,6 +2835,11 @@
    "last_online": "2026-09-29",
    "username": "Kiwi_cube"
   },
+  "kiwibirdie": {
+   "first_seen": "2026-11-30",
+   "last_online": "2026-11-30",
+   "username": "kiwibirdie"
+  },
   "kiyengine": {
    "first_seen": "2026-09-29",
    "last_online": "2026-11-28",
@@ -3122,7 +3127,7 @@
   },
   "lili-ai": {
    "first_seen": "2026-10-22",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "Lili-ai"
   },
   "lilitbot": {
@@ -3959,6 +3964,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-11-30",
    "username": "NilatacBot"
+  },
+  "nilsfish": {
+   "first_seen": "2026-11-30",
+   "last_online": "2026-11-30",
+   "username": "NilsFish"
   },
   "nittedal": {
    "first_seen": "2026-09-27",
@@ -6437,8 +6447,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-30T09:43:10Z",
+  "checked_at": "2026-11-30T10:43:09Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
@@ -6446,7 +6457,7 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
-   "alarm2001",
+   "ajedrezchamberi",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -6455,6 +6466,8 @@
    "anak-bot",
    "angela_eng",
    "annie_archy",
+   "anti-anti",
+   "anti-bot",
    "antibotv3-7",
    "aposeij",
    "arasanx",
@@ -6492,11 +6505,13 @@
    "byte-knight",
    "bytefish",
    "c-t-r-l",
+   "caesarbot",
    "capabot",
    "casanchess-nnue",
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "cheng-4",
    "cheng-4-nn",
@@ -6545,7 +6560,6 @@
    "demen100ns-bot",
    "devchessplayer-bot",
    "devilfishbot",
-   "dfy-bot",
    "diogenes-bot",
    "disrespect_fish",
    "dravox",
@@ -6633,6 +6647,7 @@
    "kira_ai_bot",
    "kirinchessbot",
    "kittyenginev5",
+   "kiwibirdie",
    "klak_engine",
    "knightstalker_uci",
    "kolmato",
@@ -6658,6 +6673,7 @@
    "less_than_one",
    "levymaia",
    "likeawizard-bot",
+   "lili-ai",
    "lilitbot",
    "little-0",
    "littlepatricia",
@@ -6666,6 +6682,7 @@
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
+   "macbotitsmagic",
    "maia1",
    "maia3-79m_1000",
    "maia3-79m_1200",
@@ -6689,7 +6706,6 @@
    "mate1-bot",
    "matmoi",
    "maximaengine",
-   "mayflyengine",
    "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
@@ -6718,7 +6734,6 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "neetroc-bot",
    "neurosocute",
    "newengine2022",
    "nexastrat",
@@ -6728,6 +6743,7 @@
    "nichteliasbot",
    "nickdrohan",
    "nilatacbot",
+   "nilsfish",
    "nittedal",
    "noabot",
    "nx_horse",
@@ -6785,7 +6801,6 @@
    "ray-bot",
    "rdtchessbot",
    "resolutebot",
-   "robodoxadrez",
    "rookrusty",
    "rubyai",
    "rudim-bot",
@@ -6819,6 +6834,7 @@
    "smotherfishbot3",
    "smotherfishbot4",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -6890,10 +6906,10 @@
    "virutor",
    "vortex_bot",
    "vortexaurafarm",
-   "vyrchess",
    "vyvrael-chess",
    "waldemar-the-elf",
    "walpurti",
+   "wannalearnbot",
    "wedge_engine",
    "weiawaga",
    "worserfish19",
