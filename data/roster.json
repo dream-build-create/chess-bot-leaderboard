@@ -402,7 +402,7 @@
   },
   "ballin-bot": {
    "first_seen": "2026-10-19",
-   "last_online": "2026-11-21",
+   "last_online": "2026-11-30",
    "username": "Ballin-bot"
   },
   "bamsensbadchessbot": {
@@ -1787,7 +1787,7 @@
   },
   "entebot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-16",
+   "last_online": "2026-11-30",
    "username": "entebot"
   },
   "enyo_v1": {
@@ -2067,7 +2067,7 @@
   },
   "gaiachessengine": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "GaiaChessEngine"
   },
   "galaxy-stellar-bot": {
@@ -3147,7 +3147,7 @@
   },
   "liteofthenewyear": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-11-28",
+   "last_online": "2026-11-30",
    "username": "Liteofthenewyear"
   },
   "little-0": {
@@ -3569,6 +3569,11 @@
    "first_seen": "2026-11-01",
    "last_online": "2026-11-30",
    "username": "michaAmateurBot"
+  },
+  "mikec666": {
+   "first_seen": "2026-11-30",
+   "last_online": "2026-11-30",
+   "username": "mikec666"
   },
   "mikhail_mart_bot": {
    "first_seen": "2026-10-24",
@@ -5742,7 +5747,7 @@
   },
   "tichonps5": {
    "first_seen": "2026-11-29",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "Tichonps5"
   },
   "tidymazebot": {
@@ -6452,7 +6457,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-30T16:43:18Z",
+  "checked_at": "2026-11-30T17:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6482,6 +6487,7 @@
    "athena-chessbot",
    "axiom_bot",
    "azchess-1",
+   "ballin-bot",
    "belzedarian",
    "bernstein-2ply",
    "bernstein-4ply",
@@ -6492,7 +6498,6 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6500,9 +6505,11 @@
    "bobettetheengine",
    "bongaclang",
    "boris-trapsky",
+   "borkatower",
    "bot5551",
    "bot64jaques",
    "bot_adario",
+   "bothev",
    "botkill-v18x",
    "bottios",
    "bretemabot",
@@ -6516,7 +6523,6 @@
    "catriever",
    "chamberiajedrez",
    "charibot",
-   "chatgpt5_5",
    "cheng-4",
    "cheng-4-nn",
    "chess_set_manager",
@@ -6581,9 +6587,8 @@
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
+   "entebot",
    "enyo_v2",
-   "epimetheusbot",
-   "erin_brain",
    "escacsgba_1",
    "esperengine",
    "eubos",
@@ -6598,7 +6603,7 @@
    "fourcuriouspandas",
    "fschess-engine",
    "funfishbot",
-   "gambitonlybot",
+   "gaiachessengine",
    "garbobot",
    "geotsibot",
    "giffibot",
@@ -6629,6 +6634,7 @@
    "ilovecatgirl",
    "incipit_bot",
    "io-bot",
+   "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -6658,7 +6664,6 @@
    "kurganuci",
    "kybot",
    "lamprook",
-   "lantern_bot",
    "laura-bot",
    "leelaalien",
    "leelaanyodds",
@@ -6677,6 +6682,7 @@
    "likeawizard-bot",
    "lili-ai",
    "lilitbot",
+   "liteofthenewyear",
    "little-0",
    "littlepatricia",
    "louischess48-6k",
@@ -6713,6 +6719,7 @@
    "mega-noob-bot",
    "melsh_bot",
    "michaamateurbot",
+   "mikec666",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -6730,7 +6737,6 @@
    "mudskipperbot",
    "muonbot",
    "murbitgambit",
-   "musashi-thebot",
    "mutlubotbetaaccount",
    "mychessjava",
    "nanozeroorg",
@@ -6759,7 +6765,6 @@
    "pacu_bot",
    "pangubot",
    "panic-fish",
-   "parmenidesengine",
    "partner3615diago",
    "patriciabot",
    "patzerbot135",
@@ -6805,13 +6810,13 @@
    "ray-bot",
    "rdtchessbot",
    "resolutebot",
+   "rookiemaia",
    "rookrusty",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
-   "saherator",
    "sardinebot",
    "sargon-1ply",
    "sargon-3ply",
@@ -6819,6 +6824,7 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
+   "sdsfaa",
    "seitogakatsu",
    "sftv3_mcts",
    "shahmatbot",
@@ -6834,6 +6840,7 @@
    "slava20267",
    "sleepish",
    "sleepmindengine",
+   "smartfellabot",
    "smartysprout",
    "smotherfishbot1",
    "smotherfishbot2",
@@ -6850,7 +6857,6 @@
    "stickshark99",
    "stockcotsfish",
    "stockdory",
-   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
@@ -6875,6 +6881,7 @@
    "thechessblazer",
    "throrbjorn",
    "thunfisch-bot",
+   "tichonps5",
    "tigrament",
    "tilapiabot",
    "tinyairun",
@@ -6894,7 +6901,6 @@
    "turochamp-2ply",
    "twosillypandas",
    "ultrabrick",
-   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
