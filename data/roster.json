@@ -1582,7 +1582,7 @@
   },
   "dfy-bot": {
    "first_seen": "2026-10-18",
-   "last_online": "2026-11-21",
+   "last_online": "2026-11-30",
    "username": "Dfy-Bot"
   },
   "dgtrychess": {
@@ -5297,7 +5297,7 @@
   },
   "sparkchessengine": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "SparkchessEngine"
   },
   "sparkfish-hce": {
@@ -6207,7 +6207,7 @@
   },
   "wedge_engine": {
    "first_seen": "2026-10-22",
-   "last_online": "2026-11-27",
+   "last_online": "2026-11-30",
    "username": "wedge_engine"
   },
   "weeebot": {
@@ -6287,7 +6287,7 @@
   },
   "xerachessai": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "XeraChessAI"
   },
   "xewali": {
@@ -6437,7 +6437,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-30T07:43:17Z",
+  "checked_at": "2026-11-30T08:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6457,7 +6457,6 @@
    "annie_archy",
    "antibotv3-7",
    "aposeij",
-   "aqueval-chess",
    "arasanx",
    "arkiplayschess",
    "artidigm_research",
@@ -6500,9 +6499,9 @@
    "charibot",
    "cheng-4",
    "cheng-4-nn",
-   "chess_set_manager",
    "chessbook-1",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -6545,6 +6544,7 @@
    "demen100ns-bot",
    "devchessplayer-bot",
    "devilfishbot",
+   "dfy-bot",
    "diogenes-bot",
    "disrespect_fish",
    "dravox",
@@ -6564,7 +6564,6 @@
    "escacsgba_1",
    "esperengine",
    "eubos",
-   "extrapawncom",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -6579,7 +6578,6 @@
    "garbobot",
    "georgii_ai",
    "geotsibot",
-   "gianglmao",
    "giffibot",
    "glorbo_evermorrow",
    "gnu4u",
@@ -6607,7 +6605,6 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
-   "io-bot",
    "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
@@ -6821,6 +6818,7 @@
    "smotherfishbot3",
    "smotherfishbot4",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -6897,12 +6895,15 @@
    "vyvrael-chess",
    "waldemar-the-elf",
    "walpurti",
+   "wedge_engine",
    "weiawaga",
    "worserfish19",
    "worstfish",
    "xen-0",
+   "xerachessai",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zero-dot",
    "zeval_bot",
    "zion-bot"
   ]
