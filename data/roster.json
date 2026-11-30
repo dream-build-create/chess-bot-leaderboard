@@ -117,7 +117,7 @@
   },
   "alarm2001": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "Alarm2001"
   },
   "alehkine_cat": {
@@ -237,7 +237,7 @@
   },
   "antifishbot": {
    "first_seen": "2026-11-25",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "AntiFishBot"
   },
   "apexbot": {
@@ -1037,7 +1037,7 @@
   },
   "chess_set_manager": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "chess_set_manager"
   },
   "chessai4f": {
@@ -2507,7 +2507,7 @@
   },
   "io-bot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "io-bot"
   },
   "iran_f72": {
@@ -4160,6 +4160,11 @@
    "last_online": "2026-10-13",
    "username": "Papemaru_C_Chess"
   },
+  "parmenidesengine": {
+   "first_seen": "2026-11-30",
+   "last_online": "2026-11-30",
+   "username": "ParmenidesEngine"
+  },
   "parrottropik": {
    "first_seen": "2026-11-07",
    "last_online": "2026-11-10",
@@ -4497,7 +4502,7 @@
   },
   "queensgambot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "QueensGamBOT"
   },
   "quirkafleeg-pc": {
@@ -5387,7 +5392,7 @@
   },
   "stockfish19-bot888": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "Stockfish19-BOT888"
   },
   "stockfish_bot2": {
@@ -6422,7 +6427,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-30T01:43:10Z",
+  "checked_at": "2026-11-30T02:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6431,6 +6436,7 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "alarm2001",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -6440,8 +6446,8 @@
    "angela_eng",
    "annie_archy",
    "antibotv3-7",
+   "antifishbot",
    "aposeij",
-   "approximationbot",
    "aqueval-chess",
    "arasanx",
    "arkiplayschess",
@@ -6466,7 +6472,6 @@
    "blundermind-m3",
    "bobby_pcolla",
    "boberchessbot",
-   "bobettetheengine",
    "bongaclang",
    "bot5551",
    "bot64jaques",
@@ -6487,6 +6492,7 @@
    "charibot",
    "cheng-4",
    "cheng-4-nn",
+   "chess_set_manager",
    "chessbook-1",
    "chesschildren",
    "chessiverse_ethan",
@@ -6495,7 +6501,6 @@
    "chessiverse_raak",
    "chessmindbot",
    "chessmode-go",
-   "chesstango_bot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -6596,6 +6601,7 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
+   "io-bot",
    "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
@@ -6652,7 +6658,6 @@
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
-   "macbotitsmagic",
    "maia1",
    "maia3-79m_1000",
    "maia3-79m_1200",
@@ -6727,6 +6732,7 @@
    "pacu_bot",
    "pangubot",
    "panic-fish",
+   "parmenidesengine",
    "partner3615diago",
    "patriciabot",
    "patzerbot135",
@@ -6758,6 +6764,7 @@
    "ptit-biscuit",
    "puisne",
    "pzchessbot",
+   "queensgambot",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -6818,6 +6825,7 @@
    "stockconda",
    "stockcotsfish",
    "stockdory",
+   "stockfish19-bot888",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
@@ -6842,7 +6850,6 @@
    "throrbjorn",
    "thunfisch-bot",
    "tigrament",
-   "tikifish",
    "tilapiabot",
    "tinyairun",
    "tobyalterego",
@@ -6850,7 +6857,6 @@
    "tonyengine",
    "topasbot",
    "trainer-bot",
-   "traininggroundbot",
    "trenerhetman",
    "trinculobot",
    "troutbot",
@@ -6867,7 +6873,6 @@
    "usunfish-l1",
    "usunfish-l7",
    "utrain-chess-bot",
-   "utrons11",
    "uxugin-bot",
    "vanguardfr",
    "vanguardopen",
