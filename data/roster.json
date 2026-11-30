@@ -382,7 +382,7 @@
   },
   "azally": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "AZALLY"
   },
   "azchess-1": {
@@ -1650,6 +1650,11 @@
    "last_online": "2026-11-30",
    "username": "Drawfish-reborn"
   },
+  "dread-naught": {
+   "first_seen": "2026-11-30",
+   "last_online": "2026-11-30",
+   "username": "Dread-Naught"
+  },
   "drei_tage_bot": {
    "first_seen": "2026-11-27",
    "last_online": "2026-11-29",
@@ -2257,7 +2262,7 @@
   },
   "guitarfish-engine": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "guitarfish-engine"
   },
   "guofish": {
@@ -3722,12 +3727,12 @@
   },
   "munzurbot2": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "MunzurBOT2"
   },
   "muonbot": {
    "first_seen": "2026-11-29",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "MuonBot"
   },
   "muralwingsbot": {
@@ -5172,7 +5177,7 @@
   },
   "smartfellabot": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "SmartfellaBot"
   },
   "smartysprout": {
@@ -5202,7 +5207,7 @@
   },
   "smotherfishbot3": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "SmotherfishBot3"
   },
   "smotherfishbot4": {
@@ -5812,7 +5817,7 @@
   },
   "traininggroundbot": {
    "first_seen": "2026-11-04",
-   "last_online": "2026-11-04",
+   "last_online": "2026-11-30",
    "username": "TrainingGroundBOT"
   },
   "traitorsbot": {
@@ -5962,7 +5967,7 @@
   },
   "utrons11": {
    "first_seen": "2026-11-20",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "Utrons11"
   },
   "uundrstnd": {
@@ -6417,7 +6422,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-30T00:43:09Z",
+  "checked_at": "2026-11-30T01:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6444,6 +6449,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "azchess-1",
    "baby_eubos",
    "belzedarian",
@@ -6495,7 +6501,6 @@
    "chiral_ebt",
    "chmod-bot",
    "chronicgambler",
-   "chuckmate_bot",
    "cinder-bot",
    "classical-leela",
    "claude_bot",
@@ -6531,6 +6536,7 @@
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
+   "dread-naught",
    "drewschessmachine",
    "dubot",
    "duchessai",
@@ -6573,6 +6579,7 @@
    "graphene-64",
    "grindfish",
    "gryndor",
+   "guitarfish-engine",
    "halcyonbot",
    "hardrok",
    "homoludensbot",
@@ -6690,6 +6697,8 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
+   "muonbot",
    "mutlubotbetaaccount",
    "mychessjava",
    "nanozeroorg",
@@ -6793,9 +6802,11 @@
    "slava20267",
    "sleepish",
    "sleepmindengine",
+   "smartfellabot",
    "smartysprout",
    "smotherfishbot1",
    "smotherfishbot2",
+   "smotherfishbot3",
    "smotherfishbot4",
    "solobot",
    "springerbot",
@@ -6817,7 +6828,6 @@
    "stupidfishbotbydscs",
    "sunfish-engine",
    "sunfish-nnue-engine",
-   "sven_bot",
    "sxphia",
    "sybaibot",
    "sykorabot",
@@ -6840,6 +6850,7 @@
    "tonyengine",
    "topasbot",
    "trainer-bot",
+   "traininggroundbot",
    "trenerhetman",
    "trinculobot",
    "troutbot",
@@ -6849,7 +6860,6 @@
    "turochamp-2ply",
    "twosillypandas",
    "ultrabrick",
-   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
@@ -6857,6 +6867,7 @@
    "usunfish-l1",
    "usunfish-l7",
    "utrain-chess-bot",
+   "utrons11",
    "uxugin-bot",
    "vanguardfr",
    "vanguardopen",
