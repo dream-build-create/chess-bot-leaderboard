@@ -247,7 +247,7 @@
   },
   "apexchess-bot": {
    "first_seen": "2026-10-31",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "ApexChess-Bot"
   },
   "aposeij": {
@@ -1267,7 +1267,7 @@
   },
   "colossusbot": {
    "first_seen": "2026-09-30",
-   "last_online": "2026-11-21",
+   "last_online": "2026-11-30",
    "username": "ColossusBOT"
   },
   "compchess2": {
@@ -3022,7 +3022,7 @@
   },
   "leelamultiposs": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "LeelaMultiPoss"
   },
   "leelapieceodds": {
@@ -3562,7 +3562,7 @@
   },
   "miccoengine": {
    "first_seen": "2026-10-29",
-   "last_online": "2026-11-26",
+   "last_online": "2026-11-30",
    "username": "MiccoEngine"
   },
   "michaamateurbot": {
@@ -4727,7 +4727,7 @@
   },
   "rockingsuperstars": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-11-29",
+   "last_online": "2026-11-30",
    "username": "RockingSuperstars"
   },
   "rodent-iv": {
@@ -6452,7 +6452,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-11-30T12:43:11Z",
+  "checked_at": "2026-11-30T13:43:11Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6474,7 +6474,7 @@
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
-   "antifishbot",
+   "apexchess-bot",
    "aposeij",
    "arasanx",
    "arkiplayschess",
@@ -6493,11 +6493,11 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
    "boberchessbot",
+   "bobettetheengine",
    "bongaclang",
    "boris-trapsky",
    "bot5551",
@@ -6539,6 +6539,7 @@
    "clrsrc_lc0",
    "coda_bot",
    "colinbot",
+   "colossusbot",
    "confidencebuilder",
    "cookiebot711",
    "craftyuci",
@@ -6566,8 +6567,6 @@
    "diogenes-bot",
    "disrespect_fish",
    "dravox",
-   "drawfish-reborn",
-   "drewschessmachine",
    "dubot",
    "duchessai",
    "dumbotai",
@@ -6594,9 +6593,7 @@
    "fschess-engine",
    "funfishbot",
    "garbobot",
-   "georgii_ai",
    "geotsibot",
-   "gianglmao",
    "giffibot",
    "glorbo_evermorrow",
    "gnu4u",
@@ -6610,6 +6607,7 @@
    "gryndor",
    "guitarfish-engine",
    "halcyonbot",
+   "hardrok",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -6644,7 +6642,6 @@
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
-   "kasdengine",
    "kbelludoo",
    "kern-0",
    "kestrelchess",
@@ -6664,6 +6661,7 @@
    "leelaanyodds",
    "leelajester",
    "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -6709,10 +6707,10 @@
    "matmoi",
    "maximaengine",
    "maybyen",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "miccoengine",
    "michaamateurbot",
    "milanbot",
    "mimirbot",
@@ -6736,6 +6734,8 @@
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
+   "nebubot",
+   "neetroc-bot",
    "neryba",
    "neurosocute",
    "nexastrat",
@@ -6791,6 +6791,7 @@
    "pzchessbot",
    "quartzthechessbot",
    "queensgambot",
+   "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
@@ -6802,6 +6803,7 @@
    "ray-bot",
    "rdtchessbot",
    "resolutebot",
+   "rockingsuperstars",
    "rookrusty",
    "rubyai",
    "rudim-bot",
@@ -6868,7 +6870,6 @@
    "throrbjorn",
    "thunfisch-bot",
    "tigrament",
-   "tikifish",
    "tilapiabot",
    "tinyairun",
    "to299d",
