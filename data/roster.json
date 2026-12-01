@@ -2660,6 +2660,11 @@
    "last_online": "2026-11-28",
    "username": "Jinko-Chan"
   },
+  "jjchess_bot": {
+   "first_seen": "2026-12-01",
+   "last_online": "2026-12-01",
+   "username": "JJchess_bot"
+  },
   "jjugle": {
    "first_seen": "2026-11-07",
    "last_online": "2026-12-01",
@@ -3317,7 +3322,7 @@
   },
   "maia2200_10n": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-11",
+   "last_online": "2026-12-01",
    "username": "maia2200_10n"
   },
   "maia3-79m_1000": {
@@ -3397,12 +3402,12 @@
   },
   "maia9_10n": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-11",
+   "last_online": "2026-12-01",
    "username": "maia9_10n"
   },
   "maia9_30n": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-11",
+   "last_online": "2026-12-01",
    "username": "maia9_30n"
   },
   "maiaisworking": {
@@ -6517,7 +6522,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-01T21:43:12Z",
+  "checked_at": "2026-12-01T22:43:12Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6536,7 +6541,6 @@
    "annie_archy",
    "anti-anti",
    "anti-bot",
-   "antibotv3-7",
    "aposeij",
    "aqueval-chess",
    "arasanx",
@@ -6559,7 +6563,6 @@
    "bhaaibot",
    "bitbitbot",
    "bluemoonbot",
-   "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6587,14 +6590,12 @@
    "chessai4f",
    "chessbook-1",
    "chesschildren",
-   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
    "chessmode-go",
-   "chesstitanspro",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -6658,7 +6659,6 @@
    "fourcuriouspandas",
    "fschess-engine",
    "funfishbot",
-   "gaiachessengine",
    "gambitonlybot",
    "garbobot",
    "geotsibot",
@@ -6666,7 +6666,6 @@
    "glorbo_evermorrow",
    "gnu4u",
    "goldfish-engine",
-   "goopis",
    "gopandafish",
    "grail-bot",
    "grandmasters_1",
@@ -6695,6 +6694,7 @@
    "jangine",
    "jaxman_n",
    "jibbby",
+   "jjchess_bot",
    "jjugle",
    "joan_clone",
    "joey_chessengine",
@@ -6742,6 +6742,7 @@
    "luminexbot",
    "lynx_bot",
    "maia1",
+   "maia2200_10n",
    "maia3-79m_1000",
    "maia3-79m_1200",
    "maia3-79m_1400",
@@ -6757,6 +6758,8 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
+   "maia9_10n",
+   "maia9_30n",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -6818,7 +6821,6 @@
    "patriciabot",
    "patzerbot135",
    "pawn_git",
-   "pawnopenings",
    "pawnrobot",
    "peacemaker-0_0",
    "peachfruit",
@@ -6833,6 +6835,7 @@
    "piglet_engine",
    "plumboi",
    "plumbot",
+   "polvo_engine",
    "princhess_policy_bot",
    "prismnnue",
    "prokopakop",
@@ -6864,7 +6867,6 @@
    "rust-in-pieces-nnue",
    "rustyrival",
    "ryu-ishigori",
-   "saherator",
    "sargon-1ply",
    "sargon-3ply",
    "saturn-moon",
@@ -6881,6 +6883,7 @@
    "shrevenbot",
    "silasly",
    "sim3million",
+   "simpleeval",
    "slate-engine",
    "sleepish",
    "sleepmindengine",
@@ -6900,7 +6903,6 @@
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
-   "stocknafishpa",
    "stockpapagei",
    "stroberibot",
    "stronggoliath",
@@ -6939,6 +6941,7 @@
    "turochamp-2ply",
    "twosillypandas",
    "ultrabrick",
+   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
@@ -6969,7 +6972,6 @@
    "xen-0",
    "z-o_aspenlabs",
    "zanak-bot",
-   "zfishbot",
    "zion-bot"
   ]
  },
