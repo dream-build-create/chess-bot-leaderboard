@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-01",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -612,7 +612,7 @@
   },
   "blunder-engine": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-01",
    "username": "Blunder-Engine"
   },
   "blundermind-01": {
@@ -2082,7 +2082,7 @@
   },
   "galaxy-stellar-bot": {
    "first_seen": "2026-10-22",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-01",
    "username": "Galaxy-Stellar-Bot"
   },
   "gam3play3r-bot": {
@@ -2172,7 +2172,7 @@
   },
   "goats-of-bots": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-01",
    "username": "Goats-Of-Bots"
   },
   "goblinajedrezai": {
@@ -2682,7 +2682,7 @@
   },
   "jongsungkim": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-01",
    "username": "JongsungKim"
   },
   "josefschessenginebot": {
@@ -3032,7 +3032,7 @@
   },
   "leelamultiposs": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-01",
    "username": "LeelaMultiPoss"
   },
   "leelapieceodds": {
@@ -3582,7 +3582,7 @@
   },
   "mikec666": {
    "first_seen": "2026-11-30",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-01",
    "username": "mikec666"
   },
   "mikhail_mart_bot": {
@@ -4342,22 +4342,22 @@
   },
   "pirates1": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-01",
    "username": "pirates1"
   },
   "pirates2": {
    "first_seen": "2026-09-30",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-01",
    "username": "Pirates2"
   },
   "piratesrust": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-01",
    "username": "PiratesRust"
   },
   "piratesrustv2": {
    "first_seen": "2026-11-13",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-01",
    "username": "PiratesRustV2"
   },
   "pixiegaming": {
@@ -4872,7 +4872,7 @@
   },
   "sacrifice-engine": {
    "first_seen": "2026-11-13",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-01",
    "username": "Sacrifice-Engine"
   },
   "safila": {
@@ -6370,6 +6370,11 @@
    "last_online": "2026-10-28",
    "username": "ykret"
   },
+  "yourfishbot": {
+   "first_seen": "2026-12-01",
+   "last_online": "2026-12-01",
+   "username": "YourFishBot"
+  },
   "yow-experimental": {
    "first_seen": "2026-11-12",
    "last_online": "2026-11-26",
@@ -6487,8 +6492,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-01T09:43:11Z",
+  "checked_at": "2026-12-01T10:43:10Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
@@ -6529,6 +6535,7 @@
    "bluemoonbot",
    "blujay-bot",
    "blundeel67",
+   "blunder-engine",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6628,17 +6635,18 @@
    "fourcuriouspandas",
    "fschess-engine",
    "funfishbot",
+   "galaxy-stellar-bot",
    "garbobot",
    "geotsibot",
    "giffibot",
    "glorbo_evermorrow",
    "gnu4u",
+   "goats-of-bots",
    "goldfish-engine",
    "goopis",
    "gopandafish",
    "grail-bot",
    "grandmasters_1",
-   "graphene-64",
    "grindfish",
    "gryndor",
    "halcyonbot",
@@ -6661,11 +6669,11 @@
    "iskelt-corax",
    "jangine",
    "jaxman_n",
-   "jester7777",
    "jibbby",
    "jjugle",
    "joan_clone",
    "joey_chessengine",
+   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -6690,6 +6698,7 @@
    "leelaanyodds",
    "leelajester",
    "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -6732,12 +6741,13 @@
    "mate1-bot",
    "matmoi",
    "maximaengine",
-   "maybyen",
    "mayflyengine",
+   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
    "michaamateurbot",
+   "mikec666",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -6762,6 +6772,7 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "neryba",
    "neurosocute",
    "nexastrat",
    "next_uzbek",
@@ -6804,6 +6815,10 @@
    "piebot",
    "pierreai",
    "piglet_engine",
+   "pirates1",
+   "pirates2",
+   "piratesrust",
+   "piratesrustv2",
    "plumboi",
    "plumbot",
    "polvo_engine",
@@ -6838,8 +6853,8 @@
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
-   "rustyrival",
    "ryu-ishigori",
+   "sacrifice-engine",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -6864,6 +6879,7 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -6941,9 +6957,9 @@
    "worserfish19",
    "worstfish",
    "xen-0",
+   "yourfishbot",
    "z-o_aspenlabs",
    "zanak-bot",
-   "zero-dot",
    "zion-bot"
   ]
  },
