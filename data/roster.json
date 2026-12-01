@@ -302,7 +302,7 @@
   },
   "arroccobot": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-11-27",
+   "last_online": "2026-12-01",
    "username": "ArroccoBot"
   },
   "arthurai": {
@@ -2277,7 +2277,7 @@
   },
   "guitarfish-engine": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-01",
    "username": "guitarfish-engine"
   },
   "guofish": {
@@ -2992,7 +2992,7 @@
   },
   "ldzcj671": {
    "first_seen": "2026-11-17",
-   "last_online": "2026-11-20",
+   "last_online": "2026-12-01",
    "username": "LDZCJ671"
   },
   "learning32": {
@@ -3570,6 +3570,11 @@
    "last_online": "2026-10-16",
    "username": "mere_papa_ji_bot"
   },
+  "mia404": {
+   "first_seen": "2026-12-01",
+   "last_online": "2026-12-01",
+   "username": "Mia404"
+  },
   "miccoengine": {
    "first_seen": "2026-10-29",
    "last_online": "2026-11-30",
@@ -3579,6 +3584,11 @@
    "first_seen": "2026-11-01",
    "last_online": "2026-12-01",
    "username": "michaAmateurBot"
+  },
+  "micro-engine": {
+   "first_seen": "2026-12-01",
+   "last_online": "2026-12-01",
+   "username": "MICRO-ENGINE"
   },
   "mikec666": {
    "first_seen": "2026-11-30",
@@ -6497,7 +6507,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-01T12:43:10Z",
+  "checked_at": "2026-12-01T13:43:11Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6507,7 +6517,6 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
-   "alarm2001",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -6523,12 +6532,12 @@
    "aqueval-chess",
    "arasanx",
    "arkiplayschess",
+   "arroccobot",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
    "azally",
-   "azchess-1",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -6542,7 +6551,6 @@
    "bluemoonbot",
    "blujay-bot",
    "blundeel67",
-   "blunder-engine",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6569,7 +6577,6 @@
    "cheng-4",
    "cheng-4-nn",
    "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
    "chesschildren",
    "chessiverse_ethan",
@@ -6643,13 +6650,11 @@
    "fourcuriouspandas",
    "fschess-engine",
    "funfishbot",
-   "galaxy-stellar-bot",
    "garbobot",
    "geotsibot",
    "giffibot",
    "glorbo_evermorrow",
    "gnu4u",
-   "goats-of-bots",
    "goldfish-engine",
    "goopis",
    "gopandafish",
@@ -6657,7 +6662,9 @@
    "grandmasters_1",
    "grindfish",
    "gryndor",
+   "guitarfish-engine",
    "halcyonbot",
+   "hardrok",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -6671,7 +6678,6 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
-   "io-bot",
    "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
@@ -6702,6 +6708,7 @@
    "kybot",
    "lamprook",
    "laura-bot",
+   "ldzcj671",
    "leelaalien",
    "leelaanyodds",
    "leelajester",
@@ -6722,7 +6729,6 @@
    "littlepatricia",
    "littleply",
    "louischess48-6k",
-   "ltlatigobot",
    "lukebot",
    "luminexbot",
    "lynx_bot",
@@ -6754,7 +6760,9 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "mia404",
    "michaamateurbot",
+   "micro-engine",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -6820,10 +6828,6 @@
    "piebot",
    "pierreai",
    "piglet_engine",
-   "pirates1",
-   "pirates2",
-   "piratesrust",
-   "piratesrustv2",
    "plumboi",
    "plumbot",
    "polvo_engine",
@@ -6852,14 +6856,12 @@
    "rdtchessbot",
    "resolutebot",
    "rookchessbot",
-   "rookiemaia",
    "rookrusty",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
-   "sacrifice-engine",
    "saherator",
    "sargon-1ply",
    "sargon-3ply",
@@ -6907,6 +6909,7 @@
    "sybaibot",
    "sykorabot",
    "tallikebot",
+   "tallikebotv2",
    "tandavbot",
    "tempocore",
    "tente-v2",
@@ -6946,6 +6949,7 @@
    "vanibot",
    "variantsbot",
    "vektr64",
+   "veloct-v8",
    "vic98lg",
    "vicentlittle",
    "vidbot",
@@ -6964,7 +6968,6 @@
    "yourfishbot",
    "z-o_aspenlabs",
    "zanak-bot",
-   "zero-dot",
    "zion-bot"
   ]
  },
