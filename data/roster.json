@@ -617,7 +617,7 @@
   },
   "blunder-engine": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "Blunder-Engine"
   },
   "blundermind-01": {
@@ -887,7 +887,7 @@
   },
   "caissa-x": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "caissa-x"
   },
   "calciumengine": {
@@ -2102,7 +2102,7 @@
   },
   "galaxy-stellar-bot": {
    "first_seen": "2026-10-22",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "Galaxy-Stellar-Bot"
   },
   "gam3play3r-bot": {
@@ -2192,7 +2192,7 @@
   },
   "goats-of-bots": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "Goats-Of-Bots"
   },
   "goblinajedrezai": {
@@ -2572,7 +2572,7 @@
   },
   "is_boss": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-24",
+   "last_online": "2026-12-02",
    "username": "is_BOSS"
   },
   "iskelt-corax": {
@@ -4290,6 +4290,11 @@
    "last_online": "2026-12-02",
    "username": "pawn_git"
   },
+  "pawnocchio_bot": {
+   "first_seen": "2026-12-02",
+   "last_online": "2026-12-02",
+   "username": "pawnocchio_bot"
+  },
   "pawnopenings": {
    "first_seen": "2026-11-05",
    "last_online": "2026-12-02",
@@ -4397,22 +4402,22 @@
   },
   "pirates1": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "pirates1"
   },
   "pirates2": {
    "first_seen": "2026-09-30",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "Pirates2"
   },
   "piratesrust": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "PiratesRust"
   },
   "piratesrustv2": {
    "first_seen": "2026-11-13",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "PiratesRustV2"
   },
   "pixiegaming": {
@@ -4932,7 +4937,7 @@
   },
   "sacrifice-engine": {
    "first_seen": "2026-11-13",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "Sacrifice-Engine"
   },
   "safila": {
@@ -5507,7 +5512,7 @@
   },
   "stockfish_bot2": {
    "first_seen": "2026-10-11",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "Stockfish_bot2"
   },
   "stockfishlowdepth": {
@@ -6567,7 +6572,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-02T14:43:19Z",
+  "checked_at": "2026-12-02T15:43:23Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6581,6 +6586,7 @@
    "alexandrya",
    "aliceshiro",
    "alieknek",
+   "alliethechessbot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -6608,6 +6614,7 @@
    "bhaaibot",
    "bluemoonbot",
    "blujay-bot",
+   "blunder-engine",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6617,7 +6624,6 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
-   "bothev",
    "botkill-v18x",
    "bottrain",
    "bretemabot",
@@ -6625,6 +6631,7 @@
    "byte-knight",
    "bytefish",
    "ca4e",
+   "caissa-x",
    "capabot",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -6648,7 +6655,7 @@
    "cinder-bot",
    "classical-leela",
    "claude_bot",
-   "clever-girl2",
+   "claudyengine",
    "cloudia-chess",
    "clrsrc_lc0",
    "coda_bot",
@@ -6704,11 +6711,14 @@
    "fschess-engine",
    "funfishbot",
    "gaiachessengine",
+   "galaxy-stellar-bot",
+   "gambitonlybot",
    "garbobot",
    "geotsibot",
    "giffibot",
    "glorbo_evermorrow",
    "gnu4u",
+   "goats-of-bots",
    "goldfish-engine",
    "goopis",
    "gopandafish",
@@ -6729,10 +6739,10 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
-   "intermediateplay2026",
    "io-bot",
    "ironbishop_bot",
    "ironrooks",
+   "is_boss",
    "iskelt-corax",
    "jangine",
    "jaxman_n",
@@ -6748,12 +6758,10 @@
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
-   "kasdengine",
    "kbelludoo",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
-   "khurai-chess-robot",
    "kittyenginev5",
    "knightstalker_uci",
    "kolmato",
@@ -6764,6 +6772,8 @@
    "laura-bot",
    "ldzcj671",
    "leelaalien",
+   "leelaanyodds",
+   "leelajester",
    "leelaknightodds",
    "leelapieceodds",
    "leelaqueenforknight",
@@ -6851,7 +6861,6 @@
    "nnueandthevoices",
    "noabot",
    "notropis",
-   "nowboy-chess-robot",
    "nx_horse",
    "o-rei-cx",
    "octarine-bot",
@@ -6870,6 +6879,7 @@
    "patriciabot",
    "patzerbot135",
    "pawn_git",
+   "pawnocchio_bot",
    "pawnopenings",
    "pawnrobot",
    "peacemaker-0_0",
@@ -6883,6 +6893,10 @@
    "piebot",
    "pierreai",
    "piglet_engine",
+   "pirates1",
+   "pirates2",
+   "piratesrust",
+   "piratesrustv2",
    "plumboi",
    "plumbot",
    "ponderbot",
@@ -6897,7 +6911,6 @@
    "puisne",
    "pzchessbot",
    "quartzthechessbot",
-   "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
@@ -6910,8 +6923,6 @@
    "ray-bot",
    "rdtchessbot",
    "resolutebot",
-   "rockingsuperstars",
-   "ronaldo-chess-robot",
    "rookchessbot",
    "rookiemaia",
    "rookrusty",
@@ -6920,6 +6931,7 @@
    "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
+   "sacrifice-engine",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -6935,6 +6947,7 @@
    "shedletskybot",
    "silasly",
    "sim3million",
+   "simple_chess_lab",
    "simpleeval",
    "slate-engine",
    "sleepish",
@@ -6948,6 +6961,7 @@
    "stickshark99",
    "stockcotsfish",
    "stockdory",
+   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
