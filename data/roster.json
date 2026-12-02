@@ -117,7 +117,7 @@
   },
   "alarm2001": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "Alarm2001"
   },
   "alehkine_cat": {
@@ -1047,7 +1047,7 @@
   },
   "chessai4f": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "ChessAI4F"
   },
   "chessatronbot": {
@@ -1667,7 +1667,7 @@
   },
   "drewschessmachine": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-02",
    "username": "DrewsChessMachine"
   },
   "drlemonzzbot": {
@@ -2277,7 +2277,7 @@
   },
   "guitarfish-engine": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "guitarfish-engine"
   },
   "guofish": {
@@ -4577,12 +4577,12 @@
   },
   "queensgambot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "QueensGamBOT"
   },
   "quirkafleeg-pc": {
    "first_seen": "2026-11-03",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "Quirkafleeg-PC"
   },
   "quirkafleeg-zx48k": {
@@ -5497,7 +5497,7 @@
   },
   "stocknafishpa": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "stocknafishpa"
   },
   "stockpapagei": {
@@ -6252,7 +6252,7 @@
   },
   "walpurti": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-02",
    "username": "walpurti"
   },
   "wannalearnbot": {
@@ -6527,7 +6527,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-02T01:43:09Z",
+  "checked_at": "2026-12-02T02:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6536,6 +6536,7 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "alarm2001",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -6591,6 +6592,7 @@
    "charibot",
    "cheng-4",
    "cheng-4-nn",
+   "chessai4f",
    "chessbook-1",
    "chesschildren",
    "chessiverse_ethan",
@@ -6638,10 +6640,10 @@
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
+   "drewschessmachine",
    "dubot",
    "duchessai",
    "dumbotai",
-   "dungine",
    "eclipsebot",
    "edwardkillick",
    "eigenmann-chess",
@@ -6674,6 +6676,7 @@
    "grandmasters_1",
    "grindfish",
    "gryndor",
+   "guitarfish-engine",
    "halcyonbot",
    "hardrok",
    "homoludensbot",
@@ -6693,7 +6696,6 @@
    "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
-   "ivy-bot",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -6713,7 +6715,6 @@
    "kestrelchess",
    "kestrelstrike",
    "kirinchessbot",
-   "kittyenginev5",
    "knightstalker_uci",
    "kolmato",
    "kulubot",
@@ -6841,7 +6842,6 @@
    "piglet_engine",
    "plumboi",
    "plumbot",
-   "polvo_engine",
    "princhess_policy_bot",
    "prismnnue",
    "prokopakop",
@@ -6852,6 +6852,8 @@
    "ptit-biscuit",
    "puisne",
    "pzchessbot",
+   "queensgambot",
+   "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
@@ -6905,6 +6907,7 @@
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
+   "stocknafishpa",
    "stockpapagei",
    "stroberibot",
    "stronggoliath",
@@ -6965,14 +6968,13 @@
    "virutor",
    "vortex_bot",
    "vortexaurafarm",
-   "vyvrael-chess",
    "waldemar-the-elf",
+   "walpurti",
    "wannalearnbot",
    "weiawaga",
    "worserfish19",
    "worstfish",
    "xen-0",
-   "xmtcore",
    "z-o_aspenlabs",
    "zanak-bot",
    "zion-bot"
