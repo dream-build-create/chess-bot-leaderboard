@@ -2037,7 +2037,7 @@
   },
   "fornax-engine": {
    "first_seen": "2026-11-02",
-   "last_online": "2026-11-13",
+   "last_online": "2026-12-03",
    "username": "fornax-engine"
   },
   "fourcuriouspandas": {
@@ -3552,7 +3552,7 @@
   },
   "maybyen": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-03",
    "username": "maybyen"
   },
   "mayflyengine": {
@@ -3817,7 +3817,7 @@
   },
   "munzurbot2": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-03",
    "username": "MunzurBOT2"
   },
   "muonbot": {
@@ -4352,7 +4352,7 @@
   },
   "peanet0": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-11-24",
+   "last_online": "2026-12-03",
    "username": "PeaNet0"
   },
   "pelanca": {
@@ -5364,6 +5364,11 @@
    "first_seen": "2026-10-04",
    "last_online": "2026-11-07",
    "username": "SnapLeelaEasy"
+  },
+  "snappingturtlebot": {
+   "first_seen": "2026-12-03",
+   "last_online": "2026-12-03",
+   "username": "SnappingTurtleBot"
   },
   "softacornbot": {
    "first_seen": "2026-10-13",
@@ -6597,7 +6602,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-03T07:43:10Z",
+  "checked_at": "2026-12-03T08:11:55Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6626,7 +6631,7 @@
    "athena-chessbot",
    "autodidaxis",
    "axiom_bot",
-   "azchess-1",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -6648,7 +6653,6 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
-   "bot_ember",
    "botkill-v18x",
    "bretemabot",
    "bubblebot2",
@@ -6685,7 +6689,6 @@
    "coda_bot",
    "colinbot",
    "confidencebuilder",
-   "consolechessdev",
    "cookiebot711",
    "craftyuci",
    "crazyfishbot",
@@ -6730,6 +6733,7 @@
    "fivejoyouspandas",
    "flounderbot",
    "flower-queen",
+   "fornax-engine",
    "fourcuriouspandas",
    "fschess-engine",
    "funfishbot",
@@ -6842,6 +6846,7 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
+   "maybyen",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -6859,6 +6864,7 @@
    "mrcoachbot",
    "mrdeepseekgpt",
    "mudskipperbot",
+   "munzurbot2",
    "muonbot",
    "musashi-thebot",
    "mutlubotbetaaccount",
@@ -6876,7 +6882,6 @@
    "nichteliasbot",
    "nickdrohan",
    "nilatacbot",
-   "nilsfish",
    "nittedal",
    "nnueandthevoices",
    "noabot",
@@ -6905,6 +6910,7 @@
    "pawnrobot",
    "peacemaker-0_0",
    "peachfruit",
+   "peanet0",
    "peppermintpatty",
    "perl-gigachess",
    "phalanx-xxv",
@@ -6970,6 +6976,7 @@
    "sleepish",
    "sleepmindengine",
    "smartysprout",
+   "snappingturtlebot",
    "solobot",
    "springerbot",
    "squarefish-900",
@@ -7048,14 +7055,12 @@
    "waldemar-the-elf",
    "walpurti",
    "wannalearnbot",
-   "wedge_engine",
    "weiawaga",
    "worserfish19",
    "worstfish",
    "xen-0",
    "z-o_aspenlabs",
    "zanak-bot",
-   "zfishbot",
    "zhugeliangbot",
    "zion-bot"
   ]
