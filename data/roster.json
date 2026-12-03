@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-03",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -112,7 +112,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-03",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -972,7 +972,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-03",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -1152,7 +1152,7 @@
   },
   "chesstango_bot": {
    "first_seen": "2026-10-10",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-03",
    "username": "chesstango_bot"
   },
   "chesstitanspro": {
@@ -2727,7 +2727,7 @@
   },
   "jongsungkim": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-03",
    "username": "JongsungKim"
   },
   "josefschessenginebot": {
@@ -3187,7 +3187,7 @@
   },
   "lili-ai": {
    "first_seen": "2026-10-22",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-03",
    "username": "Lili-ai"
   },
   "lilitbot": {
@@ -3662,7 +3662,7 @@
   },
   "miller_kaneto": {
    "first_seen": "2026-10-27",
-   "last_online": "2026-10-27",
+   "last_online": "2026-12-03",
    "username": "miller_kaneto"
   },
   "mimirbot": {
@@ -6602,8 +6602,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-03T09:43:10Z",
+  "checked_at": "2026-12-03T10:43:09Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
@@ -6611,6 +6612,7 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "ajedrezchamberi",
    "alarm2001",
    "alehkine_cat",
    "alexandrya",
@@ -6629,6 +6631,7 @@
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
+   "autodidaxis",
    "axiom_bot",
    "azally",
    "azchess-1",
@@ -6666,17 +6669,20 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "cheng-4",
    "cheng-4-nn",
    "chessai4f",
    "chessbook-1",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmode-go",
+   "chesstango_bot",
    "chesstransformerbot",
    "cheszter",
    "chill4ce",
@@ -6742,7 +6748,6 @@
    "funfishbot",
    "gaiachessengine",
    "garbobot",
-   "georgii_ai",
    "geotsibot",
    "giffibot",
    "glorbo_evermorrow",
@@ -6773,14 +6778,15 @@
    "io-bot",
    "ironbishop_bot",
    "ironrooks",
+   "is_boss",
    "iskelt-corax",
    "jangine",
    "jaxman_n",
-   "jibbby",
    "jjchess_bot",
    "jjugle",
    "joan_clone",
    "joey_chessengine",
+   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -6813,9 +6819,11 @@
    "less_than_one",
    "levymaia",
    "likeawizard-bot",
+   "lili-ai",
    "lilitbot",
    "little-0",
    "littlepatricia",
+   "littleply",
    "lochinbot",
    "lukebot",
    "luminexbot",
@@ -6850,6 +6858,7 @@
    "michaamateurbot",
    "mikec666",
    "milanbot",
+   "miller_kaneto",
    "mimirbot",
    "minopponentmoves",
    "mithandros",
@@ -6880,7 +6889,6 @@
    "nichteliasbot",
    "nickdrohan",
    "nilatacbot",
-   "nilsfish",
    "nittedal",
    "nnueandthevoices",
    "noabot",
@@ -7028,6 +7036,7 @@
    "twosillypandas",
    "typhoonbot",
    "ultrabrick",
+   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
