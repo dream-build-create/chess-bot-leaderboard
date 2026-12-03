@@ -2360,6 +2360,11 @@
    "last_online": "2026-10-22",
    "username": "HeavenNear"
   },
+  "hedgine": {
+   "first_seen": "2026-12-03",
+   "last_online": "2026-12-03",
+   "username": "hedgine"
+  },
   "hefeisanyou": {
    "first_seen": "2026-11-15",
    "last_online": "2026-11-26",
@@ -2532,7 +2537,7 @@
   },
   "implosio": {
    "first_seen": "2026-10-15",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-03",
    "username": "Implosio"
   },
   "inanisbot": {
@@ -2852,7 +2857,7 @@
   },
   "kingbobiv": {
    "first_seen": "2026-11-20",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-03",
    "username": "KingBobIV"
   },
   "kingofendgamesbot": {
@@ -3082,7 +3087,7 @@
   },
   "leelamultiposs": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-03",
    "username": "LeelaMultiPoss"
   },
   "leelapieceodds": {
@@ -4042,7 +4047,7 @@
   },
   "nikeeai": {
    "first_seen": "2026-11-14",
-   "last_online": "2026-11-14",
+   "last_online": "2026-12-03",
    "username": "NikeeAI"
   },
   "nilatacbot": {
@@ -5877,7 +5882,7 @@
   },
   "tichonps5": {
    "first_seen": "2026-11-29",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-03",
    "username": "Tichonps5"
   },
   "tidymazebot": {
@@ -6272,7 +6277,7 @@
   },
   "voigtsbach": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-10-13",
+   "last_online": "2026-12-03",
    "username": "Voigtsbach"
   },
   "voodoo-engine": {
@@ -6607,7 +6612,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-03T15:43:11Z",
+  "checked_at": "2026-12-03T16:43:10Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6752,6 +6757,7 @@
    "fschess-engine",
    "funfishbot",
    "gaiachessengine",
+   "gambitonlybot",
    "garbobot",
    "geotsibot",
    "giffibot",
@@ -6767,6 +6773,7 @@
    "gryndor",
    "halcyonbot",
    "hardrok",
+   "hedgine",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -6780,11 +6787,13 @@
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
+   "implosio",
    "incipit_bot",
    "io-bot",
    "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
+   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -6804,6 +6813,7 @@
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
+   "kingbobiv",
    "kirinchessbot",
    "knightstalker_uci",
    "kolmato",
@@ -6813,12 +6823,12 @@
    "lamprook",
    "laura-bot",
    "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
    "leelarogue",
    "leelarookodds",
-   "leelonardo",
    "lentuschess",
    "less_than_one",
    "levymaia",
@@ -6882,6 +6892,7 @@
    "nibbleknight",
    "nichteliasbot",
    "nickdrohan",
+   "nikeeai",
    "nilatacbot",
    "nittedal",
    "nnueandthevoices",
@@ -6981,6 +6992,7 @@
    "squarefish-900",
    "sseh-c",
    "stardustengine",
+   "stargazerengine",
    "stickshark99",
    "stockcotsfish",
    "stockdory",
@@ -7002,10 +7014,14 @@
    "tallikebotv2",
    "tandavbot",
    "tempocore",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
+   "throrbjorn",
    "thunfisch-bot",
+   "tichonps5",
    "tigrament",
    "tilapiabot",
    "tinyairun",
@@ -7024,6 +7040,7 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "twosillypandas",
+   "typhoonbot",
    "ultrabrick",
    "uncrownedclown",
    "unimark",
@@ -7043,6 +7060,7 @@
    "vidbot",
    "vietnamesecoffee",
    "virutor",
+   "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
    "vyvrael-chess",
