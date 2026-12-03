@@ -3230,6 +3230,11 @@
    "last_online": "2026-10-10",
    "username": "LLMate"
   },
+  "lochinbot": {
+   "first_seen": "2026-12-03",
+   "last_online": "2026-12-03",
+   "username": "LochinBot"
+  },
   "lol_cc_bot": {
    "first_seen": "2026-11-06",
    "last_online": "2026-11-06",
@@ -4612,7 +4617,7 @@
   },
   "quartzthechessbot": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-03",
    "username": "QuartzTheChessBot"
   },
   "queensgambot": {
@@ -4852,7 +4857,7 @@
   },
   "rookchessbot": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-03",
    "username": "RookChessBot"
   },
   "rookiemaia": {
@@ -6537,7 +6542,7 @@
   },
   "zfishbot": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-03",
    "username": "ZFishBot"
   },
   "zhugeliangbot": {
@@ -6582,7 +6587,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-03T03:43:10Z",
+  "checked_at": "2026-12-03T04:43:15Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6635,7 +6640,6 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
-   "bot_ember",
    "botkill-v18x",
    "bretemabot",
    "bubblebot2",
@@ -6703,7 +6707,6 @@
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
-   "enyobot",
    "escacsgba_1",
    "eubos",
    "fairytailregimebot",
@@ -6718,7 +6721,6 @@
    "fschess-engine",
    "funfishbot",
    "gaiachessengine",
-   "gambitonlybot",
    "garbobot",
    "geotsibot",
    "giffibot",
@@ -6765,7 +6767,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "kbelludoo",
    "kern-0",
    "kestrelchess",
@@ -6798,6 +6799,7 @@
    "little-0",
    "littlepatricia",
    "littleply",
+   "lochinbot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -6912,6 +6914,7 @@
    "ptit-biscuit",
    "puisne",
    "pzchessbot",
+   "quartzthechessbot",
    "queensgambot",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
@@ -6926,6 +6929,7 @@
    "ray-bot",
    "rdtchessbot",
    "resolutebot",
+   "rookchessbot",
    "rookrusty",
    "rubyai",
    "rudim-bot",
@@ -6952,6 +6956,7 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -7037,6 +7042,7 @@
    "xen-0",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zfishbot",
    "zhugeliangbot",
    "zion-bot"
   ]
