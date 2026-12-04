@@ -392,7 +392,7 @@
   },
   "azchess-1": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "Azchess-1"
   },
   "azzbot": {
@@ -1057,7 +1057,7 @@
   },
   "chessai4f": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "ChessAI4F"
   },
   "chessatronbot": {
@@ -3847,7 +3847,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "Musashi-thebot"
   },
   "mutlubotbetaaccount": {
@@ -5902,7 +5902,7 @@
   },
   "tichonps5": {
    "first_seen": "2026-11-29",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "Tichonps5"
   },
   "tidymazebot": {
@@ -6632,12 +6632,13 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-04T04:43:10Z",
+  "checked_at": "2026-12-04T05:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
+   "aggressivestockfish",
    "ai-con",
    "ailedbot",
    "alarm2001",
@@ -6661,6 +6662,7 @@
    "autodidaxis",
    "axiom_bot",
    "azally",
+   "azchess-1",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -6683,6 +6685,7 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
+   "bot_ember",
    "botkill-v18x",
    "bretemabot",
    "bubblebot2",
@@ -6695,6 +6698,7 @@
    "catnail",
    "catriever",
    "charibot",
+   "chessai4f",
    "chessbook-1",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -6778,7 +6782,6 @@
    "grindfish",
    "gryndor",
    "halcyonbot",
-   "hardrok",
    "hedgine",
    "homoludensbot",
    "humaia",
@@ -6791,9 +6794,11 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
+   "io-bot",
    "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
+   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -6809,6 +6814,7 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "kbelludoo",
    "kern-0",
    "kestrelchess",
@@ -6872,7 +6878,9 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "muonbot",
+   "musashi-thebot",
    "mutlubotbetaaccount",
    "mutusbot",
    "mychessjava",
@@ -6894,6 +6902,7 @@
    "nx_horse",
    "o-rei-cx",
    "octarine-bot",
+   "oddsfuture",
    "odonata-bot",
    "ojdaw",
    "ojdaw1",
@@ -6927,7 +6936,6 @@
    "princhess_policy_bot",
    "prismnnue",
    "prokopakop",
-   "prometheus_truce",
    "psion-chess",
    "ptit-biscuit",
    "puisne",
@@ -6977,6 +6985,7 @@
    "smartysprout",
    "snappingturtlebot",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -7008,6 +7017,7 @@
    "thechessblazer",
    "throrbjorn",
    "thunfisch-bot",
+   "tichonps5",
    "tigrament",
    "tilapiabot",
    "tinyairun",
@@ -7026,7 +7036,6 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "twosillypandas",
-   "typhoonbot",
    "ultrabrick",
    "unimark",
    "ursus_bot",
