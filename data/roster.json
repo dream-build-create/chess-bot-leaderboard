@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -112,7 +112,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -612,7 +612,7 @@
   },
   "blundeel67": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "blundeel67"
   },
   "blunder-engine": {
@@ -977,7 +977,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -3172,7 +3172,7 @@
   },
   "lentuschess": {
    "first_seen": "2026-11-15",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "LentusChess"
   },
   "leol-bot": {
@@ -4117,7 +4117,7 @@
   },
   "noksiy": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "Noksiy"
   },
   "noodlesnake": {
@@ -6047,7 +6047,7 @@
   },
   "trrchessbot": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-04",
    "username": "TrrChessBot"
   },
   "truezero-bot": {
@@ -6144,6 +6144,11 @@
    "first_seen": "2026-10-03",
    "last_online": "2026-10-07",
    "username": "UnknownStockfish"
+  },
+  "unlimitedsloth": {
+   "first_seen": "2026-12-04",
+   "last_online": "2026-12-04",
+   "username": "UnlimitedSloth"
   },
   "ursus_bot": {
    "first_seen": "2026-09-27",
@@ -6642,15 +6647,17 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-04T09:43:11Z",
+  "checked_at": "2026-12-04T10:43:10Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
+   "aggressivestockfish",
    "ai-con",
    "ailedbot",
-   "alarm2001",
+   "ajedrezchamberi",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -6684,6 +6691,7 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
+   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6707,6 +6715,7 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "cheng-4",
    "cheng-4-nn",
@@ -6785,6 +6794,7 @@
    "frostwolf-r",
    "fschess-engine",
    "funfishbot",
+   "gambitonlybot",
    "garbobot",
    "geotsibot",
    "giffibot",
@@ -6795,7 +6805,6 @@
    "gopandafish",
    "grail-bot",
    "grandmasters_1",
-   "graphene-64",
    "grindfish",
    "gryndor",
    "halcyonbot",
@@ -6858,6 +6867,7 @@
    "leelarookodds",
    "leelonardo",
    "legotechniccontrolpl",
+   "lentuschess",
    "less_than_one",
    "levymaia",
    "likeawizard-bot",
@@ -6924,6 +6934,7 @@
    "nittedal",
    "nnueandthevoices",
    "noabot",
+   "noksiy",
    "notropis",
    "nx_horse",
    "o-rei-cx",
@@ -6987,7 +6998,6 @@
    "reflexbert",
    "resolutebot",
    "rookiemaia",
-   "rookrusty",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces",
@@ -7001,8 +7011,6 @@
    "scipio-bot",
    "sdsfaa",
    "seitogakatsu",
-   "sftv3_mcts",
-   "shahmatbot",
    "shallowredbot",
    "sharpdubot",
    "shedletskybot",
@@ -7044,7 +7052,6 @@
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
-   "throrbjorn",
    "thunfisch-bot",
    "tigrament",
    "tikifish",
@@ -7059,6 +7066,7 @@
    "trenerhetman",
    "trinculobot",
    "troutbot",
+   "trrchessbot",
    "tucuengine",
    "turk_gambit",
    "turochamp-1ply",
@@ -7067,6 +7075,7 @@
    "twosillypandas",
    "ultrabrick",
    "unimark",
+   "unlimitedsloth",
    "ursus_bot",
    "usunfish",
    "usunfish-l0",
