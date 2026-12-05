@@ -3437,57 +3437,57 @@
   },
   "maia3-79m_1000": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_1000"
   },
   "maia3-79m_1200": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_1200"
   },
   "maia3-79m_1400": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_1400"
   },
   "maia3-79m_1600": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_1600"
   },
   "maia3-79m_1800": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_1800"
   },
   "maia3-79m_2000": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_2000"
   },
   "maia3-79m_2200": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_2200"
   },
   "maia3-79m_2400": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_2400"
   },
   "maia3-79m_2600": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_2600"
   },
   "maia3-79m_600": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_600"
   },
   "maia3-79m_800": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "maia3-79m_800"
   },
   "maia5": {
@@ -5332,7 +5332,7 @@
   },
   "simple_chess_lab": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-05",
    "username": "simple_chess_lab"
   },
   "simplechessengine": {
@@ -6747,7 +6747,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-05T13:43:08Z",
+  "checked_at": "2026-12-05T14:43:10Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6779,7 +6779,6 @@
    "autodidaxis",
    "axiom_bot",
    "azally",
-   "azchess-1",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -6792,6 +6791,7 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
+   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6822,8 +6822,10 @@
    "charibot",
    "cheng-4",
    "cheng-4-nn",
+   "chess_set_manager",
    "chessai4f",
    "chessbook-1",
+   "chessbotbuddy",
    "chesschildren",
    "chessgeniusbot",
    "chessiverse_ethan",
@@ -6842,7 +6844,6 @@
    "cloudia-chess",
    "clrsrc_lc0",
    "coda_bot",
-   "colinbot",
    "confidencebuilder",
    "cookiebot711",
    "craftyuci",
@@ -6912,6 +6913,7 @@
    "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
+   "humanbotrook",
    "hustler_1mb",
    "hustler_2mb",
    "hustler_5mb",
@@ -6924,7 +6926,6 @@
    "io-bot",
    "ironbishop_bot",
    "ironrooks",
-   "is_boss",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -6970,13 +6971,23 @@
    "little-0",
    "littlepatricia",
    "littleply",
-   "lochinbot",
    "lukebot",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
    "maia1",
    "maia2200_10n",
+   "maia3-79m_1000",
+   "maia3-79m_1200",
+   "maia3-79m_1400",
+   "maia3-79m_1600",
+   "maia3-79m_1800",
+   "maia3-79m_2000",
+   "maia3-79m_2200",
+   "maia3-79m_2400",
+   "maia3-79m_2600",
+   "maia3-79m_600",
+   "maia3-79m_800",
    "maia5",
    "maia9",
    "maia960-1600",
@@ -7011,6 +7022,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "muonbot",
    "musashi-thebot",
    "mutlubotbetaaccount",
@@ -7091,6 +7103,7 @@
    "rdtchessbot",
    "reflexbert",
    "resolutebot",
+   "rookchessbot",
    "rookiemaia",
    "rookrusty",
    "rubyai",
@@ -7113,13 +7126,13 @@
    "shrevenbot",
    "silasly",
    "sim3million",
+   "simple_chess_lab",
    "simpleeval",
    "slate-engine",
    "sleepish",
    "sleepmindengine",
    "smartysprout",
    "snappingturtlebot",
-   "solidor59",
    "solobot",
    "sparkchessengine",
    "springerbot",
@@ -7164,7 +7177,6 @@
    "tonyengine",
    "topasbot",
    "trainer-bot",
-   "trainingbuddy",
    "trenerhetman",
    "trinculobot",
    "troutbot",
