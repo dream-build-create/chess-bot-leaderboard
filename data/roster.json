@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-05",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -112,7 +112,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-05",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -987,7 +987,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-05",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -1092,7 +1092,7 @@
   },
   "chessbot2880": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-05",
    "username": "chessbot2880"
   },
   "chessbotbuddy": {
@@ -2132,7 +2132,7 @@
   },
   "gaiachessengine": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-05",
    "username": "GaiaChessEngine"
   },
   "galaxy-stellar-bot": {
@@ -2407,7 +2407,7 @@
   },
   "hedgine": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-05",
    "username": "hedgine"
   },
   "hefeisanyou": {
@@ -3607,12 +3607,12 @@
   },
   "mayflyengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-05",
    "username": "MayFlyEngine"
   },
   "mboobot": {
    "first_seen": "2026-10-14",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-05",
    "username": "Mboobot"
   },
   "mcdonalds1955": {
@@ -6560,6 +6560,11 @@
    "last_online": "2026-12-03",
    "username": "XMTCore"
   },
+  "xtremeeas": {
+   "first_seen": "2026-12-05",
+   "last_online": "2026-12-05",
+   "username": "XtremeEAS"
+  },
   "xxx_another_xxx": {
    "first_seen": "2026-10-17",
    "last_online": "2026-10-20",
@@ -6712,8 +6717,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-05T09:43:09Z",
+  "checked_at": "2026-12-05T10:43:09Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
@@ -6721,6 +6727,7 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "ajedrezchamberi",
    "alarm2001",
    "alehkine_cat",
    "alexandrya",
@@ -6755,7 +6762,6 @@
    "bhaaibot",
    "bitbitbot",
    "bluemoonbot",
-   "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6773,6 +6779,7 @@
    "bubblebot2",
    "byte-knight",
    "bytefish",
+   "c-t-r-l",
    "ca4e",
    "caesarbot",
    "cannotcheckmateme",
@@ -6780,8 +6787,13 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
+   "cheng-4",
+   "cheng-4-nn",
    "chessbook-1",
+   "chessbot2880",
+   "chesschildren",
    "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -6799,7 +6811,6 @@
    "cloudia-chess",
    "clrsrc_lc0",
    "coda_bot",
-   "colinbot",
    "confidencebuilder",
    "cookiebot711",
    "craftyuci",
@@ -6813,6 +6824,7 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "davidsguterbot",
@@ -6833,6 +6845,7 @@
    "elexunix_chess_bot",
    "ellamizuki",
    "elmichess",
+   "enyobot",
    "escacsgba_1",
    "eubos",
    "fairytailregimebot",
@@ -6845,6 +6858,7 @@
    "fornax-engine",
    "frostwolf-r",
    "fschess-engine",
+   "gaiachessengine",
    "garbobot",
    "geotsibot",
    "giffibot",
@@ -6859,10 +6873,12 @@
    "groot123456",
    "gryndor",
    "halcyonbot",
+   "hedgine",
    "homoludensbot",
+   "honzovy-sachy",
+   "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
-   "humanbotrook",
    "hustler_1mb",
    "hustler_2mb",
    "hustler_5mb",
@@ -6872,7 +6888,6 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
-   "intermediateplay2026",
    "io-bot",
    "ironrooks",
    "is_boss",
@@ -6894,7 +6909,6 @@
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
-   "kasdengine",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
@@ -6908,13 +6922,13 @@
    "kybot",
    "lamprook",
    "laura-bot",
-   "leelachesstest",
    "leelaknightodds",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
    "leelarogue",
    "leelarookodds",
+   "leelonardo",
    "legotechniccontrolpl",
    "lentuschess",
    "levymaia",
@@ -6923,6 +6937,7 @@
    "little-0",
    "littlepatricia",
    "littleply",
+   "lucena_973",
    "lukebot",
    "luminexbot",
    "lunaenginechess",
@@ -6942,6 +6957,8 @@
    "mate1-bot",
    "matmoi",
    "maybyen",
+   "mayflyengine",
+   "mboobot",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -6956,6 +6973,7 @@
    "moorwen",
    "morabandbot",
    "mostlyhuman1900",
+   "motor-0",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
@@ -7005,6 +7023,7 @@
    "pelanca",
    "peppermintpatty",
    "perl-gigachess",
+   "phalanx-xxv",
    "philidor-142m",
    "pi0w",
    "picosargon",
@@ -7017,6 +7036,8 @@
    "princhess_policy_bot",
    "prokopakop",
    "prosperobot",
+   "pseudo-0",
+   "pseudo-1",
    "psion-chess",
    "ptit-biscuit",
    "puisne",
@@ -7063,7 +7084,9 @@
    "sleepish",
    "sleepmindengine",
    "smartysprout",
+   "snappingturtlebot",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -7090,6 +7113,8 @@
    "tallikebotv2",
    "tandavbot",
    "tempocore",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
@@ -7131,6 +7156,7 @@
    "vicentlittle",
    "vidbot",
    "vietnamesecoffee",
+   "virutor",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
@@ -7140,6 +7166,7 @@
    "worserfish19",
    "worstfish",
    "xen-0",
+   "xtremeeas",
    "z-o_aspenlabs",
    "zanak-bot",
    "zeno-bot",
