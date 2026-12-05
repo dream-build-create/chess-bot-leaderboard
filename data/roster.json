@@ -2622,7 +2622,7 @@
   },
   "is_boss": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-05",
    "username": "is_BOSS"
   },
   "iskelt-corax": {
@@ -3317,7 +3317,7 @@
   },
   "lucena_973": {
    "first_seen": "2026-11-19",
-   "last_online": "2026-11-25",
+   "last_online": "2026-12-05",
    "username": "Lucena_973"
   },
   "lucientupin_bot": {
@@ -6685,6 +6685,11 @@
    "last_online": "2026-11-28",
    "username": "Zuhammet"
   },
+  "zunder_22": {
+   "first_seen": "2026-12-05",
+   "last_online": "2026-12-05",
+   "username": "Zunder_22"
+  },
   "zxasdsaasda": {
    "first_seen": "2026-10-15",
    "last_online": "2026-10-16",
@@ -6697,7 +6702,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-05T08:24:02Z",
+  "checked_at": "2026-12-05T08:43:09Z",
   "ids": [
    "aatk_vanguardx",
    "abcd_engine",
@@ -6785,6 +6790,7 @@
    "cloudia-chess",
    "clrsrc_lc0",
    "coda_bot",
+   "colinbot",
    "confidencebuilder",
    "cookiebot711",
    "craftyuci",
@@ -6859,6 +6865,7 @@
    "incipit_bot",
    "io-bot",
    "ironrooks",
+   "is_boss",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -6882,6 +6889,7 @@
    "kestrelstrike",
    "kingbobiv",
    "kirinchessbot",
+   "kittyenginev5",
    "knightstalker_uci",
    "kolmato",
    "kulubot",
@@ -6903,6 +6911,7 @@
    "little-0",
    "littlepatricia",
    "littleply",
+   "lucena_973",
    "lukebot",
    "luminexbot",
    "lunaenginechess",
@@ -6939,6 +6948,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "muonbot",
    "musashi-thebot",
    "mutlubotbetaaccount",
@@ -7100,6 +7110,7 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "ultrabrick",
+   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
@@ -7129,7 +7140,8 @@
    "zanak-bot",
    "zeno-bot",
    "zhugeliangbot",
-   "zion-bot"
+   "zion-bot",
+   "zunder_22"
   ]
  },
  "schema_version": 1
