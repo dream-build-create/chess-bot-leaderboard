@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -117,7 +117,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -997,7 +997,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -5602,7 +5602,7 @@
   },
   "sparkfish-hce": {
    "first_seen": "2026-11-19",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-06",
    "username": "SparkFish-HCE"
   },
   "spartacusbot": {
@@ -6812,15 +6812,16 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-06T09:43:08Z",
+  "checked_at": "2026-12-06T10:43:08Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
-   "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "ajedrezchamberi",
    "alehkine_cat",
    "aliceshiro",
    "alieknek",
@@ -6838,8 +6839,8 @@
    "arroccobot",
    "artidigm_research",
    "athena-chessbot",
-   "autodidaxis",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -6874,9 +6875,9 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
    "chessgeniusbot",
    "chessiverse_ethan",
@@ -6893,6 +6894,7 @@
    "classical-leela",
    "clrsrc_lc0",
    "coda_bot",
+   "colinbot",
    "confidencebuilder",
    "cookiebot711",
    "cowabunga-bot",
@@ -6944,6 +6946,7 @@
    "giffibot",
    "glorbo_evermorrow",
    "goldfish-engine",
+   "goopis",
    "grail-bot",
    "grandmasters_1",
    "grindfish",
@@ -7130,9 +7133,7 @@
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
-   "rustyrival",
    "ryu-ishigori",
-   "sara_bot1",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -7154,6 +7155,7 @@
    "smartysprout",
    "snappingturtlebot",
    "solobot",
+   "sparkfish-hce",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -7233,10 +7235,8 @@
    "worserfish19",
    "worstfish",
    "xen-0",
-   "xtremeeas",
    "z-o_aspenlabs",
    "zanak-bot",
-   "zasdl",
    "zeno-bot",
    "zero-dot",
    "zhugeliangbot",
