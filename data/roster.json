@@ -745,6 +745,11 @@
    "last_online": "2026-09-30",
    "username": "botchessbot"
   },
+  "botezgambit-bot": {
+   "first_seen": "2026-12-06",
+   "last_online": "2026-12-06",
+   "username": "BotezGambit-bot"
+  },
   "bothev": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-05",
@@ -1187,7 +1192,7 @@
   },
   "chessnoobcomp": {
    "first_seen": "2026-10-26",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "ChessNoobComp"
   },
   "chesspion96": {
@@ -1544,6 +1549,11 @@
    "first_seen": "2026-11-15",
    "last_online": "2026-11-29",
    "username": "death1234567-hell"
+  },
+  "debacle-engine": {
+   "first_seen": "2026-12-06",
+   "last_online": "2026-12-06",
+   "username": "debacle-engine"
   },
   "debzero": {
    "first_seen": "2026-09-27",
@@ -3049,6 +3059,11 @@
    "first_seen": "2026-10-26",
    "last_online": "2026-11-01",
    "username": "KnightOwlBot"
+  },
+  "knightpachts": {
+   "first_seen": "2026-12-06",
+   "last_online": "2026-12-06",
+   "username": "KnightPachts"
   },
   "knightstalker_uci": {
    "first_seen": "2026-11-17",
@@ -5147,7 +5162,7 @@
   },
   "saherator": {
    "first_seen": "2026-11-25",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-06",
    "username": "saherator"
   },
   "sahss_3001": {
@@ -5827,7 +5842,7 @@
   },
   "styx-chess": {
    "first_seen": "2026-10-26",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Styx-Chess"
   },
   "styx_reckless": {
@@ -6852,7 +6867,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-06T21:43:08Z",
+  "checked_at": "2026-12-06T22:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6895,7 +6910,6 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6906,6 +6920,7 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
+   "botezgambit-bot",
    "botkill-v18x",
    "botman987654321",
    "bottios",
@@ -6925,7 +6940,6 @@
    "cheng-4",
    "cheng-4-nn",
    "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
    "chesschildren",
@@ -6935,12 +6949,14 @@
    "chessiverse_raak",
    "chessmaxxing_bot",
    "chessneuralnetwork",
+   "chessnoobcomp",
    "chesstango_bot",
    "cheszter",
    "chill4ce",
    "chronicgambler",
    "cinder-bot",
    "classical-leela",
+   "claude_bot-1",
    "cloudia-chess",
    "clrsrc_lc0",
    "coda_bot",
@@ -6962,6 +6978,7 @@
    "darkonweakbot",
    "darwin-chess-bot",
    "davidsguterbot",
+   "debacle-engine",
    "debzero",
    "deepbecky",
    "deepsquare-ai",
@@ -6975,13 +6992,12 @@
    "drewschessmachine",
    "duchessai",
    "dumbotai",
-   "e418imateapot",
    "eclipsebot",
    "edwardkillick",
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
-   "enyo_dev",
+   "enyo_main",
    "escacsgba_1",
    "esperengine",
    "eubos",
@@ -6992,7 +7008,6 @@
    "fetacompli",
    "flounderbot",
    "flower-queen",
-   "fornax-engine",
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
@@ -7009,16 +7024,12 @@
    "gryndor",
    "halcyonbot",
    "hardrok",
-   "hedgine",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
    "humanbotrook",
-   "hustler_1mb",
-   "hustler_2mb",
-   "hustler_5mb",
    "hydrabot3141",
    "hyperdalix",
    "hyperopic",
@@ -7049,6 +7060,7 @@
    "kestrelstrike",
    "kirinchessbot",
    "kittyenginev5",
+   "knightpachts",
    "kolmato",
    "kulubot",
    "kurganuci",
@@ -7077,17 +7089,6 @@
    "lynx_bot",
    "maia1",
    "maia2200_10n",
-   "maia3-79m_1000",
-   "maia3-79m_1200",
-   "maia3-79m_1400",
-   "maia3-79m_1600",
-   "maia3-79m_1800",
-   "maia3-79m_2000",
-   "maia3-79m_2200",
-   "maia3-79m_2400",
-   "maia3-79m_2600",
-   "maia3-79m_600",
-   "maia3-79m_800",
    "maia5",
    "maia9",
    "maia960-1600",
@@ -7120,7 +7121,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "muonbot",
    "mutlubotbetaaccount",
    "mychessjava",
    "nanozeroorg",
@@ -7170,6 +7170,7 @@
    "ponderbot",
    "princhess_policy_bot",
    "prokopakop",
+   "prosperobot",
    "pseudo-0",
    "pseudo-1",
    "psion-chess",
@@ -7193,12 +7194,12 @@
    "rodent-v",
    "rookiemaia",
    "rookrusty",
-   "rubus",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
+   "saherator",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -7237,6 +7238,7 @@
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
+   "styx-chess",
    "sunfish-engine",
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
@@ -7279,7 +7281,6 @@
    "usunfish-l0",
    "usunfish-l1",
    "usunfish-l7",
-   "utrons11",
    "uxugin-bot",
    "vanguardfr",
    "vanguardopen",
@@ -7305,7 +7306,6 @@
    "xmtcore",
    "z-o_aspenlabs",
    "zanak-bot",
-   "zasdl",
    "zeno-bot",
    "zhugeliangbot",
    "zion-bot"
