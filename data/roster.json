@@ -272,7 +272,7 @@
   },
   "aqueval-chess": {
    "first_seen": "2026-11-06",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-06",
    "username": "aqueval-chess"
   },
   "arabicahce": {
@@ -1637,7 +1637,7 @@
   },
   "devilfishbot": {
    "first_seen": "2026-11-11",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Devilfishbot"
   },
   "devilfishzero": {
@@ -1937,7 +1937,7 @@
   },
   "esperengine": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "EsperEngine"
   },
   "eubos": {
@@ -5260,6 +5260,11 @@
    "last_online": "2026-12-06",
    "username": "scipio-bot"
   },
+  "scorpionchessbot": {
+   "first_seen": "2026-12-06",
+   "last_online": "2026-12-06",
+   "username": "ScorpionChessBOT"
+  },
   "sdsfaa": {
    "first_seen": "2026-11-23",
    "last_online": "2026-12-06",
@@ -6827,7 +6832,7 @@
   },
   "zunder_22": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Zunder_22"
   },
   "zxasdsaasda": {
@@ -6842,7 +6847,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-06T19:43:09Z",
+  "checked_at": "2026-12-06T20:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6866,13 +6871,13 @@
    "anti-bot",
    "antibotv3-7",
    "aposeij",
+   "aqueval-chess",
    "arasanx",
    "arkiplayschess",
    "arroccobot",
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -6957,6 +6962,7 @@
    "deepsquare-ai",
    "demen100ns-bot",
    "devchessplayer-bot",
+   "devilfishbot",
    "disrespect_fish",
    "dorky-bot",
    "dravox",
@@ -6970,7 +6976,9 @@
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
+   "enyo_dev",
    "escacsgba_1",
+   "esperengine",
    "eubos",
    "fairytailregimebot",
    "falconengine",
@@ -6983,9 +6991,9 @@
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
-   "gambitonlybot",
    "garbobot",
    "geotsibot",
+   "ghidorah_x",
    "giffibot",
    "glorbo_evermorrow",
    "goldfish-engine",
@@ -7008,13 +7016,10 @@
    "hustler_5mb",
    "hyperdalix",
    "hyperopic",
-   "i_am_human_trust",
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
-   "intermediateplay2026",
    "io-bot",
-   "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -7036,6 +7041,7 @@
    "kestrelchess",
    "kestrelstrike",
    "kirinchessbot",
+   "kittyenginev5",
    "kolmato",
    "kulubot",
    "kurganuci",
@@ -7115,7 +7121,6 @@
    "ndr1sn",
    "nebubot",
    "neetroc-bot",
-   "neryba",
    "neurosocute",
    "newengine2022",
    "nexastrat",
@@ -7126,6 +7131,7 @@
    "nilatacbot",
    "nittedal",
    "noabot",
+   "noksiy",
    "notropis",
    "nx_horse",
    "o-rei-cx",
@@ -7147,7 +7153,6 @@
    "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
-   "philiengine",
    "pi0w",
    "picosargon",
    "piebot",
@@ -7182,6 +7187,7 @@
    "rodent-v",
    "rookiemaia",
    "rookrusty",
+   "rubus",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces",
@@ -7193,7 +7199,7 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
-   "sdsfaa",
+   "scorpionchessbot",
    "shahmatbot",
    "shallowredbot",
    "sharptools",
@@ -7209,7 +7215,6 @@
    "solobot",
    "springerbot",
    "squarefish-900",
-   "sseh-c",
    "stardustengine",
    "stargazerengine",
    "steveparker",
@@ -7217,7 +7222,6 @@
    "stockconda",
    "stockcotsfish",
    "stockdory",
-   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
@@ -7234,7 +7238,6 @@
    "sykorabot",
    "tallikebot",
    "tallikebotv2",
-   "talonengine",
    "tandavbot",
    "tempocore",
    "tente-v2",
@@ -7243,6 +7246,7 @@
    "the_chessmaster_3000",
    "thechessblazer",
    "thunfisch-bot",
+   "tikifish",
    "tilapiabot",
    "tinyairun",
    "to299d",
@@ -7290,13 +7294,13 @@
    "worstfish",
    "xen-0",
    "xmtcore",
-   "xtremeeas",
    "z-o_aspenlabs",
    "zanak-bot",
    "zasdl",
    "zeno-bot",
    "zhugeliangbot",
-   "zion-bot"
+   "zion-bot",
+   "zunder_22"
   ]
  },
  "schema_version": 1
