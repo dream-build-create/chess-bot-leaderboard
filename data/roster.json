@@ -1372,7 +1372,7 @@
   },
   "cowabunga-bot": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Cowabunga-Bot"
   },
   "craftstockfish": {
@@ -2050,6 +2050,11 @@
    "last_online": "2026-11-08",
    "username": "Fischer_Bot"
   },
+  "fishermans_puppet": {
+   "first_seen": "2026-12-06",
+   "last_online": "2026-12-06",
+   "username": "fishermans_puppet"
+  },
   "fissureengine": {
    "first_seen": "2026-11-06",
    "last_online": "2026-11-06",
@@ -2662,7 +2667,7 @@
   },
   "ironfang": {
    "first_seen": "2026-10-24",
-   "last_online": "2026-11-29",
+   "last_online": "2026-12-06",
    "username": "Ironfang"
   },
   "ironrooks": {
@@ -3647,7 +3652,7 @@
   },
   "mayflyengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "MayFlyEngine"
   },
   "mboobot": {
@@ -5157,7 +5162,7 @@
   },
   "sara_bot1": {
    "first_seen": "2026-10-15",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "sAra_bot1"
   },
   "sardinebot": {
@@ -6647,7 +6652,7 @@
   },
   "xtremeeas": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "XtremeEAS"
   },
   "xxx_another_xxx": {
@@ -6722,7 +6727,7 @@
   },
   "zasdl": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "zasdl"
   },
   "zekimuren_bot": {
@@ -6807,7 +6812,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-06T08:43:10Z",
+  "checked_at": "2026-12-06T09:43:08Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6816,7 +6821,6 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
-   "alarm2001",
    "alehkine_cat",
    "aliceshiro",
    "alieknek",
@@ -6836,7 +6840,6 @@
    "athena-chessbot",
    "autodidaxis",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -6846,7 +6849,6 @@
    "bertbot",
    "bfiedler-bot",
    "bhaaibot",
-   "bit-fish8",
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
@@ -6865,6 +6867,7 @@
    "bubblebot2",
    "byte-knight",
    "bytefish",
+   "c-t-r-l",
    "ca4e",
    "cannotcheckmateme",
    "casanchess-nnue",
@@ -6888,11 +6891,11 @@
    "chronicgambler",
    "cinder-bot",
    "classical-leela",
-   "claude_bot-1",
    "clrsrc_lc0",
    "coda_bot",
    "confidencebuilder",
    "cookiebot711",
+   "cowabunga-bot",
    "croco_bot",
    "croco_little_bot",
    "crocodile_bot",
@@ -6903,6 +6906,7 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "davidsguterbot",
@@ -6928,6 +6932,7 @@
    "fathzer-jchess",
    "felipe_bot_53",
    "fetacompli",
+   "fishermans_puppet",
    "flounderbot",
    "flower-queen",
    "fornax-engine",
@@ -6939,7 +6944,6 @@
    "giffibot",
    "glorbo_evermorrow",
    "goldfish-engine",
-   "goopis",
    "grail-bot",
    "grandmasters_1",
    "grindfish",
@@ -6959,6 +6963,8 @@
    "ilovecatgirl",
    "incipit_bot",
    "io-bot",
+   "ironbishop_bot",
+   "ironfang",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -6991,7 +6997,6 @@
    "latrunculi-bot",
    "laura-bot",
    "leelaknightodds",
-   "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
    "leelarogue",
@@ -7035,7 +7040,7 @@
    "mate1-bot",
    "matmoi",
    "maybyen",
-   "mcdonalds1955",
+   "mayflyengine",
    "mdbot",
    "melsh_bot",
    "michaamateurbot",
@@ -7043,7 +7048,6 @@
    "mimirbot",
    "minopponentmoves",
    "mithandros",
-   "mochi-fat",
    "mochi_bot",
    "moorwen",
    "morabandbot",
@@ -7059,7 +7063,7 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "neryba",
+   "neetroc-bot",
    "neurosocute",
    "newengine2022",
    "nexastrat",
@@ -7121,8 +7125,6 @@
    "rdtchessbot",
    "reflexbert",
    "resolutebot",
-   "rodent-iv",
-   "rodent-v",
    "rookiemaia",
    "rookrusty",
    "rubyai",
@@ -7130,6 +7132,7 @@
    "rust-in-pieces-nnue",
    "rustyrival",
    "ryu-ishigori",
+   "sara_bot1",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -7151,7 +7154,6 @@
    "smartysprout",
    "snappingturtlebot",
    "solobot",
-   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -7231,10 +7233,12 @@
    "worserfish19",
    "worstfish",
    "xen-0",
+   "xtremeeas",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zasdl",
    "zeno-bot",
-   "zfishbot",
+   "zero-dot",
    "zhugeliangbot",
    "zion-bot"
   ]
