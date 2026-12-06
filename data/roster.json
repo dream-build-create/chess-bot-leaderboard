@@ -2600,6 +2600,11 @@
    "last_online": "2026-11-24",
    "username": "Hypersion"
   },
+  "i_am_human_trust": {
+   "first_seen": "2026-12-06",
+   "last_online": "2026-12-06",
+   "username": "I_am_Human_Trust"
+  },
   "ia_horus": {
    "first_seen": "2026-10-20",
    "last_online": "2026-11-18",
@@ -2662,7 +2667,7 @@
   },
   "intermediateplay2026": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "IntermediatePlay2026"
   },
   "io-bot": {
@@ -5922,7 +5927,7 @@
   },
   "talonengine": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "TalonEngine"
   },
   "talosbot": {
@@ -6837,7 +6842,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-06T18:43:09Z",
+  "checked_at": "2026-12-06T19:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6854,7 +6859,6 @@
    "alieknek",
    "alliethechessbot",
    "alphaonebot",
-   "alynx_bot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -6966,7 +6970,6 @@
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
-   "enyo_dev",
    "escacsgba_1",
    "eubos",
    "fairytailregimebot",
@@ -7005,12 +7008,14 @@
    "hustler_5mb",
    "hyperdalix",
    "hyperopic",
+   "i_am_human_trust",
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
+   "intermediateplay2026",
+   "io-bot",
    "ironbishop_bot",
    "ironrooks",
-   "is_boss",
    "iskelt-corax",
    "jangine",
    "jaxman_n",
@@ -7085,7 +7090,6 @@
    "matmoi",
    "maybyen",
    "mayflyengine",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -7152,10 +7156,10 @@
    "playmarius",
    "plumboi",
    "plumbot",
-   "pomeranian_bot",
    "ponderbot",
    "princhess_policy_bot",
    "prokopakop",
+   "prosperobot",
    "pseudo-0",
    "pseudo-1",
    "psion-chess",
@@ -7173,9 +7177,9 @@
    "ravenengine",
    "ray-bot",
    "rdtchessbot",
-   "reflexbert",
    "renegadeengine",
    "resolutebot",
+   "rodent-v",
    "rookiemaia",
    "rookrusty",
    "rubyai",
@@ -7213,6 +7217,7 @@
    "stockconda",
    "stockcotsfish",
    "stockdory",
+   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
@@ -7229,6 +7234,7 @@
    "sykorabot",
    "tallikebot",
    "tallikebotv2",
+   "talonengine",
    "tandavbot",
    "tempocore",
    "tente-v2",
@@ -7284,8 +7290,10 @@
    "worstfish",
    "xen-0",
    "xmtcore",
+   "xtremeeas",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zasdl",
    "zeno-bot",
    "zhugeliangbot",
    "zion-bot"
