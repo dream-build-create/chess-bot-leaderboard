@@ -1037,12 +1037,12 @@
   },
   "cheng-4": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Cheng-4"
   },
   "cheng-4-nn": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Cheng-4-NN"
   },
   "chengine_rookery": {
@@ -1117,7 +1117,7 @@
   },
   "chesschildren": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "ChessChildren"
   },
   "chessgeniusbot": {
@@ -2452,7 +2452,7 @@
   },
   "hedgine": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "hedgine"
   },
   "hefeisanyou": {
@@ -2487,12 +2487,12 @@
   },
   "honzovy-sachy": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "honzovy-sachy"
   },
   "honzovy-sachy-2": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "honzovy-sachy-2"
   },
   "hornetbot": {
@@ -3337,7 +3337,7 @@
   },
   "lochinbot": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "LochinBot"
   },
   "lol_cc_bot": {
@@ -3867,7 +3867,7 @@
   },
   "motor-0": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Motor-0"
   },
   "mphobot": {
@@ -4502,7 +4502,7 @@
   },
   "phalanx-xxv": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Phalanx-XXV"
   },
   "philidor-142m": {
@@ -4722,12 +4722,12 @@
   },
   "pseudo-0": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Pseudo-0"
   },
   "pseudo-1": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Pseudo-1"
   },
   "psion-chess": {
@@ -5072,7 +5072,7 @@
   },
   "rust-in-pieces": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "rust-in-pieces"
   },
   "rust-in-pieces-nnue": {
@@ -6437,7 +6437,7 @@
   },
   "virutor": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Virutor"
   },
   "viviblitzfr": {
@@ -6812,13 +6812,14 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-06T10:43:08Z",
+  "checked_at": "2026-12-06T11:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
+   "aggressivestockfish",
    "ai-con",
    "ailedbot",
    "ajedrezchamberi",
@@ -6832,7 +6833,6 @@
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
-   "apexchess-bot",
    "aposeij",
    "arasanx",
    "arkiplayschess",
@@ -6840,7 +6840,6 @@
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -6877,8 +6876,10 @@
    "catriever",
    "chamberiajedrez",
    "charibot",
-   "chess_set_manager",
+   "cheng-4",
+   "cheng-4-nn",
    "chessbook-1",
+   "chesschildren",
    "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -6892,9 +6893,9 @@
    "chronicgambler",
    "cinder-bot",
    "classical-leela",
+   "cloudia-chess",
    "clrsrc_lc0",
    "coda_bot",
-   "colinbot",
    "confidencebuilder",
    "cookiebot711",
    "cowabunga-bot",
@@ -6952,7 +6953,10 @@
    "grindfish",
    "gryndor",
    "halcyonbot",
+   "hedgine",
    "homoludensbot",
+   "honzovy-sachy",
+   "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
    "humanbotrook",
@@ -6967,7 +6971,6 @@
    "incipit_bot",
    "io-bot",
    "ironbishop_bot",
-   "ironfang",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -6979,7 +6982,6 @@
    "jjugle",
    "joan_clone",
    "joey_chessengine",
-   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -7013,6 +7015,7 @@
    "lilitbot",
    "little-0",
    "littleply",
+   "lochinbot",
    "lukebot",
    "luminexbot",
    "lunaenginechess",
@@ -7055,6 +7058,7 @@
    "moorwen",
    "morabandbot",
    "mostlyhuman1900",
+   "motor-0",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
@@ -7097,6 +7101,7 @@
    "peacemaker-0_0",
    "peachfruit",
    "perl-gigachess",
+   "phalanx-xxv",
    "philidor-142m",
    "philiengine",
    "pi0w",
@@ -7110,6 +7115,8 @@
    "princhess_policy_bot",
    "prokopakop",
    "prosperobot",
+   "pseudo-0",
+   "pseudo-1",
    "psion-chess",
    "ptit-biscuit",
    "puisne",
@@ -7132,6 +7139,7 @@
    "rookrusty",
    "rubyai",
    "rudim-bot",
+   "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "sargon-1ply",
@@ -7155,7 +7163,6 @@
    "smartysprout",
    "snappingturtlebot",
    "solobot",
-   "sparkfish-hce",
    "springerbot",
    "squarefish-900",
    "sseh-c",
@@ -7172,7 +7179,6 @@
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
-   "stupiditybot",
    "sunfish-engine",
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
@@ -7183,8 +7189,6 @@
    "tallikebotv2",
    "tandavbot",
    "tempocore",
-   "tente-v2",
-   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
@@ -7226,6 +7230,7 @@
    "vicentlittle",
    "vidbot",
    "vietnamesecoffee",
+   "virutor",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
