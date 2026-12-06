@@ -1697,7 +1697,7 @@
   },
   "dorky-bot": {
    "first_seen": "2026-10-18",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Dorky-Bot"
   },
   "dragonrosedev": {
@@ -1784,6 +1784,11 @@
    "first_seen": "2026-11-09",
    "last_online": "2026-11-10",
    "username": "Dysthimi"
+  },
+  "e418imateapot": {
+   "first_seen": "2026-12-06",
+   "last_online": "2026-12-06",
+   "username": "e418Imateapot"
   },
   "eclipsebot": {
    "first_seen": "2026-09-27",
@@ -5907,7 +5912,7 @@
   },
   "tallikebot": {
    "first_seen": "2026-10-17",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "tallikebot"
   },
   "tallikebotv2": {
@@ -6630,6 +6635,11 @@
    "last_online": "2026-10-24",
    "username": "Worst-ai"
   },
+  "worst-bot": {
+   "first_seen": "2026-12-06",
+   "last_online": "2026-12-06",
+   "username": "Worst-bot"
+  },
   "worstfish": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-06",
@@ -6827,8 +6837,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-06T16:43:10Z",
+  "checked_at": "2026-12-06T17:43:09Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
@@ -6841,6 +6852,7 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -6864,7 +6876,6 @@
    "bertbot",
    "bfiedler-bot",
    "bhaaibot",
-   "bitarena",
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
@@ -6937,11 +6948,13 @@
    "demen100ns-bot",
    "devchessplayer-bot",
    "disrespect_fish",
+   "dorky-bot",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
    "dumbotai",
+   "e418imateapot",
    "eclipsebot",
    "edwardkillick",
    "eigenmann-chess",
@@ -6963,6 +6976,7 @@
    "gaiachessengine",
    "garbobot",
    "geotsibot",
+   "ghidorah_x",
    "giffibot",
    "glorbo_evermorrow",
    "goldfish-engine",
@@ -6983,7 +6997,6 @@
    "hustler_1mb",
    "hustler_2mb",
    "hustler_5mb",
-   "hydrabot3141",
    "hyperdalix",
    "hyperopic",
    "icarus-bot",
@@ -6993,7 +7006,6 @@
    "ironrooks",
    "iskelt-corax",
    "jangine",
-   "jaxakos13_bot",
    "jaxman_n",
    "jibbby",
    "jimmy_inc3710",
@@ -7034,6 +7046,7 @@
    "lilitbot",
    "little-0",
    "littleply",
+   "lochinbot",
    "lukebot",
    "luminexbot",
    "lunaenginechess",
@@ -7082,10 +7095,8 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "mutlubotbetaaccount",
    "mychessjava",
-   "nacrom_7",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
@@ -7112,7 +7123,6 @@
    "overfitted",
    "pacu_bot",
    "panic-fish",
-   "paragon_bot",
    "partner3615diago",
    "patzerbot135",
    "pawn_git",
@@ -7155,6 +7165,7 @@
    "rdtchessbot",
    "reflexbert",
    "resolutebot",
+   "rodent-v",
    "rookiemaia",
    "rookrusty",
    "rubyai",
@@ -7179,7 +7190,6 @@
    "slate-engine",
    "sleepish",
    "sleepmindengine",
-   "slychessbot",
    "smartysprout",
    "solobot",
    "springerbot",
@@ -7206,6 +7216,7 @@
    "sxphia",
    "sybaibot",
    "sykorabot",
+   "tallikebot",
    "tallikebotv2",
    "tandavbot",
    "tempocore",
@@ -7215,7 +7226,6 @@
    "the_chessmaster_3000",
    "thechessblazer",
    "thunfisch-bot",
-   "tigrament",
    "tilapiabot",
    "tinyairun",
    "to299d",
@@ -7260,11 +7270,13 @@
    "wannalearnbot",
    "weiawaga",
    "worserfish19",
+   "worst-bot",
    "worstfish",
    "xen-0",
    "xmtcore",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zasdl",
    "zeno-bot",
    "zhugeliangbot",
    "zion-bot"
