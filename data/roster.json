@@ -4762,7 +4762,7 @@
   },
   "quirkafleeg-pc": {
    "first_seen": "2026-11-03",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-06",
    "username": "Quirkafleeg-PC"
   },
   "quirkafleeg-zx48k": {
@@ -5697,7 +5697,7 @@
   },
   "stockfish_bot2": {
    "first_seen": "2026-10-11",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-06",
    "username": "Stockfish_bot2"
   },
   "stockfish_bot3": {
@@ -6802,7 +6802,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-06T04:43:09Z",
+  "checked_at": "2026-12-06T05:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6856,7 +6856,6 @@
    "bot_adario",
    "botkill-v18x",
    "bottios",
-   "bstaf2",
    "bubblebot2",
    "byte-knight",
    "bytefish",
@@ -6869,6 +6868,7 @@
    "catnail",
    "catriever",
    "charibot",
+   "chess_set_manager",
    "chessai4f",
    "chessbook-1",
    "chessiverse_ethan",
@@ -6916,7 +6916,6 @@
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
-   "enderdrag132_bot",
    "escacsgba_1",
    "eubos",
    "fairytailregimebot",
@@ -6941,7 +6940,6 @@
    "grindfish",
    "gryndor",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
    "humaia",
    "humaia-strong",
@@ -6955,7 +6953,7 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
-   "ironbishop_bot",
+   "io-bot",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -6974,6 +6972,7 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
@@ -6987,7 +6986,9 @@
    "latrunculi-bot",
    "laura-bot",
    "leelaknightodds",
+   "leelapieceodds",
    "leelaqueenforknight",
+   "leelaqueenodds",
    "leelarogue",
    "leelarookodds",
    "leelonardo",
@@ -7104,6 +7105,7 @@
    "pzchessbot",
    "quartzthechessbot",
    "queensgambot",
+   "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
@@ -7132,7 +7134,6 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
-   "sdsfaa",
    "shahmatbot",
    "shallowredbot",
    "sharptools",
@@ -7155,6 +7156,7 @@
    "stockconda",
    "stockcotsfish",
    "stockdory",
+   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
