@@ -747,7 +747,7 @@
   },
   "botezgambit-bot": {
    "first_seen": "2026-12-06",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-07",
    "username": "BotezGambit-bot"
   },
   "bothev": {
@@ -1837,7 +1837,7 @@
   },
   "ellamizuki": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-07",
    "username": "ellamizuki"
   },
   "ellen_replay": {
@@ -3017,7 +3017,7 @@
   },
   "kittyenginev5": {
    "first_seen": "2026-10-20",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-07",
    "username": "KittyEngineV5"
   },
   "kiwi_cube": {
@@ -5032,7 +5032,7 @@
   },
   "rockingsuperstars": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-07",
    "username": "RockingSuperstars"
   },
   "rodent-iv": {
@@ -6387,7 +6387,7 @@
   },
   "utrain-chess-bot": {
    "first_seen": "2026-11-06",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-07",
    "username": "utrain-chess-bot"
   },
   "utrons11": {
@@ -6727,7 +6727,7 @@
   },
   "xtremeeas": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-07",
    "username": "XtremeEAS"
   },
   "xxx_another_xxx": {
@@ -6887,7 +6887,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-07T13:43:09Z",
+  "checked_at": "2026-12-07T14:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6902,7 +6902,6 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
-   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -6938,6 +6937,7 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
+   "botezgambit-bot",
    "botkill-v18x",
    "botman987654321",
    "bottios",
@@ -7012,6 +7012,7 @@
    "edwardkillick",
    "eigenmann-chess",
    "elexunix_chess_bot",
+   "ellamizuki",
    "elmichess",
    "escacsgba_1",
    "eubos",
@@ -7047,7 +7048,6 @@
    "humaia",
    "humaia-strong",
    "humanbotrook",
-   "hydrabot3141",
    "hyperdalix",
    "hyperopic",
    "icarus-bot",
@@ -7066,7 +7066,6 @@
    "jjugle",
    "joan_clone",
    "joey_chessengine",
-   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -7079,6 +7078,7 @@
    "kestrelstrike",
    "kingbobiv",
    "kirinchessbot",
+   "kittyenginev5",
    "kolmato",
    "kulubot",
    "kurganuci",
@@ -7144,6 +7144,7 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "neetroc-bot",
    "neryba",
    "neurosocute",
    "nexastrat",
@@ -7208,6 +7209,7 @@
    "reflexbert",
    "renegadeengine",
    "resolutebot",
+   "rockingsuperstars",
    "rodent-v",
    "rookrusty",
    "rubyai",
@@ -7215,7 +7217,6 @@
    "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
-   "saherator",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -7224,7 +7225,6 @@
    "scipio-bot",
    "scorpionchessbot",
    "sdsfaa",
-   "sftv3_mcts",
    "shahmatbot",
    "shallowredbot",
    "sharptools",
@@ -7239,7 +7239,6 @@
    "smartysprout",
    "snappingturtlebot",
    "solobot",
-   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7249,14 +7248,13 @@
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
-   "stockfishv19",
-   "stocknafishpa",
    "stockpapagei",
    "stonechessgo",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
+   "styx-chess",
    "sunfish-engine",
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
@@ -7265,6 +7263,7 @@
    "sybaibot",
    "sykorabot",
    "tallikebot",
+   "tallikebotv2",
    "tandavbot",
    "tente-v2",
    "tente8x",
@@ -7283,7 +7282,6 @@
    "trident-bot",
    "trinculobot",
    "troutbot",
-   "trrchessbot",
    "truezero-bot",
    "tucuengine",
    "turk_gambit",
@@ -7297,9 +7295,8 @@
    "usunfish-l0",
    "usunfish-l1",
    "usunfish-l7",
+   "utrain-chess-bot",
    "uxugin-bot",
-   "vanguardfr",
-   "vanguardopen",
    "vanibot",
    "variantsbot",
    "varunswaika-engine",
@@ -7317,11 +7314,13 @@
    "wannalearnbot",
    "wedge_engine",
    "weiawaga",
-   "worserfish19",
    "worstfish",
    "xen-0",
+   "xtremeeas",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zasdl",
+   "zero-dot",
    "zeval_bot",
    "zhugeliangbot",
    "zion-bot"
