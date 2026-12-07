@@ -495,6 +495,11 @@
    "last_online": "2026-12-07",
    "username": "Belzedarian"
   },
+  "ben-bot": {
+   "first_seen": "2026-12-07",
+   "last_online": "2026-12-07",
+   "username": "ben-bot"
+  },
   "benzene-phenol-02": {
    "first_seen": "2026-11-19",
    "last_online": "2026-11-23",
@@ -1380,6 +1385,11 @@
    "last_online": "2026-11-01",
    "username": "coolperson_bot1"
   },
+  "copycat-bot": {
+   "first_seen": "2026-12-07",
+   "last_online": "2026-12-07",
+   "username": "Copycat-bot"
+  },
   "cosettebot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-10-19",
@@ -1657,7 +1667,7 @@
   },
   "devilfishzero": {
    "first_seen": "2026-11-12",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-07",
    "username": "DevilfishZero"
   },
   "devilfishzerotwo": {
@@ -3390,6 +3400,11 @@
    "last_online": "2026-11-06",
    "username": "lol_cc_bot"
   },
+  "lord-bot": {
+   "first_seen": "2026-12-07",
+   "last_online": "2026-12-07",
+   "username": "lord-bot"
+  },
   "losesbot": {
    "first_seen": "2026-11-15",
    "last_online": "2026-11-15",
@@ -4535,6 +4550,11 @@
    "last_online": "2026-12-06",
    "username": "Pelanca"
   },
+  "pelanca_v2": {
+   "first_seen": "2026-12-07",
+   "last_online": "2026-12-07",
+   "username": "Pelanca_V2"
+  },
   "peppermintpatty": {
    "first_seen": "2026-11-17",
    "last_online": "2026-12-07",
@@ -5442,7 +5462,7 @@
   },
   "simple_chess_lab": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-07",
    "username": "simple_chess_lab"
   },
   "simplechessengine": {
@@ -6287,7 +6307,7 @@
   },
   "turkjs": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-25",
+   "last_online": "2026-12-07",
    "username": "turkjs"
   },
   "turochamp-1ply": {
@@ -6887,7 +6907,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-07T17:43:11Z",
+  "checked_at": "2026-12-07T18:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6902,6 +6922,7 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -6918,6 +6939,7 @@
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
+   "ben-bot",
    "bernstein-2ply",
    "bernstein-4ply",
    "berrycow2",
@@ -6937,11 +6959,9 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
-   "botezgambit-bot",
    "botkill-v18x",
    "botman987654321",
    "bottios",
-   "bstaf2",
    "bubblebot2",
    "byte-knight",
    "bytefish",
@@ -6968,7 +6988,6 @@
    "chessiverse_raak",
    "chessmaxxing_bot",
    "chesstango_bot",
-   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chronicgambler",
@@ -6980,6 +6999,7 @@
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
+   "copycat-bot",
    "cowabunga-bot",
    "croco_bot",
    "croco_little_bot",
@@ -6999,6 +7019,7 @@
    "deepsquare-ai",
    "demen100ns-bot",
    "devchessplayer-bot",
+   "devilfishzero",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -7012,7 +7033,6 @@
    "ellamizuki",
    "elmichess",
    "escacsgba_1",
-   "esperengine",
    "eubos",
    "fairytailregimebot",
    "falconengine",
@@ -7054,7 +7074,6 @@
    "incipit_bot",
    "io-bot",
    "ironbishop_bot",
-   "ironfang",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -7076,7 +7095,6 @@
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
-   "kingbobiv",
    "kirinchessbot",
    "kittyenginev5",
    "knightpachts",
@@ -7102,7 +7120,7 @@
    "lilitbot",
    "little-0",
    "littleply",
-   "lochinbot",
+   "lord-bot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -7142,10 +7160,12 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mutlubotbetaaccount",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
+   "nebubot",
    "neetroc-bot",
    "neurosocute",
    "nexastrat",
@@ -7176,6 +7196,7 @@
    "pawny_bot",
    "peacemaker-0_0",
    "peachfruit",
+   "pelanca_v2",
    "peppermintpatty",
    "phalanx-xxv",
    "philidor-142m",
@@ -7237,6 +7258,7 @@
    "shrevenbot",
    "silasly",
    "sim3million",
+   "simple_chess_lab",
    "simpleeval",
    "slate-engine",
    "sleepish",
@@ -7265,6 +7287,7 @@
    "sunfish-engine",
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
+   "supra_engine",
    "sxphia",
    "sybaibot",
    "sykorabot",
@@ -7292,6 +7315,7 @@
    "truezero-bot",
    "tucuengine",
    "turk_gambit",
+   "turkjs",
    "turochamp-1ply",
    "turochamp-2ply",
    "twitchplayschess67",
@@ -7317,15 +7341,11 @@
    "vortexaurafarm",
    "waldemar-the-elf",
    "walpurti",
-   "wannalearnbot",
-   "wedge_engine",
    "weiawaga",
    "worstfish",
    "xen-0",
-   "xerachessai",
    "z-o_aspenlabs",
    "zanak-bot",
-   "zasdl",
    "zeno-bot",
    "zero-dot",
    "zeval_bot",
