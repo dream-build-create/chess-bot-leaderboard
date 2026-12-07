@@ -3227,7 +3227,7 @@
   },
   "leelamultiposs": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-07",
    "username": "LeelaMultiPoss"
   },
   "leelapieceodds": {
@@ -4360,6 +4360,11 @@
    "last_online": "2026-09-30",
    "username": "OmegaZero-Bot"
   },
+  "omnisengine": {
+   "first_seen": "2026-12-07",
+   "last_online": "2026-12-07",
+   "username": "OmnisEngine"
+  },
   "onechessbot": {
    "first_seen": "2026-11-04",
    "last_online": "2026-12-07",
@@ -4367,7 +4372,7 @@
   },
   "onezenpanda": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-07",
    "username": "OneZenPanda"
   },
   "openinggenie2000": {
@@ -5752,7 +5757,7 @@
   },
   "steveparker": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-07",
    "username": "SteveParker"
   },
   "stickshark99": {
@@ -6742,7 +6747,7 @@
   },
   "xmtcore": {
    "first_seen": "2026-11-24",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-07",
    "username": "XMTCore"
   },
   "xtremeeas": {
@@ -6907,13 +6912,13 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-07T20:43:08Z",
+  "checked_at": "2026-12-07T21:43:10Z",
   "ids": [
-   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
+   "aethon-aec4",
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
@@ -7039,7 +7044,6 @@
    "fathzer-jchess",
    "felipe_bot_53",
    "fetacompli",
-   "fjord443",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7107,6 +7111,7 @@
    "latrunculi-bot",
    "laura-bot",
    "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7121,7 +7126,6 @@
    "lilitbot",
    "little-0",
    "littlepatricia",
-   "littleply",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -7141,8 +7145,6 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mayflyengine",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -7162,10 +7164,12 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mutlubotbetaaccount",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
+   "nebubot",
    "neetroc-bot",
    "neryba",
    "neurosocute",
@@ -7177,7 +7181,6 @@
    "nickdrohan",
    "nilatacbot",
    "nittedal",
-   "nnueandthevoices",
    "noabot",
    "notropis",
    "nx_horse",
@@ -7186,7 +7189,9 @@
    "odonata-bot",
    "ojdaw",
    "ojdaw1",
+   "omnisengine",
    "onechessbot",
+   "onezenpanda",
    "openingsbot",
    "pacu_bot",
    "panic-fish",
@@ -7202,6 +7207,7 @@
    "peppermintpatty",
    "phalanx-xxv",
    "philidor-142m",
+   "philiengine",
    "pi0w",
    "picosargon",
    "piebot",
@@ -7210,7 +7216,6 @@
    "playmarius",
    "plumboi",
    "plumbot",
-   "pomeranian_bot",
    "ponderbot",
    "princhess_policy_bot",
    "prokopakop",
@@ -7224,6 +7229,7 @@
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
+   "r4033",
    "radianceengine",
    "raspfish",
    "ratsu-bot",
@@ -7234,7 +7240,6 @@
    "reflexbert",
    "renegadeengine",
    "resolutebot",
-   "robotjfischer",
    "rocketengine",
    "rodent-v",
    "rookiemaia",
@@ -7272,6 +7277,7 @@
    "sselvakumaran-bot",
    "stardustengine",
    "stargazerengine",
+   "steveparker",
    "stickshark99",
    "stockcotsfish",
    "stockdory",
@@ -7295,8 +7301,6 @@
    "tallikebotv2",
    "talonengine",
    "tandavbot",
-   "tente-v2",
-   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
@@ -7345,12 +7349,12 @@
    "weiawaga",
    "worstfish",
    "xen-0",
+   "xmtcore",
    "z-o_aspenlabs",
    "zanak-bot",
    "zasdl",
    "zeno-bot",
    "zeval_bot",
-   "zfishbot",
    "zhugeliangbot",
    "zion-bot",
    "zunder_22"
