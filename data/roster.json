@@ -70,6 +70,11 @@
    "last_online": "2026-12-08",
    "username": "AetherTal_Bot"
   },
+  "aethervortex_nn": {
+   "first_seen": "2026-12-08",
+   "last_online": "2026-12-08",
+   "username": "AetherVortex_NN"
+  },
   "aethon-aec4": {
    "first_seen": "2026-12-05",
    "last_online": "2026-12-08",
@@ -397,7 +402,7 @@
   },
   "azally": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-08",
    "username": "AZALLY"
   },
   "azchess-1": {
@@ -3987,7 +3992,7 @@
   },
   "muonbot": {
    "first_seen": "2026-11-29",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-08",
    "username": "MuonBot"
   },
   "muralwingsbot": {
@@ -4842,7 +4847,7 @@
   },
   "quartzthechessbot": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-08",
    "username": "QuartzTheChessBot"
   },
   "queensgambot": {
@@ -4852,7 +4857,7 @@
   },
   "quirkafleeg-pc": {
    "first_seen": "2026-11-03",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-08",
    "username": "Quirkafleeg-PC"
   },
   "quirkafleeg-zx48k": {
@@ -5177,7 +5182,7 @@
   },
   "rustyrival": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-08",
    "username": "RustyRival"
   },
   "rutomustgooo": {
@@ -5322,7 +5327,7 @@
   },
   "scorpionchessbot": {
    "first_seen": "2026-12-06",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-08",
    "username": "ScorpionChessBOT"
   },
   "sdsfaa": {
@@ -6917,12 +6922,13 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-08T03:43:09Z",
+  "checked_at": "2026-12-08T04:43:08Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
+   "aethervortex_nn",
    "aethon-aec4",
    "aggressivestockfish",
    "ai-con",
@@ -6945,6 +6951,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7027,7 +7034,6 @@
    "drewschessmachine",
    "duchessai",
    "dumbotai",
-   "eclipsebot",
    "edwardkillick",
    "eigenmann-chess",
    "elexunix_chess_bot",
@@ -7063,11 +7069,13 @@
    "honzovy-sachy-2",
    "humaia-strong",
    "humanbotrook",
+   "hydrabot3141",
    "hyperdalix",
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
+   "io-bot",
    "ironbishop_bot",
    "ironfang",
    "ironrooks",
@@ -7088,11 +7096,9 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
-   "kingbobiv",
    "kirinchessbot",
    "kolmato",
    "kulubot",
@@ -7120,6 +7126,7 @@
    "littleply",
    "lochinbot",
    "louischess48-6k",
+   "lukebot",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
@@ -7156,13 +7163,13 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "muonbot",
    "mutlubotbetaaccount",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
    "neetroc-bot",
-   "neryba",
    "neurosocute",
    "nexastrat",
    "next_uzbek",
@@ -7198,8 +7205,6 @@
    "peppermintpatty",
    "phalanx-xxv",
    "philidor-142m",
-   "philiengine",
-   "phoenix_engine",
    "pi0w",
    "picosargon",
    "piebot",
@@ -7217,7 +7222,9 @@
    "ptit-biscuit",
    "puisne",
    "pzchessbot",
+   "quartzthechessbot",
    "queensgambot",
+   "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
@@ -7240,6 +7247,7 @@
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
+   "rustyrival",
    "ryu-ishigori",
    "sargon-1ply",
    "sargon-3ply",
@@ -7247,6 +7255,7 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
+   "scorpionchessbot",
    "sdsfaa",
    "shahmatbot",
    "shallowredbot",
@@ -7290,6 +7299,8 @@
    "tallikebot",
    "tallikebotv2",
    "tandavbot",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
