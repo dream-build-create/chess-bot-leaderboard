@@ -732,7 +732,7 @@
   },
   "bot_ember": {
    "first_seen": "2026-12-02",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-08",
    "username": "bot_ember"
   },
   "bot_hik7ur06": {
@@ -1262,7 +1262,7 @@
   },
   "chuckmate_bot": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-08",
    "username": "chuckmate_bot"
   },
   "cinder-bot": {
@@ -2344,6 +2344,11 @@
    "first_seen": "2026-10-25",
    "last_online": "2026-11-08",
    "username": "gochess6767"
+  },
+  "gofficient": {
+   "first_seen": "2026-12-08",
+   "last_online": "2026-12-08",
+   "username": "gofficient"
   },
   "gokubot": {
    "first_seen": "2026-09-28",
@@ -4544,6 +4549,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-12-08",
    "username": "pawny_bot"
+  },
+  "pcma1_0_0": {
+   "first_seen": "2026-12-08",
+   "last_online": "2026-12-08",
+   "username": "PCMA1_0_0"
   },
   "pdp8-chekmo": {
    "first_seen": "2026-09-27",
@@ -6942,9 +6952,8 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-08T20:43:10Z",
+  "checked_at": "2026-12-08T21:43:10Z",
   "ids": [
-   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
@@ -6965,6 +6974,7 @@
    "anti-bot",
    "antibotv3-7",
    "aposeij",
+   "aqueval-chess",
    "arasanx",
    "arkiplayschess",
    "artidigm_research",
@@ -6984,6 +6994,7 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
+   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -6992,6 +7003,7 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
+   "bot_ember",
    "botkill-v18x",
    "botman987654321",
    "bottios",
@@ -7010,17 +7022,19 @@
    "charibot",
    "cheng-4",
    "cheng-4-nn",
+   "chess_set_manager",
    "chessbook-1",
    "chessbotbuddy",
    "chesschildren",
-   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
    "cheszter",
    "chill4ce",
+   "chiral_ebt",
    "chronicgambler",
+   "chuckmate_bot",
    "cinder-bot",
    "classical-leela",
    "claude_bot-1",
@@ -7059,7 +7073,6 @@
    "eigenmann-chess",
    "elmichess",
    "escacsgba_1",
-   "esperimental",
    "eubos",
    "fairytailregimebot",
    "falconengine",
@@ -7067,7 +7080,6 @@
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
-   "fjord443",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7078,6 +7090,7 @@
    "geotsibot",
    "ghidorah_x",
    "giffibot",
+   "gofficient",
    "goldfish-engine",
    "goopis",
    "grail-bot",
@@ -7100,7 +7113,6 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
-   "intermediateplay2026",
    "io-bot",
    "ironrooks",
    "iskelt-corax",
@@ -7150,6 +7162,7 @@
    "lilitbot",
    "little-0",
    "littlepatricia",
+   "littleply",
    "lochinbot",
    "louischess48-6k",
    "lucena_973",
@@ -7170,7 +7183,6 @@
    "maia3-79m_2600",
    "maia3-79m_600",
    "maia3-79m_800",
-   "maia5",
    "maia9",
    "maia960-1600",
    "maia960-1900",
@@ -7203,6 +7215,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mutlubotbetaaccount",
    "mychessjava",
    "nanozeroorg",
@@ -7210,7 +7223,6 @@
    "nebubot",
    "neryba",
    "neurosocute",
-   "newengine2022",
    "nexastrat",
    "nibbleknight",
    "nichteliasbot",
@@ -7241,6 +7253,7 @@
    "pawnopenings",
    "pawnrobot",
    "pawny_bot",
+   "pcma1_0_0",
    "peacemaker-0_0",
    "peachfruit",
    "pelanca_v2",
@@ -7269,6 +7282,7 @@
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
+   "r4033",
    "radianceengine",
    "raspfish",
    "ratsu-bot",
@@ -7285,6 +7299,7 @@
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
+   "rustyrival",
    "ryu-ishigori",
    "sardinebot",
    "sargon-1ply",
@@ -7305,7 +7320,6 @@
    "slate-engine",
    "sleepish",
    "sleepmindengine",
-   "smartysprout",
    "snappingturtlebot",
    "solobot",
    "sparkchessengine",
@@ -7363,7 +7377,6 @@
    "twitchplayschess67",
    "ultrabrick",
    "unimark",
-   "unlimitedsloth",
    "ursus_bot",
    "usunfish",
    "usunfish-l0",
@@ -7385,18 +7398,16 @@
    "waldemar-the-elf",
    "walpurti",
    "wannalearnbot",
-   "wedge_engine",
    "weiawaga",
    "worstfish",
    "xen-0",
-   "xtremeeas",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zasdl",
    "zeno-bot",
    "zeval_bot",
    "zhugeliangbot",
-   "zion-bot",
-   "zunder_22"
+   "zion-bot"
   ]
  },
  "schema_version": 1
