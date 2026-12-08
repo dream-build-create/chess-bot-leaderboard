@@ -822,7 +822,7 @@
   },
   "botyuliirma": {
    "first_seen": "2026-10-06",
-   "last_online": "2026-10-11",
+   "last_online": "2026-12-08",
    "username": "Botyuliirma"
   },
   "bourbonbot": {
@@ -4137,7 +4137,7 @@
   },
   "neurochess_ezy": {
    "first_seen": "2026-11-24",
-   "last_online": "2026-11-27",
+   "last_online": "2026-12-08",
    "username": "neurochess_ezy"
   },
   "neurosocute": {
@@ -4237,7 +4237,7 @@
   },
   "nilsfish": {
    "first_seen": "2026-11-30",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-08",
    "username": "NilsFish"
   },
   "nimbuspl": {
@@ -4807,7 +4807,7 @@
   },
   "pruningbot": {
    "first_seen": "2026-10-17",
-   "last_online": "2026-10-20",
+   "last_online": "2026-12-08",
    "username": "pruningBot"
   },
   "pseudo-0": {
@@ -6270,6 +6270,11 @@
    "last_online": "2026-12-08",
    "username": "TrenerHetman"
   },
+  "trialexpired-bot": {
+   "first_seen": "2026-12-08",
+   "last_online": "2026-12-08",
+   "username": "TrialExpired-bot"
+  },
   "trident-bot": {
    "first_seen": "2026-12-05",
    "last_online": "2026-12-08",
@@ -6842,7 +6847,7 @@
   },
   "zasdl": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-08",
    "username": "zasdl"
   },
   "zekimuren_bot": {
@@ -6927,7 +6932,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-08T14:43:09Z",
+  "checked_at": "2026-12-08T15:43:12Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -6938,7 +6943,6 @@
    "ai-con",
    "ailedbot",
    "ajedrezchamberi",
-   "alarm2001",
    "alehkine_cat",
    "aliceshiro",
    "alieknek",
@@ -6951,7 +6955,6 @@
    "anti-bot",
    "antibotv3-7",
    "aposeij",
-   "aqueval-chess",
    "arasanx",
    "arkiplayschess",
    "artidigm_research",
@@ -6983,6 +6986,7 @@
    "botkill-v18x",
    "botman987654321",
    "bottios",
+   "botyuliirma",
    "bubblebot2",
    "byte-knight",
    "bytefish",
@@ -7061,10 +7065,12 @@
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
+   "gambitonlybot",
    "garbobot",
    "geotsibot",
    "giffibot",
    "goldfish-engine",
+   "goopis",
    "grail-bot",
    "grandmasters_1",
    "grindfish",
@@ -7072,6 +7078,7 @@
    "gryndor",
    "halcyonbot",
    "hardrok",
+   "hedgine",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -7080,19 +7087,15 @@
    "hustler_1mb",
    "hustler_2mb",
    "hustler_5mb",
-   "hydrabot3141",
    "hyperdalix",
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
    "io-bot",
-   "ironbishop_bot",
-   "ironfang",
    "ironrooks",
    "is_boss",
    "iskelt-corax",
-   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -7137,6 +7140,7 @@
    "lilitbot",
    "little-0",
    "littlepatricia",
+   "littleply",
    "lochinbot",
    "louischess48-6k",
    "lukebot",
@@ -7192,13 +7196,14 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "neetroc-bot",
+   "neurochess_ezy",
    "neurosocute",
    "nexastrat",
    "nibbleknight",
    "nichteliasbot",
    "nickdrohan",
    "nilatacbot",
+   "nilsfish",
    "nittedal",
    "noabot",
    "notropis",
@@ -7239,6 +7244,7 @@
    "ponderbot",
    "princhess_policy_bot",
    "prokopakop",
+   "pruningbot",
    "pseudo-0",
    "pseudo-1",
    "psion-chess",
@@ -7276,7 +7282,6 @@
    "schnecken_bot",
    "scipio-bot",
    "scorpionchessbot",
-   "sdsfaa",
    "shahmatbot",
    "shallowredbot",
    "sharptools",
@@ -7292,7 +7297,6 @@
    "smartysprout",
    "snappingturtlebot",
    "solobot",
-   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7333,6 +7337,7 @@
    "topasbot",
    "trainer-bot",
    "trenerhetman",
+   "trialexpired-bot",
    "trident-bot",
    "trinculobot",
    "troutbot",
@@ -7344,7 +7349,6 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "ultrabrick",
-   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
@@ -7373,6 +7377,7 @@
    "xen-0",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zasdl",
    "zeno-bot",
    "zeval_bot",
    "zhugeliangbot",
