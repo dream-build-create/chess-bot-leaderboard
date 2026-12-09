@@ -307,7 +307,7 @@
   },
   "arkchessbot": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "ArkChessBot"
   },
   "arkheliachess": {
@@ -1042,7 +1042,7 @@
   },
   "chatgpt5_5": {
    "first_seen": "2026-10-04",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-09",
    "username": "chatgpt5_5"
   },
   "checkmare666bot": {
@@ -1987,7 +1987,7 @@
   },
   "esperimental": {
    "first_seen": "2026-12-07",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "Esperimental"
   },
   "eubos": {
@@ -2485,6 +2485,11 @@
    "last_online": "2026-12-09",
    "username": "halcyonbot"
   },
+  "halcyone_1_0_0": {
+   "first_seen": "2026-12-09",
+   "last_online": "2026-12-09",
+   "username": "Halcyone_1_0_0"
+  },
   "halloweanspooky": {
    "first_seen": "2026-11-20",
    "last_online": "2026-11-22",
@@ -2727,7 +2732,7 @@
   },
   "io-bot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "io-bot"
   },
   "iran_f72": {
@@ -2737,7 +2742,7 @@
   },
   "ironbishop_bot": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "IronBishop_BOT"
   },
   "ironfang": {
@@ -3407,7 +3412,7 @@
   },
   "littleply": {
    "first_seen": "2026-10-28",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "littleply"
   },
   "llianc_bot": {
@@ -5367,7 +5372,7 @@
   },
   "sdsfaa": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "sdsfaa"
   },
   "sebvaderbot": {
@@ -5907,7 +5912,7 @@
   },
   "strix_bot": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "Strix_bot"
   },
   "stroberibot": {
@@ -6972,7 +6977,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-09T00:43:09Z",
+  "checked_at": "2026-12-09T01:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -6996,6 +7001,7 @@
    "aposeij",
    "aqueval-chess",
    "arasanx",
+   "arkchessbot",
    "arkiplayschess",
    "artidigm_research",
    "ashnostromo",
@@ -7030,14 +7036,13 @@
    "bubblebot2",
    "bytefish",
    "c-t-r-l",
-   "ca4e",
-   "cactus_bot",
    "cannotcheckmateme",
    "casanchess-nnue",
    "cassidychess-bot",
    "catnail",
    "catriever",
    "charibot",
+   "chatgpt5_5",
    "cheng-4",
    "cheng-4-nn",
    "chess_set_manager",
@@ -7081,7 +7086,6 @@
    "deepsquare-ai",
    "demen100ns-bot",
    "devchessplayer-bot",
-   "devilfishzero",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -7092,6 +7096,7 @@
    "eigenmann-chess",
    "elmichess",
    "escacsgba_1",
+   "esperimental",
    "eubos",
    "falconengine",
    "fathzer-jchess",
@@ -7115,6 +7120,7 @@
    "grindfish",
    "gryndor",
    "halcyonbot",
+   "halcyone_1_0_0",
    "hardrok",
    "hedgine",
    "homoludensbot",
@@ -7130,6 +7136,8 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
+   "io-bot",
+   "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -7171,12 +7179,12 @@
    "leelatroll",
    "leelonardo",
    "lenniebriscoebot",
-   "less_than_one",
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
    "little-0",
    "littlepatricia",
+   "littleply",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -7286,8 +7294,6 @@
    "puisne",
    "pzchessbot",
    "quirkafleeg-pc",
-   "quirkafleeg-zx48k",
-   "quirkafleeg-zxnext",
    "r0bspierre",
    "r4033",
    "radianceengine",
@@ -7317,6 +7323,7 @@
    "schnecken_bot",
    "scipio-bot",
    "scorpionchessbot",
+   "sdsfaa",
    "shahmatbot",
    "shallowredbot",
    "sharptools",
@@ -7344,10 +7351,10 @@
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
-   "stocknafishpa",
    "stockpapagei",
    "stonechessgo",
    "streamervschat",
+   "strix_bot",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
@@ -7385,7 +7392,6 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "ultrabrick",
-   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
@@ -7407,7 +7413,6 @@
    "vortexaurafarm",
    "waldemar-the-elf",
    "walpurti",
-   "wannalearnbot",
    "weiawaga",
    "worstfish",
    "xen-0",
