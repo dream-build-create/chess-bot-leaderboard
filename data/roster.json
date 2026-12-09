@@ -72,7 +72,7 @@
   },
   "aethervortex_nn": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "AetherVortex_NN"
   },
   "aethon-aec4": {
@@ -2190,6 +2190,11 @@
    "last_online": "2026-12-05",
    "username": "FourCuriousPandas"
   },
+  "foxchessbot": {
+   "first_seen": "2026-12-09",
+   "last_online": "2026-12-09",
+   "username": "FoxChessBot"
+  },
   "foxynet475": {
    "first_seen": "2026-11-13",
    "last_online": "2026-11-16",
@@ -3437,7 +3442,7 @@
   },
   "lochinbot": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "LochinBot"
   },
   "lol_cc_bot": {
@@ -6982,12 +6987,13 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-09T04:43:09Z",
+  "checked_at": "2026-12-09T05:43:14Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
+   "aethervortex_nn",
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
@@ -7041,6 +7047,7 @@
    "bubblebot2",
    "bytefish",
    "c-t-r-l",
+   "ca4e",
    "cannotcheckmateme",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -7107,13 +7114,12 @@
    "fetacompli",
    "flounderbot",
    "flower-queen",
+   "foxchessbot",
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
    "garbobot",
-   "georgii_ai",
    "geotsibot",
-   "ghidorah_x",
    "giffibot",
    "gofficient",
    "goldfish-engine",
@@ -7124,7 +7130,6 @@
    "gryndor",
    "guitarfish-engine",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -7187,6 +7192,7 @@
    "little-0",
    "littlepatricia",
    "littleply",
+   "lochinbot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -7221,6 +7227,7 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "michaamateurbot",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -7236,7 +7243,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "muonbot",
    "mutlubotbetaaccount",
    "nanozeroorg",
    "nebubot",
@@ -7249,7 +7255,6 @@
    "nilatacbot",
    "nittedal",
    "noabot",
-   "noksiy",
    "notropis",
    "nx_horse",
    "o-rei-cx",
@@ -7340,6 +7345,7 @@
    "smartysprout",
    "snappingturtlebot",
    "solobot",
+   "sparkchessengine",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -7353,11 +7359,9 @@
    "stockfishroulettebot",
    "stockpapagei",
    "streamervschat",
-   "strix_bot",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
-   "stupiditybot",
    "sunfish-engine",
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
