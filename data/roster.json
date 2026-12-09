@@ -642,7 +642,7 @@
   },
   "blundeel67": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "blundeel67"
   },
   "blunder-engine": {
@@ -3120,6 +3120,11 @@
    "last_online": "2026-11-30",
    "username": "Klak_Engine"
   },
+  "kleobot87": {
+   "first_seen": "2026-12-09",
+   "last_online": "2026-12-09",
+   "username": "kleobot87"
+  },
   "klevai": {
    "first_seen": "2026-11-22",
    "last_online": "2026-11-22",
@@ -4487,7 +4492,7 @@
   },
   "oxigem": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-09",
    "username": "Oxigem"
   },
   "oxybullet": {
@@ -5137,7 +5142,7 @@
   },
   "rockingsuperstars": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-09",
    "username": "RockingSuperstars"
   },
   "rodent-iv": {
@@ -5857,7 +5862,7 @@
   },
   "stockconda": {
    "first_seen": "2026-11-14",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-09",
    "username": "StockConda"
   },
   "stockcotsfish": {
@@ -6792,7 +6797,7 @@
   },
   "wizfishv1": {
    "first_seen": "2026-12-04",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-09",
    "username": "WizFishV1"
   },
   "wolfuhfuhbot": {
@@ -7017,7 +7022,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-09T12:43:13Z",
+  "checked_at": "2026-12-09T13:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7051,6 +7056,7 @@
    "axiom_bot",
    "baby_eubos",
    "ballin-bot",
+   "barbabrancabot",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -7061,9 +7067,11 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
+   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
+   "boberchessbot",
    "bongaclang",
    "boris-trapsky",
    "bot5551",
@@ -7076,6 +7084,7 @@
    "bubblebot2",
    "bytefish",
    "ca4e",
+   "caissa-x",
    "cannotcheckmateme",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -7103,6 +7112,7 @@
    "cinder-bot",
    "classical-leela",
    "claude_bot-1",
+   "claudyengine",
    "cloudia-chess",
    "clrsrc_lc0",
    "coda_bot",
@@ -7162,9 +7172,7 @@
    "gryndor",
    "guitarfish-engine",
    "halcyonbot",
-   "happy_green_frog",
    "hardrok",
-   "hedgine",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -7185,7 +7193,6 @@
    "iskelt-corax",
    "jamchess_app",
    "jangine",
-   "jaxakos13_bot",
    "jaxman_n",
    "jibbby",
    "jimmy_inc3710",
@@ -7200,13 +7207,13 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "kalyan_chessbot",
    "karl-engine-v1",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
    "kingbobiv",
    "kirinchessbot",
+   "kleobot87",
    "kulubot",
    "kurganuci",
    "kybot",
@@ -7235,6 +7242,7 @@
    "louischess48-6k",
    "lukebot",
    "luminexbot",
+   "lunaenginechess",
    "lynx_bot",
    "maia1",
    "maia3-79m_1000",
@@ -7277,7 +7285,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "musashi-thebot",
    "mutlubotbetaaccount",
    "nanozeroorg",
    "ndr1sn",
@@ -7300,6 +7307,7 @@
    "onechessbot",
    "openingsbot",
    "overfitted",
+   "oxigem",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -7351,6 +7359,7 @@
    "reflexbert",
    "renegadeengine",
    "resolutebot",
+   "rockingsuperstars",
    "rookiemaia",
    "rookrusty",
    "rudim-bot",
@@ -7380,23 +7389,23 @@
    "smartysprout",
    "snappingturtlebot",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
    "stardustengine",
    "steveparker",
    "stickshark99",
+   "stockconda",
    "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
-   "stocknafishpa",
    "stockpapagei",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
-   "stupiditybot",
    "sunfish-engine",
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
@@ -7428,6 +7437,7 @@
    "troutbot",
    "truezero-bot",
    "tucuengine",
+   "tulparengine",
    "turk_gambit",
    "turkjs",
    "turochamp-1ply",
@@ -7459,6 +7469,7 @@
    "walpurti",
    "wannalearnbot",
    "weiawaga",
+   "wizfishv1",
    "worstfish",
    "xen-0",
    "z-o_aspenlabs",
