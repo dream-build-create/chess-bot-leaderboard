@@ -905,6 +905,11 @@
    "last_online": "2026-10-26",
    "username": "burmalda_engine"
   },
+  "butzke_bot": {
+   "first_seen": "2026-12-10",
+   "last_online": "2026-12-10",
+   "username": "Butzke_BOT"
+  },
   "byte-knight": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-08",
@@ -3650,6 +3655,11 @@
    "last_online": "2026-12-05",
    "username": "Magic11bot_Coach"
   },
+  "mahixbot": {
+   "first_seen": "2026-12-10",
+   "last_online": "2026-12-10",
+   "username": "mahixbot"
+  },
   "maia1": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-10",
@@ -4117,7 +4127,7 @@
   },
   "muonbot": {
    "first_seen": "2026-11-29",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "MuonBot"
   },
   "muralwingsbot": {
@@ -5772,7 +5782,7 @@
   },
   "snaky-bot": {
    "first_seen": "2026-10-16",
-   "last_online": "2026-11-19",
+   "last_online": "2026-12-10",
    "username": "Snaky-Bot"
   },
   "snapleelaeasy": {
@@ -6950,6 +6960,11 @@
    "last_online": "2026-10-19",
    "username": "Xewali"
   },
+  "xmasbot": {
+   "first_seen": "2026-12-10",
+   "last_online": "2026-12-10",
+   "username": "XmasBot"
+  },
   "xmtcore": {
    "first_seen": "2026-11-24",
    "last_online": "2026-12-09",
@@ -7122,7 +7137,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-10T17:43:12Z",
+  "checked_at": "2026-12-10T18:43:10Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7138,7 +7153,6 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
-   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7179,10 +7193,11 @@
    "bot_ember",
    "botkill-v18x",
    "botyuliirma",
-   "bstaf2",
    "bubblebot2",
+   "butzke_bot",
    "bytefish",
    "ca4e",
+   "caissa-x",
    "cannotcheckmateme",
    "capitolbot",
    "casanchess-nnue",
@@ -7200,7 +7215,6 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
-   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -7236,12 +7250,12 @@
    "demen100ns-bot",
    "devchessplayer-bot",
    "disrespect_fish",
-   "dodobot",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
    "dumbotai",
+   "echoprimebot",
    "edwardkillick",
    "eigenmann-chess",
    "elmichess",
@@ -7254,6 +7268,7 @@
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
+   "fjord443",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7280,13 +7295,13 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "io-bot",
    "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
    "jaxman_n",
-   "jibbby",
    "jimmy_inc3710",
    "jjchess_bot",
    "jjugle",
@@ -7295,7 +7310,6 @@
    "jongsungkim",
    "joshsbot",
    "jpg-bot",
-   "jurdbird",
    "justbot-v1",
    "kagisane",
    "kahunabot",
@@ -7336,7 +7350,9 @@
    "louischess48-6k",
    "lukebot",
    "luminexbot",
+   "lunaenginechess",
    "lynx_bot",
+   "mahixbot",
    "maia1",
    "maia3-79m_1000",
    "maia3-79m_1200",
@@ -7377,6 +7393,8 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
+   "muonbot",
    "mutlubotbetaaccount",
    "nanozeroorg",
    "ndr1sn",
@@ -7400,6 +7418,7 @@
    "ojdaw",
    "ojdaw1",
    "onechessbot",
+   "onezenpanda",
    "overfitted",
    "oxigem",
    "pacu_bot",
@@ -7418,7 +7437,6 @@
    "pelanca_v2",
    "perl-gigachess",
    "philidor-142m",
-   "phoenix3-1",
    "pi0w",
    "picosargon",
    "piebot",
@@ -7477,14 +7495,15 @@
    "shrevenbot",
    "silasly",
    "sim3million",
-   "simplechessengine",
    "simpleeval",
    "slate-engine",
    "sleepish",
    "sleepmindengine",
    "sleepycpu",
    "smartysprout",
+   "snaky-bot",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7511,8 +7530,6 @@
    "tallikebot",
    "tallikebotv2",
    "tandavbot",
-   "tente-v2",
-   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
@@ -7563,6 +7580,7 @@
    "worstfish",
    "wrenqwen",
    "xen-0",
+   "xmasbot",
    "yuligpro5",
    "z-o_aspenlabs",
    "zanak-bot",
