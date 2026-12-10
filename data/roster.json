@@ -737,7 +737,7 @@
   },
   "bot913": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-10-29",
+   "last_online": "2026-12-10",
    "username": "bot913"
   },
   "bot_adario": {
@@ -1172,7 +1172,7 @@
   },
   "chesschildren": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "ChessChildren"
   },
   "chessgeniusbot": {
@@ -1702,7 +1702,7 @@
   },
   "devilfish3030": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "Devilfish3030"
   },
   "devilfishalpha": {
@@ -3272,7 +3272,7 @@
   },
   "lantern_bot": {
    "first_seen": "2026-10-15",
-   "last_online": "2026-11-30",
+   "last_online": "2026-12-10",
    "username": "Lantern_BOT"
   },
   "larryz-alterego": {
@@ -4715,6 +4715,11 @@
    "last_online": "2026-12-10",
    "username": "PhiliEngine"
   },
+  "phoenix3-1": {
+   "first_seen": "2026-12-10",
+   "last_online": "2026-12-10",
+   "username": "Phoenix3-1"
+  },
   "phoenix_engine": {
    "first_seen": "2026-11-27",
    "last_online": "2026-12-09",
@@ -4967,7 +4972,7 @@
   },
   "quartzthechessbot": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "QuartzTheChessBot"
   },
   "queensgambot": {
@@ -4977,7 +4982,7 @@
   },
   "quirkafleeg-pc": {
    "first_seen": "2026-11-03",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "Quirkafleeg-PC"
   },
   "quirkafleeg-zx48k": {
@@ -5837,7 +5842,7 @@
   },
   "spiderbotchess": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "SpiderBotChess"
   },
   "springerbot": {
@@ -7072,7 +7077,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-10T03:43:11Z",
+  "checked_at": "2026-12-10T04:43:08Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7087,7 +7092,6 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
-   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7123,7 +7127,9 @@
    "boberchessbot",
    "bongaclang",
    "bot5551",
+   "bot913",
    "bot_adario",
+   "bot_ember",
    "botkill-v18x",
    "bubblebot2",
    "bytefish",
@@ -7140,6 +7146,7 @@
    "cheng-4-nn",
    "chess_set_manager",
    "chessbook-1",
+   "chesschildren",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -7178,6 +7185,7 @@
    "deepsquare-ai",
    "demen100ns-bot",
    "devchessplayer-bot",
+   "devilfish3030",
    "disrespect_fish",
    "drawfish-reborn",
    "drewschessmachine",
@@ -7188,7 +7196,6 @@
    "elmichess",
    "enyo_main",
    "escacsgba_1",
-   "esperimental",
    "eubos",
    "fairytailregimebot",
    "falconengine",
@@ -7196,16 +7203,13 @@
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
-   "fjord443",
    "flounderbot",
    "flower-queen",
-   "foxchessbot",
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
    "gambitonlybot",
    "garbobot",
-   "georgii_ai",
    "geotsibot",
    "giffibot",
    "goldfish-engine",
@@ -7251,7 +7255,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
@@ -7261,6 +7264,7 @@
    "kurganuci",
    "kybot",
    "lamprook",
+   "lantern_bot",
    "latrunculi-bot",
    "laura-bot",
    "leelaalien",
@@ -7269,6 +7273,7 @@
    "leelaknightodds",
    "leelapieceodds",
    "leelaqueenforknight",
+   "leelaqueenodds",
    "leelarogue",
    "leelarookodds",
    "leelatroll",
@@ -7366,6 +7371,7 @@
    "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
+   "phoenix3-1",
    "pi0w",
    "picosargon",
    "piebot",
@@ -7383,7 +7389,9 @@
    "ptit-biscuit",
    "puisne",
    "pzchessbot",
+   "quartzthechessbot",
    "queensgambot",
+   "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
@@ -7427,7 +7435,7 @@
    "smartysprout",
    "snappingturtlebot",
    "solobot",
-   "sparkchessengine",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
