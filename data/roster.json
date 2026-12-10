@@ -1732,7 +1732,7 @@
   },
   "dfy-bot": {
    "first_seen": "2026-10-18",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "Dfy-Bot"
   },
   "dgtrychess": {
@@ -2472,7 +2472,7 @@
   },
   "grandmasters_1": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "Grandmasters_1"
   },
   "grapechessengine": {
@@ -3822,7 +3822,7 @@
   },
   "maximaengine": {
    "first_seen": "2026-10-23",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-10",
    "username": "MaximaEngine"
   },
   "maxthedog-esp32": {
@@ -5472,7 +5472,7 @@
   },
   "scorpionchessbot": {
    "first_seen": "2026-12-06",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "ScorpionChessBOT"
   },
   "sdsfaa": {
@@ -6397,7 +6397,7 @@
   },
   "torombot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "ToromBot"
   },
   "torre-s3": {
@@ -7102,7 +7102,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-10T11:43:10Z",
+  "checked_at": "2026-12-10T12:43:11Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7118,7 +7118,6 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
-   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7126,7 +7125,6 @@
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
-   "apexchess-bot",
    "aposeij",
    "aqueval-chess",
    "arasanx",
@@ -7148,7 +7146,6 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7172,7 +7169,6 @@
    "catriever",
    "chamberiajedrez",
    "charibot",
-   "chessailab",
    "chessbook-1",
    "chessgeniusbot",
    "chessiverse_ethan",
@@ -7188,7 +7184,6 @@
    "chuckmate_bot",
    "cinder-bot",
    "classical-leela",
-   "claude_bot-1",
    "cloudia-chess",
    "clrsrc_lc0",
    "coach_uci",
@@ -7206,7 +7201,6 @@
    "dala-2000",
    "dala-700",
    "dala-900",
-   "dark_tempo",
    "darkelectronbot",
    "darkonweakbot",
    "darwin-chess-bot",
@@ -7216,6 +7210,8 @@
    "deepsquare-ai",
    "demen100ns-bot",
    "devchessplayer-bot",
+   "devilfishzerotwo",
+   "dfy-bot",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -7240,11 +7236,13 @@
    "fschess-engine",
    "gaiachessengine",
    "garbobot",
+   "georgii_ai",
    "geotsibot",
    "giffibot",
    "goldfish-engine",
    "goopis",
    "grail-bot",
+   "grandmasters_1",
    "grindfish",
    "gryndor",
    "halcyonbot",
@@ -7290,6 +7288,7 @@
    "kurganuci",
    "kybot",
    "lamprook",
+   "lantern_version01",
    "latrunculi-bot",
    "laura-bot",
    "leelaalien",
@@ -7315,6 +7314,7 @@
    "louischess48-6k",
    "lukebot",
    "luminexbot",
+   "lunaenginechess",
    "lynx_bot",
    "maia1",
    "maia3-79m_1000",
@@ -7338,7 +7338,7 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mayflyengine",
+   "maximaengine",
    "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
@@ -7357,13 +7357,13 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "musashi-thebot",
    "mutlubotbetaaccount",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
    "neetroc-bot",
+   "neryba",
    "neurosocute",
    "nexastrat",
    "nibbleknight",
@@ -7447,6 +7447,7 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
+   "scorpionchessbot",
    "sdsfaa",
    "shallowredbot",
    "sharprustic",
@@ -7460,8 +7461,8 @@
    "sleepish",
    "sleepmindengine",
    "smartysprout",
-   "sniper2027",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7499,6 +7500,7 @@
    "tobyalterego",
    "tonyengine",
    "topasbot",
+   "torombot",
    "trainer-bot",
    "trenerhetman",
    "trident-bot",
