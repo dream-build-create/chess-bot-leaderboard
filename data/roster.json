@@ -1140,6 +1140,11 @@
    "last_online": "2026-12-10",
    "username": "ChessAI4F"
   },
+  "chessailab": {
+   "first_seen": "2026-12-10",
+   "last_online": "2026-12-10",
+   "username": "ChessAILab"
+  },
   "chessatronbot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-10-12",
@@ -1252,7 +1257,7 @@
   },
   "chesstransformerbot": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "ChessTransformerBot"
   },
   "cheszter": {
@@ -1797,7 +1802,7 @@
   },
   "dravox": {
    "first_seen": "2026-10-24",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "dravox"
   },
   "drawfish-reborn": {
@@ -3275,6 +3280,11 @@
    "last_online": "2026-12-10",
    "username": "Lantern_BOT"
   },
+  "lantern_version01": {
+   "first_seen": "2026-12-10",
+   "last_online": "2026-12-10",
+   "username": "Lantern_version01"
+  },
   "larryz-alterego": {
    "first_seen": "2026-09-27",
    "last_online": "2026-11-11",
@@ -3827,7 +3837,7 @@
   },
   "mayflyengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-10",
    "username": "MayFlyEngine"
   },
   "mboobot": {
@@ -3837,7 +3847,7 @@
   },
   "mcdonalds1955": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "McDonalds1955"
   },
   "mchess-engine": {
@@ -4092,7 +4102,7 @@
   },
   "munzurbot2": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "MunzurBOT2"
   },
   "muonbot": {
@@ -4789,6 +4799,11 @@
    "first_seen": "2026-09-30",
    "last_online": "2026-10-01",
    "username": "PlatinumBOT"
+  },
+  "playagainstmybot": {
+   "first_seen": "2026-12-10",
+   "last_online": "2026-12-10",
+   "username": "PlayAgainstMyBot"
   },
   "playmarius": {
    "first_seen": "2026-09-27",
@@ -7077,7 +7092,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-10T06:43:16Z",
+  "checked_at": "2026-12-10T07:43:16Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7129,7 +7144,6 @@
    "bot5551",
    "bot913",
    "bot_adario",
-   "bot_ember",
    "botkill-v18x",
    "bubblebot2",
    "bytefish",
@@ -7142,17 +7156,16 @@
    "catriever",
    "charibot",
    "chatgpt5_5",
-   "cheng-4",
-   "cheng-4-nn",
    "chessai4f",
+   "chessailab",
    "chessbook-1",
-   "chesschildren",
    "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
+   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -7188,6 +7201,7 @@
    "devchessplayer-bot",
    "devilfish3030",
    "disrespect_fish",
+   "dravox",
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
@@ -7220,8 +7234,6 @@
    "guitarfish-engine",
    "halcyonbot",
    "homoludensbot",
-   "honzovy-sachy",
-   "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
    "humanbotrook",
@@ -7260,11 +7272,11 @@
    "kestrelchess",
    "kestrelstrike",
    "kirinchessbot",
-   "kulubot",
    "kurganuci",
    "kybot",
    "lamprook",
    "lantern_bot",
+   "lantern_version01",
    "latrunculi-bot",
    "laura-bot",
    "leelaalien",
@@ -7277,6 +7289,7 @@
    "leelarogue",
    "leelarookodds",
    "leelatroll",
+   "leelonardo",
    "less_than_one",
    "levymaia",
    "likeawizard-bot",
@@ -7312,6 +7325,8 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
+   "mayflyengine",
+   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -7325,11 +7340,11 @@
    "moorwen",
    "morabandbot",
    "mostlyhuman1900",
-   "motor-0",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "musashi-thebot",
    "mutlubotbetaaccount",
    "nanozeroorg",
@@ -7353,6 +7368,7 @@
    "ojdaw",
    "ojdaw1",
    "onechessbot",
+   "onezenpanda",
    "overfitted",
    "oxigem",
    "pacu_bot",
@@ -7369,21 +7385,19 @@
    "peachfruit",
    "pelanca_v2",
    "perl-gigachess",
-   "phalanx-xxv",
    "philidor-142m",
    "pi0w",
    "picosargon",
    "piebot",
    "pierreai",
    "piglet_engine",
+   "playagainstmybot",
    "plumbot",
    "ponderbot",
    "princhess_bot",
    "princhess_policy_bot",
    "prokopakop",
    "pruningbot",
-   "pseudo-0",
-   "pseudo-1",
    "psion-chess",
    "ptit-biscuit",
    "puisne",
@@ -7404,7 +7418,6 @@
    "renegadeengine",
    "resolutebot",
    "robodoxadrez",
-   "rookrusty",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces",
@@ -7419,8 +7432,8 @@
    "scipio-bot",
    "sdsfaa",
    "sftv3_mcts",
-   "shahmatbot",
    "shallowredbot",
+   "sharprustic",
    "sharptools",
    "shedletskybot",
    "shrevenbot",
@@ -7434,6 +7447,7 @@
    "snappingturtlebot",
    "solobot",
    "sparkchessengine",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7442,7 +7456,6 @@
    "stickshark99",
    "stockcotsfish",
    "stockdory",
-   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
@@ -7499,7 +7512,6 @@
    "vicentlittle",
    "vidbot",
    "vietnamesecoffee",
-   "virutor",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
