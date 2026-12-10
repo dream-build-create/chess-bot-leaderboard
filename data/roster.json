@@ -1137,7 +1137,7 @@
   },
   "chessai4f": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-10",
    "username": "ChessAI4F"
   },
   "chessatronbot": {
@@ -1177,7 +1177,7 @@
   },
   "chessgeniusbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "ChessGeniusBot"
   },
   "chessiverse_ethan": {
@@ -2857,7 +2857,7 @@
   },
   "jamchess_app": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "JamChess_App"
   },
   "jangine": {
@@ -4112,7 +4112,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "Musashi-thebot"
   },
   "mutlubotbetaaccount": {
@@ -5942,7 +5942,7 @@
   },
   "stockfish_bot2": {
    "first_seen": "2026-10-11",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-10",
    "username": "Stockfish_bot2"
   },
   "stockfish_bot3": {
@@ -7077,7 +7077,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-10T05:43:09Z",
+  "checked_at": "2026-12-10T06:43:16Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7109,7 +7109,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7130,12 +7129,12 @@
    "bot5551",
    "bot913",
    "bot_adario",
+   "bot_ember",
    "botkill-v18x",
    "bubblebot2",
    "bytefish",
    "c-t-r-l",
    "ca4e",
-   "caissa-x",
    "cannotcheckmateme",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -7145,9 +7144,10 @@
    "chatgpt5_5",
    "cheng-4",
    "cheng-4-nn",
-   "chess_set_manager",
+   "chessai4f",
    "chessbook-1",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -7160,7 +7160,6 @@
    "chuckmate_bot",
    "cinder-bot",
    "classical-leela",
-   "claude_bot-1",
    "cloudia-chess",
    "clrsrc_lc0",
    "coach_uci",
@@ -7214,6 +7213,7 @@
    "geotsibot",
    "giffibot",
    "goldfish-engine",
+   "goopis",
    "grail-bot",
    "grindfish",
    "gryndor",
@@ -7239,6 +7239,7 @@
    "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
+   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -7254,11 +7255,11 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
    "kirinchessbot",
-   "kleobot87",
    "kulubot",
    "kurganuci",
    "kybot",
@@ -7329,6 +7330,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "musashi-thebot",
    "mutlubotbetaaccount",
    "nanozeroorg",
    "ndr1sn",
@@ -7432,7 +7434,6 @@
    "snappingturtlebot",
    "solobot",
    "sparkchessengine",
-   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7441,6 +7442,7 @@
    "stickshark99",
    "stockcotsfish",
    "stockdory",
+   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
@@ -7504,9 +7506,7 @@
    "waldemar-the-elf",
    "walpurti",
    "wannalearnbot",
-   "wedge_engine",
    "weiawaga",
-   "wizfishv1",
    "worstfish",
    "xen-0",
    "z-o_aspenlabs",
