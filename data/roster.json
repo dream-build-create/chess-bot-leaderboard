@@ -697,7 +697,7 @@
   },
   "borkatower": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-10",
    "username": "BorkaTower"
   },
   "bot-kut": {
@@ -937,7 +937,7 @@
   },
   "cactus_bot": {
    "first_seen": "2026-09-30",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "Cactus_Bot"
   },
   "caesarbot": {
@@ -2427,7 +2427,7 @@
   },
   "gofficient": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "gofficient"
   },
   "gokubot": {
@@ -4372,7 +4372,7 @@
   },
   "nimbuspl": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "NimbusPL"
   },
   "nittedal": {
@@ -5282,7 +5282,7 @@
   },
   "rosaliaxadrez": {
    "first_seen": "2026-10-12",
-   "last_online": "2026-10-12",
+   "last_online": "2026-12-10",
    "username": "RosaliaXadrez"
   },
   "rotor-bot": {
@@ -6977,7 +6977,7 @@
   },
   "xtremeeas": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-10",
    "username": "XtremeEAS"
   },
   "xxx_another_xxx": {
@@ -7142,9 +7142,8 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-10T20:43:10Z",
+  "checked_at": "2026-12-10T21:43:13Z",
   "ids": [
-   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
@@ -7182,7 +7181,6 @@
    "bernstein-2ply",
    "bernstein-4ply",
    "berrycow2",
-   "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
    "bluemoonbot",
@@ -7194,6 +7192,7 @@
    "boberchessbot",
    "bongaclang",
    "boris-trapsky",
+   "borkatower",
    "bot5551",
    "bot913",
    "bot_adario",
@@ -7202,7 +7201,9 @@
    "bubblebot2",
    "butzke_bot",
    "bytefish",
+   "c-t-r-l",
    "ca4e",
+   "cactus_bot",
    "caissa-x",
    "cannotcheckmateme",
    "capitolbot",
@@ -7215,6 +7216,7 @@
    "chatgpt5_5",
    "chess_set_manager",
    "chessbook-1",
+   "chessbotbuddy",
    "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -7246,6 +7248,7 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "davidsguterbot",
@@ -7277,9 +7280,11 @@
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
+   "gambitonlybot",
    "garbobot",
    "geotsibot",
    "giffibot",
+   "gofficient",
    "goldfish-engine",
    "goopis",
    "grail-bot",
@@ -7297,6 +7302,7 @@
    "ilovecatgirl",
    "incipit_bot",
    "io-bot",
+   "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
    "jamchess_app",
@@ -7322,6 +7328,7 @@
    "kingbobiv",
    "kirinchessbot",
    "kittyenginev5",
+   "kleobot87",
    "kurganuci",
    "kybot",
    "lamprook",
@@ -7393,11 +7400,11 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "muonbot",
+   "munzurbot2",
    "mutlubotbetaaccount",
    "nanozeroorg",
    "ndr1sn",
-   "nebubot",
+   "neryba",
    "neurosocute",
    "newengine2022",
    "nexastrat",
@@ -7405,6 +7412,7 @@
    "nichteliasbot",
    "nickdrohan",
    "nilatacbot",
+   "nimbuspl",
    "nittedal",
    "noabot",
    "notropis",
@@ -7429,6 +7437,7 @@
    "pawnopenings",
    "pawnrobot",
    "pawny_bot",
+   "pcma1_0_0",
    "peacemaker-0_0",
    "peachfruit",
    "pelanca_v2",
@@ -7453,6 +7462,7 @@
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
+   "r4033",
    "radianceengine",
    "raspfish",
    "ratsu-bot",
@@ -7465,6 +7475,8 @@
    "resolutebot",
    "rilke1999",
    "robodoxadrez",
+   "rookrusty",
+   "rosaliaxadrez",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces",
@@ -7480,6 +7492,7 @@
    "schnecken_bot",
    "scipio-bot",
    "scorpionchessbot",
+   "sdsfaa",
    "shallowredbot",
    "sharptools",
    "shedletskybot",
@@ -7491,10 +7504,10 @@
    "slate-engine",
    "sleepish",
    "sleepmindengine",
-   "slothcomputer",
    "smartysprout",
    "solobot",
    "sparkchessengine",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7569,10 +7582,12 @@
    "waldemar-the-elf",
    "walpurti",
    "wannalearnbot",
+   "wedge_engine",
    "weiawaga",
    "worstfish",
    "wrenqwen",
    "xen-0",
+   "xtremeeas",
    "yuligpro5",
    "z-o_aspenlabs",
    "zanak-bot",
