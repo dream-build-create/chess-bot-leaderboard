@@ -77,7 +77,7 @@
   },
   "aethon-aec4": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-11",
    "username": "Aethon-AEC4"
   },
   "agentc313": {
@@ -447,7 +447,7 @@
   },
   "barbabrancabot": {
    "first_seen": "2026-12-09",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-11",
    "username": "BarbaBrancaBot"
   },
   "battlebornthe1st": {
@@ -1052,7 +1052,7 @@
   },
   "ceraf": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-11-12",
+   "last_online": "2026-12-11",
    "username": "CERAF"
   },
   "chamberiajedrez": {
@@ -1314,6 +1314,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-10-12",
    "username": "Cizme"
+  },
+  "cl4ddy": {
+   "first_seen": "2026-12-11",
+   "last_online": "2026-12-11",
+   "username": "cl4ddy"
   },
   "classic_bot-v2": {
    "first_seen": "2026-09-27",
@@ -2197,7 +2202,7 @@
   },
   "fjord443": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "fjord443"
   },
   "flompiebot": {
@@ -2362,7 +2367,7 @@
   },
   "georgii_ai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "georgii_ai"
   },
   "geotsibot": {
@@ -4752,7 +4757,7 @@
   },
   "phoenix3-1": {
    "first_seen": "2026-12-10",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "Phoenix3-1"
   },
   "phoenix_engine": {
@@ -7152,12 +7157,13 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-11T02:43:10Z",
+  "checked_at": "2026-12-11T03:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
+   "aethon-aec4",
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
@@ -7170,7 +7176,6 @@
    "anak-bot",
    "angela_eng",
    "annie_archy",
-   "anoshabot",
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
@@ -7184,6 +7189,7 @@
    "axiom_bot",
    "baby_eubos",
    "ballin-bot",
+   "barbabrancabot",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -7209,7 +7215,6 @@
    "botkill-v18x",
    "bubblebot2",
    "bytefish",
-   "c-t-r-l",
    "ca4e",
    "caissa-x",
    "cannotcheckmateme",
@@ -7217,10 +7222,10 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "ceraf",
    "charibot",
    "chatgpt5_5",
    "chessbook-1",
-   "chessbotbuddy",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -7232,6 +7237,7 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
+   "cl4ddy",
    "classical-leela",
    "claude_bot-1",
    "cloudia-chess",
@@ -7251,7 +7257,6 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "davidsguterbot",
@@ -7263,7 +7268,6 @@
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
-   "drewschessmachine",
    "duchessai",
    "dumbotai",
    "edwardkillick",
@@ -7278,6 +7282,7 @@
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
+   "fjord443",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7285,6 +7290,7 @@
    "gaiachessengine",
    "gambitonlybot",
    "garbobot",
+   "georgii_ai",
    "geotsibot",
    "giffibot",
    "goldfish-engine",
@@ -7305,6 +7311,7 @@
    "imacg3-400mhz",
    "incipit_bot",
    "io-bot",
+   "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -7326,7 +7333,6 @@
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
-   "kingbobiv",
    "kirinchessbot",
    "kleobot87",
    "kurganuci",
@@ -7358,6 +7364,7 @@
    "lochinbot",
    "louischess48-6k",
    "lukebot",
+   "luminexbot",
    "lunaenginechess",
    "lynx_bot",
    "mahixbot",
@@ -7388,6 +7395,7 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "miccoengine",
    "michaamateurbot",
    "milanbot",
    "mimirbot",
@@ -7441,6 +7449,7 @@
    "peppermintpatty",
    "perl-gigachess",
    "philidor-142m",
+   "phoenix3-1",
    "pi0w",
    "picosargon",
    "piebot",
@@ -7470,7 +7479,6 @@
    "resolutebot",
    "rilke1999",
    "robodoxadrez",
-   "rookb1-bot",
    "rookrusty",
    "rosaliaxadrez",
    "rubyai",
@@ -7485,6 +7493,7 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
+   "sdsfaa",
    "shallowredbot",
    "sharprustic",
    "sharptools",
@@ -7502,7 +7511,6 @@
    "squarefish-900",
    "sselvakumaran-bot",
    "stardustengine",
-   "stargazerengine",
    "steveparker",
    "stickshark99",
    "stockcotsfish",
