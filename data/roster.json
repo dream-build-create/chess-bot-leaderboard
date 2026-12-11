@@ -412,7 +412,7 @@
   },
   "azally": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "AZALLY"
   },
   "azchess-1": {
@@ -2327,7 +2327,7 @@
   },
   "gambitonlybot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "GambitOnlyBot"
   },
   "gambittai": {
@@ -2822,7 +2822,7 @@
   },
   "ironbishop_bot": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "IronBishop_BOT"
   },
   "ironfang": {
@@ -3367,12 +3367,12 @@
   },
   "leelaknightodds": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "LeelaKnightOdds"
   },
   "leelamultiposs": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "LeelaMultiPoss"
   },
   "leelapieceodds": {
@@ -3462,7 +3462,7 @@
   },
   "less_than_one": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "less_than_one"
   },
   "levymaia": {
@@ -3537,7 +3537,7 @@
   },
   "lochinbot": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "LochinBot"
   },
   "lol_cc_bot": {
@@ -3872,7 +3872,7 @@
   },
   "mcdonalds1955": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "McDonalds1955"
   },
   "mchess-engine": {
@@ -4127,7 +4127,7 @@
   },
   "munzurbot2": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "MunzurBOT2"
   },
   "muonbot": {
@@ -5502,7 +5502,7 @@
   },
   "sdsfaa": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "sdsfaa"
   },
   "sebvaderbot": {
@@ -7147,7 +7147,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-11T00:43:09Z",
+  "checked_at": "2026-12-11T01:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7177,6 +7177,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7190,7 +7191,6 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7281,6 +7281,7 @@
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
+   "gambitonlybot",
    "garbobot",
    "geotsibot",
    "giffibot",
@@ -7302,6 +7303,7 @@
    "imacg3-400mhz",
    "incipit_bot",
    "io-bot",
+   "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
    "jangine",
@@ -7336,6 +7338,8 @@
    "leelaalien",
    "leelaanyodds",
    "leelajester",
+   "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7343,12 +7347,14 @@
    "leelarookodds",
    "leelatroll",
    "leelonardo",
+   "less_than_one",
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
    "little-0",
    "littlepatricia",
    "littleply",
+   "lochinbot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -7378,17 +7384,16 @@
    "mate1-bot",
    "matmoi",
    "maximaengine",
+   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
-   "miccoengine",
    "michaamateurbot",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
    "mithandros",
    "mochi-fat",
-   "mochi-smol",
    "mochi_bot",
    "moorwen",
    "morabandbot",
@@ -7396,7 +7401,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "mutlubotbetaaccount",
+   "munzurbot2",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
@@ -7420,7 +7425,6 @@
    "onechessbot",
    "onezenpanda",
    "overfitted",
-   "oxigem",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -7451,8 +7455,6 @@
    "puisne",
    "pzchessbot",
    "quirkafleeg-pc",
-   "quirkafleeg-zx48k",
-   "quirkafleeg-zxnext",
    "r0bspierre",
    "r4033",
    "radianceengine",
@@ -7473,7 +7475,6 @@
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
-   "rustynnue-bot",
    "ryu-ishigori",
    "sardinebot",
    "sargon-1ply",
@@ -7482,6 +7483,7 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
+   "sdsfaa",
    "shallowredbot",
    "sharprustic",
    "sharptools",
@@ -7555,7 +7557,6 @@
    "usunfish-l1",
    "usunfish-l7",
    "utrain-chess-bot",
-   "utrons11",
    "uxugin-bot",
    "vanibot",
    "variantsbot",
