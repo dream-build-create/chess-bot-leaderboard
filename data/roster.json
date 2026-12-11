@@ -2135,6 +2135,11 @@
    "last_online": "2026-12-11",
    "username": "fathzer-jchess"
   },
+  "fatihbot": {
+   "first_seen": "2026-12-11",
+   "last_online": "2026-12-11",
+   "username": "Fatihbot"
+  },
   "fattorini-bot": {
    "first_seen": "2026-11-11",
    "last_online": "2026-12-10",
@@ -3877,7 +3882,7 @@
   },
   "mayflyengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "MayFlyEngine"
   },
   "mboobot": {
@@ -4837,7 +4842,7 @@
   },
   "pixiegaming": {
    "first_seen": "2026-10-25",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "pixiegaming"
   },
   "platinumbot": {
@@ -6032,7 +6037,7 @@
   },
   "stockfish_bot2": {
    "first_seen": "2026-10-11",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "Stockfish_bot2"
   },
   "stockfish_bot3": {
@@ -7187,7 +7192,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-11T09:43:09Z",
+  "checked_at": "2026-12-11T10:43:10Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7218,8 +7223,10 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
+   "barbabrancabot",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -7236,6 +7243,7 @@
    "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
+   "boris-trapsky",
    "bot5551",
    "bot913",
    "bot_adario",
@@ -7251,7 +7259,6 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
-   "ceraf",
    "chamberiajedrez",
    "charibot",
    "chatgpt5_5",
@@ -7305,7 +7312,6 @@
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
-   "duckchessengine",
    "dumbotai",
    "edwardkillick",
    "eigenmann-chess",
@@ -7316,7 +7322,9 @@
    "esperimental",
    "eubos",
    "fairytailregimebot",
+   "falconengine",
    "fathzer-jchess",
+   "fatihbot",
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
@@ -7382,7 +7390,6 @@
    "lantern_version01",
    "latrunculi-bot",
    "laura-bot",
-   "learnfish",
    "leelaalien",
    "leelaanyodds",
    "leelajester",
@@ -7432,6 +7439,7 @@
    "mate1-bot",
    "matmoi",
    "maximaengine",
+   "mayflyengine",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -7451,6 +7459,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
@@ -7498,6 +7507,7 @@
    "picosargon",
    "piebot",
    "piglet_engine",
+   "pixiegaming",
    "plumbot",
    "ponderbot",
    "princhess_bot",
@@ -7543,6 +7553,7 @@
    "scipio-bot",
    "sdsfaa",
    "shallowredbot",
+   "sharprustic",
    "shayanytbot",
    "shedletskybot",
    "shrevenbot",
@@ -7561,6 +7572,7 @@
    "stickshark99",
    "stockcotsfish",
    "stockdory",
+   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
@@ -7568,7 +7580,6 @@
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
-   "stupiditybot",
    "styx-chess",
    "styx_reckless",
    "sunfish-engine",
@@ -7633,7 +7644,6 @@
    "wannalearnbot",
    "weiawaga",
    "worstfish",
-   "wrenqwen",
    "xen-0",
    "xod_fin",
    "yuligpro5",
