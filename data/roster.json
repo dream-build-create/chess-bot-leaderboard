@@ -1582,7 +1582,7 @@
   },
   "dark_tempo": {
    "first_seen": "2026-12-09",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "Dark_tempo"
   },
   "darkdayonip": {
@@ -2492,7 +2492,7 @@
   },
   "gopandafish": {
    "first_seen": "2026-11-11",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-11",
    "username": "GoPandaFish"
   },
   "gothambotmaia": {
@@ -4422,12 +4422,12 @@
   },
   "nilsfish": {
    "first_seen": "2026-11-30",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "NilsFish"
   },
   "nimbuspl": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "NimbusPL"
   },
   "nittedal": {
@@ -4732,7 +4732,7 @@
   },
   "pcma1_0_0": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "PCMA1_0_0"
   },
   "pdp8-chekmo": {
@@ -6647,7 +6647,7 @@
   },
   "twosillypandas": {
    "first_seen": "2026-10-06",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-11",
    "username": "TwoSillyPandas"
   },
   "typhoonbot": {
@@ -7237,7 +7237,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-11T19:43:17Z",
+  "checked_at": "2026-12-11T20:43:10Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7298,7 +7298,6 @@
    "bubblebot2",
    "buddyone-a1",
    "buddyone-v4",
-   "butzke_bot",
    "bytefish",
    "ca4e",
    "cannotcheckmateme",
@@ -7309,7 +7308,7 @@
    "catriever",
    "chamberiajedrez",
    "charibot",
-   "chessailab",
+   "chatgpt5_5",
    "chessbook-1",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -7323,7 +7322,6 @@
    "cinder-bot",
    "cl4ddy",
    "classical-leela",
-   "claude_bot-1",
    "cloudia-chess",
    "clrsrc_lc0",
    "coach_uci",
@@ -7342,6 +7340,7 @@
    "dala-2000",
    "dala-700",
    "dala-900",
+   "dark_tempo",
    "darkelectronbot",
    "darkonweakbot",
    "darwin-chess-bot",
@@ -7374,7 +7373,6 @@
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
-   "fjord443",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7387,6 +7385,7 @@
    "goldfish-engine",
    "goofyhuman",
    "goopis",
+   "gopandafish",
    "grail-bot",
    "grandmasters_1",
    "grindfish",
@@ -7405,11 +7404,11 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "io-bot",
    "ironbishop_bot",
    "ironfang",
    "iskelt-corax",
    "iwantcheckmate-ai",
-   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -7429,7 +7428,6 @@
    "kestrelchess",
    "kestrelstrike",
    "kirinchessbot",
-   "kruguer_engine",
    "kurganuci",
    "kybot",
    "lamprook",
@@ -7485,7 +7483,6 @@
    "mate1-bot",
    "matmoi",
    "maximaengine",
-   "mayflyengine",
    "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
@@ -7505,7 +7502,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -7520,6 +7516,8 @@
    "nichteliasbot",
    "nickdrohan",
    "nilatacbot",
+   "nilsfish",
+   "nimbuspl",
    "nittedal",
    "noabot",
    "notropis",
@@ -7530,6 +7528,7 @@
    "ojdaw",
    "ojdaw1",
    "onechessbot",
+   "onezenpanda",
    "overfitted",
    "pacu_bot",
    "pangubot",
@@ -7541,6 +7540,8 @@
    "pawn_git",
    "pawnrobot",
    "pawny_bot",
+   "pcma1_0_0",
+   "peacemaker-0_0",
    "peachfruit",
    "pelanca_v2",
    "peppermintpatty",
@@ -7560,6 +7561,7 @@
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
+   "r4033",
    "radianceengine",
    "raspfish",
    "ratsu-bot",
@@ -7575,12 +7577,10 @@
    "robodoxadrez",
    "rookrusty",
    "rosaliaxadrez",
-   "rubus",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
-   "rustintherain",
    "rustyrival",
    "ryu-ishigori",
    "sargon-1ply",
@@ -7625,7 +7625,6 @@
    "sybaibot",
    "sykorabot",
    "tallikebot",
-   "tallikebotv2",
    "tandavbot",
    "tente-v2",
    "tente8x",
@@ -7653,7 +7652,9 @@
    "turochamp-1ply",
    "turochamp-2ply",
    "twitchplayschess67",
+   "twosillypandas",
    "ultrabrick",
+   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
