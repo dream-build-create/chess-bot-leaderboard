@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -122,7 +122,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -1062,7 +1062,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -1722,7 +1722,7 @@
   },
   "devilfish3030": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "Devilfish3030"
   },
   "devilfishalpha": {
@@ -1869,6 +1869,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-12-11",
    "username": "duchessAI"
+  },
+  "duckchessengine": {
+   "first_seen": "2026-12-11",
+   "last_online": "2026-12-11",
+   "username": "DuckChessEngine"
   },
   "duckish": {
    "first_seen": "2026-11-20",
@@ -7177,16 +7182,17 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-11T07:43:09Z",
+  "checked_at": "2026-12-11T08:43:10Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
-   "aethon-aec4",
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "ajedrezchamberi",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -7240,9 +7246,9 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "chatgpt5_5",
-   "chessai4f",
    "chessailab",
    "chessbook-1",
    "chessgeniusbot",
@@ -7287,16 +7293,18 @@
    "deepsquare-ai",
    "demen100ns-bot",
    "devchessplayer-bot",
+   "devilfish3030",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
+   "duckchessengine",
    "dumbotai",
    "edwardkillick",
    "eigenmann-chess",
-   "elmichess",
    "escacsgba_1",
+   "espercat",
    "esperengine",
    "esperimental",
    "eubos",
@@ -7337,6 +7345,7 @@
    "imacg3-400mhz",
    "incipit_bot",
    "io-bot",
+   "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
    "jamchess_app",
@@ -7523,8 +7532,8 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
+   "sdsfaa",
    "shallowredbot",
-   "sharprustic",
    "shayanytbot",
    "shedletskybot",
    "shrevenbot",
@@ -7536,7 +7545,6 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
-   "sparkchessengine",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
