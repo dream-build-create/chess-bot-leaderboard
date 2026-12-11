@@ -3442,7 +3442,7 @@
   },
   "legotechniccontrolpl": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "LegoTechnicControlPl"
   },
   "lemonjuice10": {
@@ -4192,7 +4192,7 @@
   },
   "mychessjava": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-11",
    "username": "myChessJava"
   },
   "mzero_dev": {
@@ -4254,6 +4254,11 @@
    "first_seen": "2026-11-26",
    "last_online": "2026-12-11",
    "username": "neetroc-bot"
+  },
+  "negabot": {
+   "first_seen": "2026-12-11",
+   "last_online": "2026-12-11",
+   "username": "NegaBot"
   },
   "nerachess": {
    "first_seen": "2026-09-27",
@@ -6392,7 +6397,7 @@
   },
   "tikifish": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "TikiFish"
   },
   "tilapiabot": {
@@ -6612,7 +6617,7 @@
   },
   "uncrownedclown": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-11",
    "username": "UncrownedClown"
   },
   "unifiedchess-bot": {
@@ -7182,7 +7187,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-11T08:43:10Z",
+  "checked_at": "2026-12-11T09:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7246,6 +7251,7 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "ceraf",
    "chamberiajedrez",
    "charibot",
    "chatgpt5_5",
@@ -7303,13 +7309,13 @@
    "dumbotai",
    "edwardkillick",
    "eigenmann-chess",
+   "elmichess",
    "escacsgba_1",
    "espercat",
    "esperengine",
    "esperimental",
    "eubos",
    "fairytailregimebot",
-   "falconengine",
    "fathzer-jchess",
    "felipe_bot_53",
    "fenrirbot",
@@ -7346,7 +7352,6 @@
    "incipit_bot",
    "io-bot",
    "ironbishop_bot",
-   "ironrooks",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -7382,7 +7387,6 @@
    "leelaanyodds",
    "leelajester",
    "leelaknightodds",
-   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7390,6 +7394,7 @@
    "leelarookodds",
    "leelatroll",
    "leelonardo",
+   "legotechniccontrolpl",
    "less_than_one",
    "levymaia",
    "likeawizard-bot",
@@ -7447,10 +7452,13 @@
    "mrtonnerre",
    "mudskipperbot",
    "musashi-thebot",
+   "mychessjava",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
    "neetroc-bot",
+   "negabot",
+   "neryba",
    "neurosocute",
    "nexastrat",
    "nibbleknight",
@@ -7523,6 +7531,7 @@
    "rudim-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
+   "rustynnue-bot",
    "rustyrival",
    "ryu-ishigori",
    "sardinebot",
@@ -7539,13 +7548,11 @@
    "shrevenbot",
    "sim3million",
    "simpleeval",
-   "siromnius",
    "slate-engine",
    "sleepish",
    "sleepmindengine",
    "smartysprout",
    "solobot",
-   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7580,6 +7587,7 @@
    "thechessblazer",
    "throrbjorn",
    "thunfisch-bot",
+   "tikifish",
    "tilapiabot",
    "tinyairun",
    "to299d",
@@ -7599,6 +7607,7 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "ultrabrick",
+   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
