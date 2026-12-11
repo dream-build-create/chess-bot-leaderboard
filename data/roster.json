@@ -2412,7 +2412,7 @@
   },
   "ghidorah_x": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-11",
    "username": "Ghidorah_X"
   },
   "gianglmao": {
@@ -2467,7 +2467,7 @@
   },
   "gofficient": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "gofficient"
   },
   "gokubot": {
@@ -3855,6 +3855,11 @@
    "last_online": "2026-12-11",
    "username": "Martuni"
   },
+  "mastermind-20": {
+   "first_seen": "2026-12-11",
+   "last_online": "2026-12-11",
+   "username": "Mastermind-20"
+  },
   "mate-in-forty": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-11",
@@ -5012,7 +5017,7 @@
   },
   "prosperobot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-11",
    "username": "ProsperoBot"
   },
   "proteinbender": {
@@ -5307,7 +5312,7 @@
   },
   "rodent-iv": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-11",
    "username": "Rodent-IV"
   },
   "rodent-v": {
@@ -7242,7 +7247,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-11T22:43:09Z",
+  "checked_at": "2026-12-11T23:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7251,6 +7256,7 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "ailenbot",
    "ajedrezchamberi",
    "alarm2001",
    "alehkine_cat",
@@ -7295,7 +7301,6 @@
    "bot5551",
    "bot913",
    "bot_adario",
-   "bot_ember",
    "botkill-v18x",
    "bubblebot2",
    "buddyone-a1",
@@ -7310,9 +7315,7 @@
    "catriever",
    "chamberiajedrez",
    "charibot",
-   "chatgpt5_5",
    "chessbook-1",
-   "chessbotbuddy",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -7342,6 +7345,7 @@
    "dala-2000",
    "dala-700",
    "dala-900",
+   "dark_tempo",
    "darkelectronbot",
    "darkonweakbot",
    "darwin-chess-bot",
@@ -7372,7 +7376,6 @@
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
-   "felabot",
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
@@ -7384,7 +7387,9 @@
    "gambitonlybot",
    "garbobot",
    "geotsibot",
+   "ghidorah_x",
    "giffibot",
+   "gofficient",
    "goldfish-engine",
    "goofyhuman",
    "goopis",
@@ -7483,6 +7488,7 @@
    "maia960-1600",
    "maia960-1900",
    "martuni",
+   "mastermind-20",
    "mate-in-forty",
    "mate-in-thirty",
    "mate-in-twenty",
@@ -7509,6 +7515,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -7522,7 +7529,6 @@
    "nichteliasbot",
    "nickdrohan",
    "nilatacbot",
-   "nimbuspl",
    "nittedal",
    "noabot",
    "notropis",
@@ -7542,7 +7548,6 @@
    "pawn_git",
    "pawnrobot",
    "pawny_bot",
-   "pcma1_0_0",
    "peacemaker-0_0",
    "peachfruit",
    "pelanca_v2",
@@ -7556,6 +7561,7 @@
    "plumbot",
    "ponderbot",
    "prokopakop",
+   "prosperobot",
    "psion-chess",
    "ptit-biscuit",
    "puisne",
@@ -7565,7 +7571,6 @@
    "r0bspierre",
    "r4033",
    "radianceengine",
-   "raspfish",
    "ratsu-bot",
    "raven030",
    "ravenengine",
@@ -7577,6 +7582,7 @@
    "resolutebot",
    "rilke1999",
    "robodoxadrez",
+   "rodent-iv",
    "rookrusty",
    "rosaliaxadrez",
    "rubyai",
@@ -7585,13 +7591,13 @@
    "rust-in-pieces-nnue",
    "rustyrival",
    "ryu-ishigori",
+   "sardinebot",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
-   "scorpionchessbot",
    "sdsfaa",
    "shallowredbot",
    "sharprustic",
@@ -7599,6 +7605,7 @@
    "shrevenbot",
    "sim3million",
    "simpleeval",
+   "siromnius",
    "slate-engine",
    "sleepish",
    "sleepmindengine",
@@ -7615,13 +7622,11 @@
    "stoatbot",
    "stockcotsfish",
    "stockdory",
-   "stockfishlowdepth",
    "stockfishroulettebot",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
-   "styx-chess",
    "styx_reckless",
    "sunfish-engine",
    "sunfish-nnue-engine",
@@ -7659,7 +7664,6 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "twosillypandas",
-   "typhoonbot",
    "ultrabrick",
    "unimark",
    "ursus_bot",
