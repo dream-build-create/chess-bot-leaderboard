@@ -2497,7 +2497,7 @@
   },
   "grandmasters_1": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "Grandmasters_1"
   },
   "grapechessengine": {
@@ -2887,7 +2887,7 @@
   },
   "jamchess_app": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "JamChess_App"
   },
   "jangine": {
@@ -4157,7 +4157,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-11",
    "username": "Musashi-thebot"
   },
   "mutlubotbetaaccount": {
@@ -7005,6 +7005,11 @@
    "last_online": "2026-12-09",
    "username": "XMTCore"
   },
+  "xod_fin": {
+   "first_seen": "2026-12-11",
+   "last_online": "2026-12-11",
+   "username": "xod_fin"
+  },
   "xtremeeas": {
    "first_seen": "2026-12-05",
    "last_online": "2026-12-10",
@@ -7172,14 +7177,13 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-11T05:43:09Z",
+  "checked_at": "2026-12-11T06:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
    "aethon-aec4",
-   "aggressivestockfish",
    "ai-con",
    "ailedbot",
    "alehkine_cat",
@@ -7191,6 +7195,7 @@
    "anak-bot",
    "angela_eng",
    "annie_archy",
+   "anoshabot",
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
@@ -7221,8 +7226,6 @@
    "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
-   "boris-trapsky",
-   "borkatower",
    "bot5551",
    "bot913",
    "bot_adario",
@@ -7231,7 +7234,6 @@
    "bubblebot2",
    "bytefish",
    "ca4e",
-   "caissa-x",
    "cannotcheckmateme",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -7253,6 +7255,7 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
+   "cl4ddy",
    "classical-leela",
    "claude_bot-1",
    "cloudia-chess",
@@ -7311,6 +7314,7 @@
    "goldfish-engine",
    "goopis",
    "grail-bot",
+   "grandmasters_1",
    "grindfish",
    "gryndor",
    "halcyonbot",
@@ -7332,6 +7336,7 @@
    "ironbishop_bot",
    "ironrooks",
    "iskelt-corax",
+   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -7347,6 +7352,7 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
@@ -7419,6 +7425,7 @@
    "minopponentmoves",
    "mithandros",
    "mochi-fat",
+   "mochi-smol",
    "mochi_bot",
    "moorwen",
    "morabandbot",
@@ -7427,6 +7434,8 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
+   "musashi-thebot",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
@@ -7606,6 +7615,7 @@
    "worstfish",
    "wrenqwen",
    "xen-0",
+   "xod_fin",
    "yuligpro5",
    "z-o_aspenlabs",
    "zanak-bot",
