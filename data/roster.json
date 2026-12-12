@@ -882,7 +882,7 @@
   },
   "bstaf2": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-12",
    "username": "BSTAF2"
   },
   "bubblebot2": {
@@ -1602,7 +1602,7 @@
   },
   "darkonbot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "DarkOnBot"
   },
   "darkonweakbot": {
@@ -1762,7 +1762,7 @@
   },
   "dfy-bot": {
    "first_seen": "2026-10-18",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-12",
    "username": "Dfy-Bot"
   },
   "dgtrychess": {
@@ -3477,7 +3477,7 @@
   },
   "legotechniccontrolpl": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "LegoTechnicControlPl"
   },
   "lemonjuice10": {
@@ -6157,7 +6157,7 @@
   },
   "strix_bot": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-12",
    "username": "Strix_bot"
   },
   "stroberibot": {
@@ -6462,7 +6462,7 @@
   },
   "tikifish": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "TikiFish"
   },
   "tilapiabot": {
@@ -7262,7 +7262,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-12T04:43:10Z",
+  "checked_at": "2026-12-12T05:43:11Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7293,6 +7293,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7317,7 +7318,9 @@
    "bot_adario",
    "bot_ember",
    "botkill-v18x",
+   "bstaf2",
    "bubblebot2",
+   "buddyone-a1",
    "bytefish",
    "ca4e",
    "cannotcheckmateme",
@@ -7337,6 +7340,7 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
+   "cl4ddy",
    "classical-leela",
    "cloudia-chess",
    "clrsrc_lc0",
@@ -7356,6 +7360,7 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "davidsguterbot",
@@ -7366,12 +7371,12 @@
    "devchessplayer-bot",
    "devilfish3030",
    "devilfishzerotwo",
+   "dfy-bot",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
-   "duckchessengine",
    "edwardkillick",
    "eigenmann-chess",
    "elexunix_chess_bot",
@@ -7392,11 +7397,9 @@
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
-   "gambitonlybot",
    "garbobot",
    "georgii_ai",
    "geotsibot",
-   "ghidorah_x",
    "giffibot",
    "goldfish-engine",
    "goofyhuman",
@@ -7408,7 +7411,6 @@
    "gryndor",
    "guitarfish-engine",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
    "humaia",
    "humaia-strong",
@@ -7420,8 +7422,6 @@
    "imacg3-400mhz",
    "incipit_bot",
    "io-bot",
-   "ironbishop_bot",
-   "ironfang",
    "iskelt-corax",
    "iwantcheckmate-ai",
    "jamchess_app",
@@ -7437,12 +7437,13 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
+   "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
    "kirinchessbot",
-   "kittyenginev5",
    "kulubot",
    "kurganuci",
    "kybot",
@@ -7457,6 +7458,7 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
+   "legotechniccontrolpl",
    "less_than_one",
    "leviathanengine",
    "levymaia",
@@ -7493,6 +7495,7 @@
    "minopponentmoves",
    "mithandros",
    "mochi-fat",
+   "mochi-smol",
    "mochi_bot",
    "moorwen",
    "morabandbot",
@@ -7568,7 +7571,6 @@
    "rilke1999",
    "robodoxadrez",
    "rodent-iv",
-   "rookrusty",
    "rosaliaxadrez",
    "rubyai",
    "rudim-bot",
@@ -7584,7 +7586,6 @@
    "schnecken_bot",
    "scipio-bot",
    "scorpionchessbot",
-   "sdsfaa",
    "shallowredbot",
    "sharprustic",
    "sharptools",
@@ -7596,7 +7597,6 @@
    "slate-engine",
    "sleepish",
    "sleepmindengine",
-   "smartfellabot",
    "smartysprout",
    "solobot",
    "springerbot",
@@ -7605,10 +7605,12 @@
    "stardustengine",
    "stickshark99",
    "stoatbot",
+   "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "streamervschat",
+   "strix_bot",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
@@ -7630,6 +7632,7 @@
    "thechessblazer",
    "throrbjorn",
    "thunfisch-bot",
+   "tikifish",
    "tilapiabot",
    "to299d",
    "tobyalterego",
@@ -7675,6 +7678,7 @@
    "walpurti",
    "wannalearnbot",
    "weiawaga",
+   "worstfish",
    "wrenqwen",
    "xen-0",
    "xod_fin",
