@@ -1762,7 +1762,7 @@
   },
   "devilfishalpha": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-12",
    "username": "DevilfishAlpha"
   },
   "devilfishbot": {
@@ -2172,7 +2172,7 @@
   },
   "fatihbot": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "Fatihbot"
   },
   "fattorini-bot": {
@@ -3447,7 +3447,7 @@
   },
   "leelamultiposs": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "LeelaMultiPoss"
   },
   "leelapieceodds": {
@@ -4492,7 +4492,7 @@
   },
   "nnuepointerengine": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "NnuepointerEngine"
   },
   "noabot": {
@@ -4534,6 +4534,11 @@
    "first_seen": "2026-11-18",
    "last_online": "2026-12-02",
    "username": "NOWBOY-CHESS-ROBOT"
+  },
+  "nullpointerengine": {
+   "first_seen": "2026-12-12",
+   "last_online": "2026-12-12",
+   "username": "NullpointerEngine"
   },
   "nvilacla": {
    "first_seen": "2026-12-05",
@@ -5412,7 +5417,7 @@
   },
   "rubus": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "Rubus"
   },
   "rubyai": {
@@ -7302,7 +7307,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-12T14:43:09Z",
+  "checked_at": "2026-12-12T15:43:08Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7348,7 +7353,6 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "boberchessbot",
@@ -7373,7 +7377,6 @@
    "chamberiajedrez",
    "charibot",
    "chatgpt5_5",
-   "chatgpt6_chess",
    "cheng-4",
    "cheng-4-nn",
    "chessai4f",
@@ -7425,6 +7428,9 @@
    "demen100ns-bot",
    "devchessplayer-bot",
    "devilfish3030",
+   "devilfishalpha",
+   "devilfishbot",
+   "devilfishzero",
    "devilfishzerotwo",
    "disrespect_fish",
    "dravox",
@@ -7442,6 +7448,7 @@
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
+   "fatihbot",
    "fattorini-bot",
    "felipe_bot_53",
    "fenrirbot",
@@ -7506,7 +7513,6 @@
    "kestrelchess",
    "kestrelstrike",
    "kirinchessbot",
-   "kleobot87",
    "knightpachts",
    "kurganuci",
    "kybot",
@@ -7518,6 +7524,7 @@
    "leelaanyodds",
    "leelajester",
    "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7534,6 +7541,7 @@
    "littlepatricia",
    "littleply",
    "llmate",
+   "lochinbot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -7562,8 +7570,6 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mboobot",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -7598,8 +7604,10 @@
    "nickdrohan",
    "nilatacbot",
    "nittedal",
+   "nnuepointerengine",
    "noabot",
    "notropis",
+   "nullpointerengine",
    "nx_horse",
    "o-rei-cx",
    "octarine-bot",
@@ -7658,11 +7666,12 @@
    "rilke1999",
    "robodoxadrez",
    "rookiemaia",
+   "rookrusty",
    "rosaliaxadrez",
+   "rubus",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
-   "rustintherain",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
@@ -7720,7 +7729,6 @@
    "thunfisch-bot",
    "tigrament",
    "tilapiabot",
-   "tinyairun",
    "to299d",
    "tobyalterego",
    "tonyengine",
@@ -7762,10 +7770,8 @@
    "vortex_bot",
    "vortexaurafarm",
    "waldemar-the-elf",
-   "walpurti",
    "wannalearnbot",
    "weiawaga",
-   "wizard_bot",
    "worstfish",
    "wrenqwen",
    "xen-0",
