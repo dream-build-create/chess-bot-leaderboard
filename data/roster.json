@@ -827,7 +827,7 @@
   },
   "bottios": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-12",
    "username": "Bottios"
   },
   "bottrain": {
@@ -1472,7 +1472,7 @@
   },
   "cowabunga-bot": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "Cowabunga-Bot"
   },
   "craftstockfish": {
@@ -2157,7 +2157,7 @@
   },
   "fattorini-bot": {
    "first_seen": "2026-11-11",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-12",
    "username": "fattorini-bot"
   },
   "fayefish": {
@@ -3932,7 +3932,7 @@
   },
   "mboobot": {
    "first_seen": "2026-10-14",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "Mboobot"
   },
   "mcdonalds1955": {
@@ -5812,7 +5812,7 @@
   },
   "sleepycpu": {
    "first_seen": "2026-11-14",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-12",
    "username": "SleepyCPU"
   },
   "sleepypawnofficial": {
@@ -7015,6 +7015,11 @@
    "last_online": "2026-10-04",
    "username": "wippy-bot"
   },
+  "wizard_bot": {
+   "first_seen": "2026-12-12",
+   "last_online": "2026-12-12",
+   "username": "Wizard_Bot"
+  },
   "wizfishv1": {
    "first_seen": "2026-12-04",
    "last_online": "2026-12-10",
@@ -7267,7 +7272,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-12T09:54:36Z",
+  "checked_at": "2026-12-12T10:43:08Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7301,7 +7306,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7326,6 +7330,7 @@
    "bot_adario",
    "bot_ember",
    "botkill-v18x",
+   "bottios",
    "bubblebot2",
    "bytefish",
    "ca4e",
@@ -7336,6 +7341,7 @@
    "catriever",
    "chamberiajedrez",
    "charibot",
+   "chatgpt5_5",
    "cheng-4",
    "cheng-4-nn",
    "chess_set_manager",
@@ -7361,6 +7367,7 @@
    "compact256",
    "confidencebuilder",
    "cookiebot711",
+   "cowabunga-bot",
    "crapbot",
    "croco_bot",
    "croco_little_bot",
@@ -7372,7 +7379,6 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "davidsguterbot",
@@ -7383,7 +7389,6 @@
    "devchessplayer-bot",
    "devilfish3030",
    "devilfishzerotwo",
-   "diogenes-bot",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -7401,6 +7406,7 @@
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
+   "fattorini-bot",
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
@@ -7457,7 +7463,6 @@
    "kestrelchess",
    "kestrelstrike",
    "kirinchessbot",
-   "kleobot87",
    "kurganuci",
    "kybot",
    "lamprook",
@@ -7499,6 +7504,7 @@
    "mate1-bot",
    "matmoi",
    "maybyen",
+   "mboobot",
    "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
@@ -7528,6 +7534,7 @@
    "negabot",
    "neryba",
    "neurosocute",
+   "newengine2022",
    "nexastrat",
    "nibbleknight",
    "nichteliasbot",
@@ -7563,7 +7570,6 @@
    "pi0w",
    "piebot",
    "piglet_engine",
-   "playagainstmybot",
    "plumbot",
    "ponderbot",
    "prokopakop",
@@ -7596,15 +7602,12 @@
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
-   "rustintherain",
-   "rustyrival",
    "ryu-ishigori",
    "sableengine",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
    "scalaqueen",
-   "schnecken_bot",
    "scipio-bot",
    "scorpionchessbot",
    "shallowredbot",
@@ -7614,10 +7617,10 @@
    "shrevenbot",
    "sim3million",
    "simpleeval",
-   "siromnius",
    "slate-engine",
    "sleepish",
    "sleepmindengine",
+   "sleepycpu",
    "smartysprout",
    "solobot",
    "springerbot",
@@ -7698,7 +7701,9 @@
    "waldemar-the-elf",
    "walpurti",
    "wannalearnbot",
+   "wedge_engine",
    "weiawaga",
+   "wizard_bot",
    "worstfish",
    "wrenqwen",
    "xen-0",
