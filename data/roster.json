@@ -392,7 +392,7 @@
   },
   "attackingordefending": {
    "first_seen": "2026-11-01",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-12",
    "username": "AttackingOrDefending"
   },
   "atwell-chess-bot": {
@@ -1234,6 +1234,11 @@
    "first_seen": "2026-12-03",
    "last_online": "2026-12-07",
    "username": "chessmaxxing_bot"
+  },
+  "chessmind123vip": {
+   "first_seen": "2026-12-12",
+   "last_online": "2026-12-12",
+   "username": "ChessMind123Vip"
   },
   "chessmind_bot": {
    "first_seen": "2026-11-14",
@@ -4002,7 +4007,7 @@
   },
   "miccoengine": {
    "first_seen": "2026-10-29",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "MiccoEngine"
   },
   "michaamateurbot": {
@@ -5357,7 +5362,7 @@
   },
   "rookiemaia": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-12",
    "username": "RookieMaia"
   },
   "rookrusty": {
@@ -6102,7 +6107,7 @@
   },
   "stockfish_bot2": {
    "first_seen": "2026-10-11",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "Stockfish_bot2"
   },
   "stockfish_bot3": {
@@ -7257,7 +7262,7 @@
   },
   "zunder_22": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-12",
    "username": "Zunder_22"
   },
   "zxasdsaasda": {
@@ -7272,7 +7277,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-12T10:43:08Z",
+  "checked_at": "2026-12-12T11:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7305,6 +7310,7 @@
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
+   "attackingordefending",
    "axiom_bot",
    "baby_eubos",
    "ballin-bot",
@@ -7347,10 +7353,12 @@
    "chess_set_manager",
    "chessbook-1",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
+   "chessmind123vip",
    "chesstransformerbot",
    "cheszter",
    "chill4ce",
@@ -7358,6 +7366,7 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
+   "cl4ddy",
    "classical-leela",
    "cloudia-chess",
    "clrsrc_lc0",
@@ -7368,7 +7377,6 @@
    "confidencebuilder",
    "cookiebot711",
    "cowabunga-bot",
-   "crapbot",
    "croco_bot",
    "croco_little_bot",
    "crocodile_bot",
@@ -7387,7 +7395,6 @@
    "deepsquare-ai",
    "demen100ns-bot",
    "devchessplayer-bot",
-   "devilfish3030",
    "devilfishzerotwo",
    "disrespect_fish",
    "dravox",
@@ -7399,9 +7406,7 @@
    "elexunix_chess_bot",
    "elmichess",
    "escacsgba_1",
-   "espercat",
    "esperengine",
-   "esperimental",
    "eubos",
    "fairytailregimebot",
    "falconengine",
@@ -7416,7 +7421,6 @@
    "fschess-engine",
    "gaiachessengine",
    "garbobot",
-   "georgii_ai",
    "geotsibot",
    "giffibot",
    "goldfish-engine",
@@ -7476,7 +7480,6 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
-   "legotechniccontrolpl",
    "less_than_one",
    "levymaia",
    "likeawizard-bot",
@@ -7509,12 +7512,11 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "miccoengine",
    "michaamateurbot",
-   "milanbot",
    "mimirbot",
    "minopponentmoves",
    "mithandros",
-   "mochi-fat",
    "mochi-smol",
    "mochi_bot",
    "moorwen",
@@ -7597,7 +7599,7 @@
    "resolutebot",
    "rilke1999",
    "robodoxadrez",
-   "rookrusty",
+   "rookiemaia",
    "rosaliaxadrez",
    "rubyai",
    "rudim-bot",
@@ -7620,7 +7622,6 @@
    "slate-engine",
    "sleepish",
    "sleepmindengine",
-   "sleepycpu",
    "smartysprout",
    "solobot",
    "springerbot",
@@ -7631,6 +7632,7 @@
    "stoatbot",
    "stockcotsfish",
    "stockdory",
+   "stockfish_bot2",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "streamervschat",
@@ -7655,8 +7657,8 @@
    "thechessblazer",
    "thunfisch-bot",
    "tigrament",
-   "tikifish",
    "tilapiabot",
+   "tinyairun",
    "to299d",
    "tobyalterego",
    "tonyengine",
@@ -7713,7 +7715,8 @@
    "z-o_aspenlabs",
    "zanak-bot",
    "zhugeliangbot",
-   "zion-bot"
+   "zion-bot",
+   "zunder_22"
   ]
  },
  "schema_version": 1
