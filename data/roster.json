@@ -967,7 +967,7 @@
   },
   "caissa-x": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "caissa-x"
   },
   "calciumengine": {
@@ -1152,7 +1152,7 @@
   },
   "chess_set_manager": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "chess_set_manager"
   },
   "chessai4f": {
@@ -4212,7 +4212,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-12",
    "username": "Musashi-thebot"
   },
   "mutlubotbetaaccount": {
@@ -5454,6 +5454,11 @@
    "first_seen": "2026-09-30",
    "last_online": "2026-12-12",
    "username": "Ryu-Ishigori"
+  },
+  "sableengine": {
+   "first_seen": "2026-12-12",
+   "last_online": "2026-12-12",
+   "username": "SableEngine"
   },
   "sacrifice-engine": {
    "first_seen": "2026-11-13",
@@ -7077,7 +7082,7 @@
   },
   "xmasbot": {
    "first_seen": "2026-12-10",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-12",
    "username": "XmasBot"
   },
   "xmtcore": {
@@ -7262,7 +7267,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-12T05:43:11Z",
+  "checked_at": "2026-12-12T06:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7320,15 +7325,17 @@
    "botkill-v18x",
    "bstaf2",
    "bubblebot2",
-   "buddyone-a1",
    "bytefish",
    "ca4e",
+   "caissa-x",
    "cannotcheckmateme",
    "casanchess-nnue",
    "cassidychess-bot",
    "catnail",
    "catriever",
    "charibot",
+   "chatgpt5_5",
+   "chess_set_manager",
    "chessbook-1",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -7340,7 +7347,6 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
-   "cl4ddy",
    "classical-leela",
    "cloudia-chess",
    "clrsrc_lc0",
@@ -7415,13 +7421,13 @@
    "humaia",
    "humaia-strong",
    "hydrabot3141",
-   "hyperdalix",
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
    "io-bot",
+   "ironfang",
    "iskelt-corax",
    "iwantcheckmate-ai",
    "jamchess_app",
@@ -7444,6 +7450,7 @@
    "kestrelchess",
    "kestrelstrike",
    "kirinchessbot",
+   "kittyenginev5",
    "kulubot",
    "kurganuci",
    "kybot",
@@ -7504,6 +7511,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -7554,7 +7562,6 @@
    "ptit-biscuit",
    "puisne",
    "pzchessbot",
-   "queensgambot",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
@@ -7571,6 +7578,7 @@
    "rilke1999",
    "robodoxadrez",
    "rodent-iv",
+   "rookrusty",
    "rosaliaxadrez",
    "rubyai",
    "rudim-bot",
@@ -7578,6 +7586,7 @@
    "rust-in-pieces-nnue",
    "rustyrival",
    "ryu-ishigori",
+   "sableengine",
    "sardinebot",
    "sargon-1ply",
    "sargon-3ply",
@@ -7599,6 +7608,7 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7610,7 +7620,6 @@
    "stockfishlowdepth",
    "stockfishroulettebot",
    "streamervschat",
-   "strix_bot",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
@@ -7630,7 +7639,6 @@
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
-   "throrbjorn",
    "thunfisch-bot",
    "tikifish",
    "tilapiabot",
@@ -7681,14 +7689,13 @@
    "worstfish",
    "wrenqwen",
    "xen-0",
-   "xod_fin",
+   "xmasbot",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
    "zanak-bot",
    "zhugeliangbot",
-   "zion-bot",
-   "zuhammet"
+   "zion-bot"
   ]
  },
  "schema_version": 1
