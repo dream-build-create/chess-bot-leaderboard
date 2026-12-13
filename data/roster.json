@@ -587,7 +587,7 @@
   },
   "bit-fish8": {
    "first_seen": "2026-11-01",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-13",
    "username": "Bit-Fish8"
   },
   "bitarena": {
@@ -975,6 +975,11 @@
    "last_online": "2026-11-07",
    "username": "CalciumEngine"
   },
+  "calibanbot": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "CalibanBot"
+  },
   "calico1": {
    "first_seen": "2026-09-29",
    "last_online": "2026-11-04",
@@ -1207,7 +1212,7 @@
   },
   "chessgeniusbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "ChessGeniusBot"
   },
   "chessiverse_ethan": {
@@ -1695,6 +1700,11 @@
    "last_online": "2026-11-08",
    "username": "DeepFish26"
   },
+  "deepseekbot": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "DeepSeekBot"
+  },
   "deepsquare-ai": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-13",
@@ -2127,7 +2137,7 @@
   },
   "european_chess_bot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "European_Chess_Bot"
   },
   "evancipher": {
@@ -3787,7 +3797,7 @@
   },
   "magicmanic": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "magicmanic"
   },
   "mahixbot": {
@@ -7397,7 +7407,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-13T11:43:08Z",
+  "checked_at": "2026-12-13T12:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7407,7 +7417,6 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
-   "alarm2001",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -7440,8 +7449,10 @@
    "bertbot",
    "bfiedler-bot",
    "bhaaibot",
+   "bit-fish8",
    "bitbitbot",
    "bluemoonbot",
+   "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
    "boberchessbot",
@@ -7456,6 +7467,7 @@
    "bubblebot2",
    "bytefish",
    "ca4e",
+   "calibanbot",
    "cannotcheckmateme",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -7465,8 +7477,11 @@
    "cheng-4",
    "cheng-4-nn",
    "chessai4f",
+   "chessailab",
    "chessbook-1",
+   "chessbotbuddy",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -7504,6 +7519,7 @@
    "davidsguterbot",
    "debzero",
    "deepbecky",
+   "deepseekbot",
    "deepsquare-ai",
    "deepzugzwangbot",
    "defenchessofficial",
@@ -7530,6 +7546,7 @@
    "espercat",
    "esperimental",
    "eubos",
+   "european_chess_bot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -7557,6 +7574,7 @@
    "grandmasters_1",
    "grindfish",
    "gryndor",
+   "guitarfish-engine",
    "halcyonbot",
    "homoludensbot",
    "honzovy-sachy",
@@ -7572,7 +7590,6 @@
    "io-bot",
    "ironrook_bot",
    "iskelt-corax",
-   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -7610,6 +7627,7 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
+   "legotechniccontrolpl",
    "less_than_one",
    "leviathanengine",
    "levymaia",
@@ -7624,6 +7642,7 @@
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
+   "magicmanic",
    "mahixbot",
    "maia1",
    "maia3-79m_1400",
@@ -7657,7 +7676,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
@@ -7686,7 +7704,6 @@
    "pacu_bot",
    "pangubot",
    "panic-fish",
-   "partner27",
    "partner3615diago",
    "patriciabot",
    "patzerbot135",
@@ -7778,7 +7795,6 @@
    "stupiditybot",
    "styx-chess",
    "styx_reckless",
-   "subject_ayanokoji",
    "subnorbot",
    "sunfish-engine",
    "sunfish-nnue-engine",
@@ -7793,10 +7809,8 @@
    "tente8x",
    "territorybot",
    "the_chessmaster_3000",
-   "thechessblazer",
    "throrbjorn",
    "thunfisch-bot",
-   "tichonps5",
    "tigrament",
    "tilapiabot",
    "tinyairun",
@@ -7821,7 +7835,6 @@
    "twosillypandas",
    "ultrabrick",
    "uncrownedclown",
-   "unicorn_attacker",
    "unimark",
    "ursus_bot",
    "usunfish",
@@ -7846,6 +7859,7 @@
    "wannalearnbot",
    "wedge_engine",
    "weiawaga",
+   "wizfishv1",
    "worstfish",
    "wrenqwen",
    "xen-0",
