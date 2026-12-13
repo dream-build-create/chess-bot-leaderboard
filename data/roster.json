@@ -1480,6 +1480,11 @@
    "last_online": "2026-10-19",
    "username": "CosetteBot"
   },
+  "cosmicspace1": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "CosmicSpace1"
+  },
   "cowabunga-bot": {
    "first_seen": "2026-12-05",
    "last_online": "2026-12-12",
@@ -2222,7 +2227,7 @@
   },
   "ferrook": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "Ferrook"
   },
   "fetacompli": {
@@ -6970,6 +6975,11 @@
    "last_online": "2026-10-31",
    "username": "voidbotV2"
   },
+  "voidedfish": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "VoidedFish"
+  },
   "voigtsbach": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-13",
@@ -7342,7 +7352,7 @@
   },
   "zuhammet": {
    "first_seen": "2026-10-28",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "Zuhammet"
   },
   "zunder_22": {
@@ -7362,7 +7372,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-13T08:43:13Z",
+  "checked_at": "2026-12-13T09:43:18Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7372,7 +7382,6 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
-   "ailenbot",
    "alarm2001",
    "alehkine_cat",
    "alexandrya",
@@ -7387,6 +7396,7 @@
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
+   "apexchess-bot",
    "aposeij",
    "arasanx",
    "arkchessbot",
@@ -7395,6 +7405,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7424,7 +7435,6 @@
    "bubblebot2",
    "bytefish",
    "ca4e",
-   "caissa-x",
    "cannotcheckmateme",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -7457,6 +7467,7 @@
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
+   "cosmicspace1",
    "croco_bot",
    "croco_little_bot",
    "crocodile_bot",
@@ -7469,6 +7480,7 @@
    "dala-900",
    "darkdayonip",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -7504,9 +7516,9 @@
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
-   "fatihbot",
    "felipe_bot_53",
    "fenrirbot",
+   "ferrook",
    "fetacompli",
    "flounderbot",
    "flower-queen",
@@ -7519,13 +7531,12 @@
    "giffibot",
    "goldfish-engine",
    "goliaths3",
+   "goopis",
    "gopandafish",
    "grail-bot",
    "grandmasters_1",
    "grindfish",
-   "grisanbela",
    "gryndor",
-   "guitarfish-engine",
    "halcyonbot",
    "homoludensbot",
    "honzovy-sachy",
@@ -7570,6 +7581,7 @@
    "laura-bot",
    "learnfish",
    "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7625,13 +7637,11 @@
    "mudskipperbot",
    "munzurbot2",
    "musashi-thebot",
-   "museplayschess",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
    "negabot",
-   "neryba",
    "neurosocute",
    "nexastrat",
    "nibbleknight",
@@ -7703,10 +7713,10 @@
    "rookiemaia",
    "rookrusty",
    "rosaliaxadrez",
-   "rubus",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
+   "rustintherain",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
@@ -7733,7 +7743,6 @@
    "smartysprout",
    "solobot",
    "sparkchessengine",
-   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7806,6 +7815,7 @@
    "viet-ai",
    "vietnamesecoffee",
    "virutor",
+   "voidedfish",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
@@ -7825,7 +7835,8 @@
    "zero-dot",
    "zhugeliangbot",
    "zion-bot",
-   "zoo_amrica"
+   "zoo_amrica",
+   "zuhammet"
   ]
  },
  "schema_version": 1
