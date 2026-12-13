@@ -1912,7 +1912,7 @@
   },
   "duckchessengine": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "DuckChessEngine"
   },
   "duckish": {
@@ -2432,7 +2432,7 @@
   },
   "georgii_ai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "georgii_ai"
   },
   "geotsibot": {
@@ -4179,6 +4179,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-12-13",
    "username": "morabandbot"
+  },
+  "mossthebot": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "MossTheBot"
   },
   "mostlyhuman1900": {
    "first_seen": "2026-09-27",
@@ -7337,7 +7342,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-13T02:43:09Z",
+  "checked_at": "2026-12-13T03:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7371,7 +7376,6 @@
    "azally",
    "baby_eubos",
    "ballin-bot",
-   "barbabrancabot",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -7413,7 +7417,6 @@
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
-   "chessneuralnetwork",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -7440,13 +7443,11 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
    "davidsguterbot",
    "debzero",
-   "deepbecky",
    "deepsquare-ai",
    "deepzugzwangbot",
    "defenchessofficial",
@@ -7464,6 +7465,7 @@
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
+   "duckchessengine",
    "edwardkillick",
    "eigenmann-chess",
    "elexunix_chess_bot",
@@ -7485,6 +7487,7 @@
    "fschess-engine",
    "gaiachessengine",
    "garbobot",
+   "georgii_ai",
    "geotsibot",
    "ghidorah_x",
    "giffibot",
@@ -7551,7 +7554,6 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
-   "legotechniccontrolpl",
    "less_than_one",
    "leviathanengine",
    "levymaia",
@@ -7595,12 +7597,14 @@
    "mochi_bot",
    "moorwen",
    "morabandbot",
+   "mossthebot",
    "mostlyhuman1900",
    "motor-0",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -7708,7 +7712,6 @@
    "squarefish-900",
    "sselvakumaran-bot",
    "stardustengine",
-   "stargazerengine",
    "stickshark99",
    "stoatbot",
    "stockconda",
@@ -7738,7 +7741,6 @@
    "throrbjorn",
    "thunfisch-bot",
    "tigrament",
-   "tikifish",
    "tilapiabot",
    "to299d",
    "tobyalterego",
