@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -967,7 +967,7 @@
   },
   "caissa-x": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "caissa-x"
   },
   "calciumengine": {
@@ -1242,7 +1242,7 @@
   },
   "chessmind123vip": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "ChessMind123Vip"
   },
   "chessmind_bot": {
@@ -4280,6 +4280,11 @@
    "last_online": "2026-12-13",
    "username": "Musashi-thebot"
   },
+  "museplayschess": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "MusePlaysChess"
+  },
   "mutlubotbetaaccount": {
    "first_seen": "2026-11-27",
    "last_online": "2026-12-11",
@@ -5832,7 +5837,7 @@
   },
   "simple-bot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-15",
+   "last_online": "2026-12-13",
    "username": "simple-bot"
   },
   "simple_chess_lab": {
@@ -7062,7 +7067,7 @@
   },
   "wedge_engine": {
    "first_seen": "2026-10-22",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "wedge_engine"
   },
   "weeebot": {
@@ -7332,7 +7337,7 @@
   },
   "zoo_amrica": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-13",
    "username": "Zoo_amrica"
   },
   "zuhammet": {
@@ -7357,8 +7362,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-13T07:43:09Z",
+  "checked_at": "2026-12-13T08:43:13Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
@@ -7366,6 +7372,7 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "ailenbot",
    "alarm2001",
    "alehkine_cat",
    "alexandrya",
@@ -7417,6 +7424,7 @@
    "bubblebot2",
    "bytefish",
    "ca4e",
+   "caissa-x",
    "cannotcheckmateme",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -7425,7 +7433,6 @@
    "charibot",
    "cheng-4",
    "cheng-4-nn",
-   "chess_set_manager",
    "chessai4f",
    "chessbook-1",
    "chesschildren",
@@ -7433,6 +7440,7 @@
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
+   "chessmind123vip",
    "chesstransformerbot",
    "cheszter",
    "chill4ce",
@@ -7511,7 +7519,6 @@
    "giffibot",
    "goldfish-engine",
    "goliaths3",
-   "goopis",
    "gopandafish",
    "grail-bot",
    "grandmasters_1",
@@ -7546,7 +7553,6 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
-   "jychessbot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
@@ -7564,7 +7570,6 @@
    "laura-bot",
    "learnfish",
    "leelaknightodds",
-   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7599,7 +7604,6 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -7621,6 +7625,7 @@
    "mudskipperbot",
    "munzurbot2",
    "musashi-thebot",
+   "museplayschess",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -7702,7 +7707,6 @@
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
-   "rustintherain",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
@@ -7714,13 +7718,13 @@
    "schnecken_bot",
    "scipio-bot",
    "scorpionchessbot",
-   "sftv3_mcts",
    "shallowredbot",
    "sharprustic",
    "sharptools",
    "shayanytbot",
    "shedletskybot",
    "sim3million",
+   "simple-bot",
    "simplechessengine",
    "simpleeval",
    "slate-engine",
@@ -7728,6 +7732,8 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
+   "sparkchessengine",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -7738,7 +7744,6 @@
    "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
-   "stockfishroulettebot",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
@@ -7782,6 +7787,7 @@
    "twitchplayschess67",
    "twosillypandas",
    "ultrabrick",
+   "uncrownedclown",
    "unimark",
    "ursus_bot",
    "usunfish",
@@ -7805,6 +7811,7 @@
    "vortexaurafarm",
    "waldemar-the-elf",
    "wannalearnbot",
+   "wedge_engine",
    "weiawaga",
    "worstfish",
    "wrenqwen",
@@ -7818,7 +7825,7 @@
    "zero-dot",
    "zhugeliangbot",
    "zion-bot",
-   "zunder_22"
+   "zoo_amrica"
   ]
  },
  "schema_version": 1
