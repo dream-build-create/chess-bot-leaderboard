@@ -1267,7 +1267,7 @@
   },
   "chessmindbot": {
    "first_seen": "2026-11-13",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-13",
    "username": "ChessMindBot"
   },
   "chessmode-go": {
@@ -2134,6 +2134,11 @@
    "first_seen": "2026-12-07",
    "last_online": "2026-12-13",
    "username": "Esperimental"
+  },
+  "estrogenbot": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "estrogenbot"
   },
   "eubos": {
    "first_seen": "2026-09-27",
@@ -4830,6 +4835,11 @@
    "last_online": "2026-12-06",
    "username": "Paragon_BOT"
   },
+  "parallaxengine": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "ParallaxEngine"
+  },
   "parmenidesengine": {
    "first_seen": "2026-11-30",
    "last_online": "2026-12-13",
@@ -6002,7 +6012,7 @@
   },
   "smartfellaplusbot": {
    "first_seen": "2026-11-30",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "SmartfellaPlusBot"
   },
   "smartysprout": {
@@ -7107,7 +7117,7 @@
   },
   "walpurti": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "walpurti"
   },
   "wannalearnbot": {
@@ -7452,7 +7462,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-13T22:43:08Z",
+  "checked_at": "2026-12-13T23:43:09Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7486,6 +7496,7 @@
    "azzbot",
    "baby_eubos",
    "ballin-bot",
+   "barbabrancabot",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -7521,13 +7532,12 @@
    "catriever",
    "charibot",
    "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
-   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
+   "chessmindbot",
    "chessneuralnetwork",
    "cheszter",
    "chill4ce",
@@ -7584,6 +7594,7 @@
    "escacsgba_1",
    "espercat",
    "esperimental",
+   "estrogenbot",
    "eubos",
    "fairytailregimebot",
    "falconengine",
@@ -7614,7 +7625,6 @@
    "halcyonbot",
    "halcyone_1_0_0",
    "hardrok",
-   "hipogula",
    "homoludensbot",
    "humaia",
    "humaia-strong",
@@ -7715,11 +7725,9 @@
    "negabot",
    "neryba",
    "neurosocute",
-   "newengine2022",
    "nexastrat",
    "nibbleknight",
    "nichteliasbot",
-   "nickdrohan",
    "nilatacbot",
    "nittedal",
    "noabot",
@@ -7728,14 +7736,13 @@
    "o-rei-cx",
    "octarine-bot",
    "odonata-bot",
-   "ojdaw",
-   "ojdaw1",
    "onechessbot",
    "onezenpanda",
    "owenbot",
    "pacu_bot",
    "pangubot",
    "panic-fish",
+   "parallaxengine",
    "partner27",
    "partner3615diago",
    "patriciabot",
@@ -7784,8 +7791,10 @@
    "rookrusty",
    "rubyai",
    "rudim-bot",
+   "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
+   "s1hn",
    "sableengine",
    "sargon-1ply",
    "sargon-3ply",
@@ -7805,6 +7814,7 @@
    "slate-engine",
    "sleepish",
    "sleepmindengine",
+   "smartfellaplusbot",
    "smartysprout",
    "solobot",
    "spiderbotchess",
@@ -7880,6 +7890,7 @@
    "vortex_bot",
    "vortexaurafarm",
    "waldemar-the-elf",
+   "walpurti",
    "wannalearnbot",
    "weiawaga",
    "worstfish",
