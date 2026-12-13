@@ -125,6 +125,11 @@
    "last_online": "2026-10-19",
    "username": "aivean"
   },
+  "ajankitir": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "AjanKitir"
+  },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
    "last_online": "2026-12-12",
@@ -677,7 +682,7 @@
   },
   "bobby_pcolla": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-13",
    "username": "bobby_pcolla"
   },
   "boberchessbot": {
@@ -4060,6 +4065,11 @@
    "last_online": "2026-11-04",
    "username": "Meccedo"
   },
+  "mechanymphia": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "MechaNymphia"
+  },
   "mega-noob-bot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-13",
@@ -5162,7 +5172,7 @@
   },
   "pruningbot": {
    "first_seen": "2026-10-17",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-13",
    "username": "pruningBot"
   },
   "pseudo-0": {
@@ -6465,6 +6475,11 @@
    "last_online": "2026-12-05",
    "username": "TaubertdieTaubeJS"
   },
+  "taudambot": {
+   "first_seen": "2026-12-13",
+   "last_online": "2026-12-13",
+   "username": "Taudambot"
+  },
   "tchessbot": {
    "first_seen": "2026-09-28",
    "last_online": "2026-09-29",
@@ -7432,9 +7447,8 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-13T20:43:09Z",
+  "checked_at": "2026-12-13T21:43:08Z",
   "ids": [
-   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aetherbot",
@@ -7443,12 +7457,12 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "ajankitir",
    "alarm2001",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
    "alieknek",
-   "alliethechessbot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7464,6 +7478,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
@@ -7480,6 +7495,7 @@
    "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
+   "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
    "boris-trapsky",
@@ -7495,7 +7511,6 @@
    "ca4e",
    "calibanbot",
    "cannotcheckmateme",
-   "carmin-brilliant",
    "casanchess-nnue",
    "cassidychess-bot",
    "catnail",
@@ -7503,10 +7518,8 @@
    "charibot",
    "chess_set_manager",
    "chessai4f",
-   "chessailab",
    "chessbook-1",
    "chessbotbuddy",
-   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -7596,7 +7609,6 @@
    "halcyonbot",
    "halcyone_1_0_0",
    "hardrok",
-   "hipogula",
    "homoludensbot",
    "humaia",
    "humaia-strong",
@@ -7621,7 +7633,6 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
-   "jychessbot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
@@ -7630,7 +7641,6 @@
    "kestrelenginebot",
    "kestrelstrike",
    "kirinchessbot",
-   "kittyenginev5",
    "kurganuci",
    "kybot",
    "lamprook",
@@ -7676,8 +7686,8 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mcdonalds1955",
    "mdbot",
+   "mechanymphia",
    "mega-noob-bot",
    "melsh_bot",
    "michaamateurbot",
@@ -7694,6 +7704,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -7741,9 +7752,11 @@
    "piglet_engine",
    "plumbot",
    "ponderbot",
+   "pontiengine",
    "potential_engine",
    "prokopakop",
    "prosperobot",
+   "pruningbot",
    "psion-chess",
    "ptit-biscuit",
    "puisne",
@@ -7765,10 +7778,10 @@
    "rodrisala-bot",
    "rookiemaia",
    "rookrusty",
+   "rubus",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
-   "rustypigeon",
    "ryu-ishigori",
    "sableengine",
    "sargon-1ply",
@@ -7785,7 +7798,6 @@
    "sim3million",
    "simple-bot",
    "simplechessengine",
-   "simpleeval",
    "slate-engine",
    "sleepish",
    "sleepmindengine",
@@ -7801,7 +7813,6 @@
    "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
-   "stonechessgo",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
@@ -7818,6 +7829,7 @@
    "tallikebot",
    "tallikebotv2",
    "tandavbot",
+   "taudambot",
    "tente-v2",
    "tente8x",
    "territorybot",
