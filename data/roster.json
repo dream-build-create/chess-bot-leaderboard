@@ -1022,7 +1022,7 @@
   },
   "capitolbot": {
    "first_seen": "2026-12-04",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "CapitolBot"
   },
   "caprastar": {
@@ -1387,7 +1387,7 @@
   },
   "claude_bot-1": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "CLAUDE_BOT-1"
   },
   "claudyengine": {
@@ -2147,7 +2147,7 @@
   },
   "estrogenbot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "estrogenbot"
   },
   "eubos": {
@@ -3847,7 +3847,7 @@
   },
   "magicmanic": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "magicmanic"
   },
   "mahixbot": {
@@ -6095,6 +6095,11 @@
    "last_online": "2026-12-03",
    "username": "SociopathChess"
   },
+  "sockfishengine": {
+   "first_seen": "2026-12-14",
+   "last_online": "2026-12-14",
+   "username": "SockfishEngine"
+  },
   "softacornbot": {
    "first_seen": "2026-10-13",
    "last_online": "2026-10-13",
@@ -7200,6 +7205,11 @@
    "last_online": "2026-12-12",
    "username": "Weledar-bot"
   },
+  "weyew1": {
+   "first_seen": "2026-12-14",
+   "last_online": "2026-12-14",
+   "username": "Weyew1"
+  },
   "wildorderbot": {
    "first_seen": "2026-09-28",
    "last_online": "2026-11-13",
@@ -7487,10 +7497,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-14T13:43:10Z",
+  "checked_at": "2026-12-14T14:43:16Z",
   "ids": [
    "aaronsengine",
-   "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
@@ -7498,7 +7507,6 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
-   "ajankitir",
    "ajedrezchamberi",
    "alehkine_cat",
    "alexandrya",
@@ -7543,7 +7551,6 @@
    "boberchessbot",
    "bongaclang",
    "boris-trapsky",
-   "bot-caissal2",
    "bot913",
    "bot_adario",
    "bot_ember",
@@ -7555,7 +7562,7 @@
    "ca4e",
    "calibanbot",
    "cannotcheckmateme",
-   "carmin-brilliant",
+   "capitolbot",
    "casanchess-nnue",
    "cassidychess-bot",
    "catnail",
@@ -7581,7 +7588,7 @@
    "cinder-bot",
    "cl4ddy",
    "classical-leela",
-   "clockworkengine",
+   "claude_bot-1",
    "cloudia-chess",
    "clrsrc_lc0",
    "coach_uci",
@@ -7630,8 +7637,8 @@
    "espercat",
    "esperengine",
    "esperimental",
+   "estrogenbot",
    "eubos",
-   "eunoiabot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -7640,16 +7647,17 @@
    "fenrirbot",
    "fetacompli",
    "fischer_bench",
+   "fischerrosenwald1956",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
-   "gambitonlybot",
    "garbobot",
    "gazihamle",
    "geotsibot",
    "germaz",
+   "ghidorah_x",
    "giffibot",
    "goldfish-engine",
    "goliaths3",
@@ -7673,7 +7681,6 @@
    "ilovecatgirl",
    "incipit_bot",
    "io-bot",
-   "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -7694,8 +7701,10 @@
    "karl-engine-v1",
    "kern-0",
    "kestrelchess",
+   "kestrelenginebot",
    "kestrelstrike",
    "kirinchessbot",
+   "kittyenginev5",
    "kurganuci",
    "kybot",
    "lamprook",
@@ -7712,18 +7721,20 @@
    "leelonardo",
    "lentuschess",
    "less_than_one",
-   "leviathanengine",
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
    "little-0",
    "littlepatricia",
+   "littleply",
    "lochinbot",
    "louischess48-6k",
    "lukebot",
+   "luminexbot",
    "lunaenginechess",
    "lynx_bot",
    "maello_bot",
+   "magicmanic",
    "mahixbot",
    "maia1",
    "maia3-79m_1400",
@@ -7751,7 +7762,6 @@
    "mochi-fat",
    "mochi_bot",
    "moorwen",
-   "morabandbot",
    "mostlyhuman1900",
    "mrcoachbot",
    "mrdeepseekgpt",
@@ -7830,7 +7840,6 @@
    "renegadeengine",
    "resolutebot",
    "rilke1999",
-   "robodoxadrez",
    "rodrisala-bot",
    "rookiemaia",
    "rubyai",
@@ -7857,6 +7866,7 @@
    "sleepish",
    "sleepmindengine",
    "smartysprout",
+   "sockfishengine",
    "solobot",
    "springerbot",
    "squarefish-900",
@@ -7938,11 +7948,13 @@
    "wannalearnbot",
    "wedge_engine",
    "weiawaga",
+   "weyew1",
    "wizfishv1",
    "worstfish",
    "wrenqwen",
    "wustite",
    "xen-0",
+   "xod_fin",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
