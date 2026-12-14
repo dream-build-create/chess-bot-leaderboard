@@ -132,7 +132,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-14",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -740,6 +740,11 @@
    "last_online": "2026-11-24",
    "username": "Bot1nokk"
   },
+  "bot21098": {
+   "first_seen": "2026-12-14",
+   "last_online": "2026-12-14",
+   "username": "BOT21098"
+  },
   "bot5551": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-14",
@@ -1087,7 +1092,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-14",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -3237,7 +3242,7 @@
   },
   "kempelenengine": {
    "first_seen": "2026-10-26",
-   "last_online": "2026-11-21",
+   "last_online": "2026-12-14",
    "username": "KempelenEngine"
   },
   "kepler_bot": {
@@ -4582,7 +4587,7 @@
   },
   "nimbuspl": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-14",
    "username": "NimbusPL"
   },
   "nittedal": {
@@ -7477,9 +7482,10 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-14T09:43:09Z",
+  "checked_at": "2026-12-14T10:43:16Z",
   "ids": [
    "aaronsengine",
+   "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
@@ -7487,6 +7493,7 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "ajedrezchamberi",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -7519,13 +7526,16 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
+   "black-icebot",
    "bluemoonbot",
+   "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
    "boris-trapsky",
+   "bot21098",
    "bot913",
    "bot_adario",
    "bot_ember",
@@ -7542,6 +7552,7 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "chengine_rookery",
    "chess_set_manager",
@@ -7589,7 +7600,6 @@
    "deepzugzwangbot",
    "demen100ns-bot",
    "devchessplayer-bot",
-   "diogenes-bot",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -7610,7 +7620,6 @@
    "fenrirbot",
    "fetacompli",
    "fischer_bench",
-   "fischerrosenwald1956",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7640,7 +7649,6 @@
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
-   "imacg3-400mhz",
    "incipit_bot",
    "io-bot",
    "ironrook_bot",
@@ -7662,9 +7670,9 @@
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
+   "kempelenengine",
    "kern-0",
    "kestrelchess",
-   "kestrelenginebot",
    "kestrelstrike",
    "kirinchessbot",
    "kurganuci",
@@ -7688,7 +7696,6 @@
    "lilitbot",
    "little-0",
    "littlepatricia",
-   "littleply",
    "louischess48-6k",
    "lukebot",
    "lunaenginechess",
@@ -7739,6 +7746,7 @@
    "nibbleknight",
    "nichteliasbot",
    "nilatacbot",
+   "nimbuspl",
    "nittedal",
    "nnueisaura",
    "noabot",
@@ -7830,7 +7838,6 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
-   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -7864,7 +7871,6 @@
    "tente8x",
    "territorybot",
    "the_chessmaster_3000",
-   "throrbjorn",
    "thunfisch-bot",
    "tilapiabot",
    "to299d",
