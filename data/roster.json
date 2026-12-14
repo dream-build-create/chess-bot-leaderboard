@@ -272,7 +272,7 @@
   },
   "aoi-flow": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "AOI-Flow"
   },
   "apexbot": {
@@ -1367,7 +1367,7 @@
   },
   "cl4ddy": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "cl4ddy"
   },
   "classic_bot-v2": {
@@ -1412,7 +1412,7 @@
   },
   "clockworkengine": {
    "first_seen": "2026-11-02",
-   "last_online": "2026-11-02",
+   "last_online": "2026-12-14",
    "username": "ClockworkEngine"
   },
   "cloudia-chess": {
@@ -2157,7 +2157,7 @@
   },
   "eunoiabot": {
    "first_seen": "2026-11-02",
-   "last_online": "2026-11-13",
+   "last_online": "2026-12-14",
    "username": "EunoiaBot"
   },
   "european_chess_bot": {
@@ -6722,7 +6722,7 @@
   },
   "torombot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "ToromBot"
   },
   "torre-s3": {
@@ -7007,7 +7007,7 @@
   },
   "veloct-v8": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-14",
    "username": "VeloCT-V8"
   },
   "veloct_base": {
@@ -7177,7 +7177,7 @@
   },
   "wedge_engine": {
    "first_seen": "2026-10-22",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "wedge_engine"
   },
   "weeebot": {
@@ -7487,9 +7487,10 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-14T12:43:10Z",
+  "checked_at": "2026-12-14T13:43:10Z",
   "ids": [
    "aaronsengine",
+   "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
@@ -7497,12 +7498,14 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "ajankitir",
    "ajedrezchamberi",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7510,6 +7513,7 @@
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
+   "aoi-flow",
    "aposeij",
    "arasanx",
    "arkchessbot",
@@ -7575,7 +7579,9 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
+   "cl4ddy",
    "classical-leela",
+   "clockworkengine",
    "cloudia-chess",
    "clrsrc_lc0",
    "coach_uci",
@@ -7605,6 +7611,11 @@
    "deepzugzwangbot",
    "demen100ns-bot",
    "devchessplayer-bot",
+   "devilfish3030",
+   "devilfishalpha",
+   "devilfishbot",
+   "devilfishzero",
+   "devilfishzerotwo",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -7620,6 +7631,7 @@
    "esperengine",
    "esperimental",
    "eubos",
+   "eunoiabot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -7628,7 +7640,6 @@
    "fenrirbot",
    "fetacompli",
    "fischer_bench",
-   "fischerrosenwald1956",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7651,6 +7662,7 @@
    "gryndor",
    "guitarfish-engine",
    "halcyonbot",
+   "hardrok",
    "homoludensbot",
    "humaia",
    "humaia-strong",
@@ -7660,6 +7672,7 @@
    "icarus-bot",
    "ilovecatgirl",
    "incipit_bot",
+   "io-bot",
    "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
@@ -7691,7 +7704,6 @@
    "laura-bot",
    "learnfish",
    "leelaknightodds",
-   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7706,6 +7718,7 @@
    "lilitbot",
    "little-0",
    "littlepatricia",
+   "lochinbot",
    "louischess48-6k",
    "lukebot",
    "lunaenginechess",
@@ -7845,7 +7858,6 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
-   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -7886,6 +7898,7 @@
    "tobyalterego",
    "tonyengine",
    "topasbot",
+   "torombot",
    "trainer-bot",
    "trenerhetman",
    "trident-bot",
@@ -7911,6 +7924,7 @@
    "variantsbot",
    "varunswaika-engine",
    "vektr64",
+   "veloct-v8",
    "vic98lg",
    "vicentlittle",
    "vidbot",
@@ -7922,18 +7936,19 @@
    "waldemar-the-elf",
    "walpurti",
    "wannalearnbot",
+   "wedge_engine",
    "weiawaga",
    "wizfishv1",
    "worstfish",
    "wrenqwen",
    "wustite",
    "xen-0",
-   "xod_fin",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
    "zanak-bot",
    "zehnter",
+   "zero-dot",
    "zhugeliangbot",
    "zion-bot"
   ]
