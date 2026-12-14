@@ -715,6 +715,11 @@
    "last_online": "2026-12-14",
    "username": "BorkaTower"
   },
+  "bot-caissal2": {
+   "first_seen": "2026-12-14",
+   "last_online": "2026-12-14",
+   "username": "BOT-Caissal2"
+  },
   "bot-kut": {
    "first_seen": "2026-11-18",
    "last_online": "2026-12-03",
@@ -2442,7 +2447,7 @@
   },
   "gambitonlybot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-14",
    "username": "GambitOnlyBot"
   },
   "gambittai": {
@@ -3617,7 +3622,7 @@
   },
   "lentuschess": {
    "first_seen": "2026-11-15",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-14",
    "username": "LentusChess"
   },
   "leol-bot": {
@@ -6667,7 +6672,7 @@
   },
   "tinyairun": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "tinyairun"
   },
   "tinynnue-bot": {
@@ -7482,7 +7487,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-14T10:43:16Z",
+  "checked_at": "2026-12-14T11:43:10Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7535,12 +7540,11 @@
    "boberchessbot",
    "bongaclang",
    "boris-trapsky",
-   "bot21098",
+   "bot-caissal2",
    "bot913",
    "bot_adario",
    "bot_ember",
    "botkill-v18x",
-   "botkingteam33",
    "bottios",
    "bretemabot",
    "bubblebot2",
@@ -7556,6 +7560,7 @@
    "charibot",
    "chengine_rookery",
    "chess_set_manager",
+   "chessai4f",
    "chessbook-1",
    "chessgeniusbot",
    "chessiverse_ethan",
@@ -7587,7 +7592,6 @@
    "dala-2000",
    "dala-700",
    "dala-900",
-   "darkdayonip",
    "darkelectronbot",
    "darkonweakbot",
    "darwin-chess-bot",
@@ -7600,6 +7604,11 @@
    "deepzugzwangbot",
    "demen100ns-bot",
    "devchessplayer-bot",
+   "devilfish3030",
+   "devilfishalpha",
+   "devilfishbot",
+   "devilfishzero",
+   "devilfishzerotwo",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -7611,6 +7620,9 @@
    "elexunix_chess_bot",
    "elmichess",
    "escacsgba_1",
+   "espercat",
+   "esperengine",
+   "esperimental",
    "eubos",
    "fairytailregimebot",
    "falconengine",
@@ -7625,6 +7637,7 @@
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
+   "gambitonlybot",
    "garbobot",
    "gazihamle",
    "geotsibot",
@@ -7670,7 +7683,6 @@
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
-   "kempelenengine",
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
@@ -7690,12 +7702,15 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
+   "lentuschess",
    "less_than_one",
+   "leviathanengine",
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
    "little-0",
    "littlepatricia",
+   "littleply",
    "louischess48-6k",
    "lukebot",
    "lunaenginechess",
@@ -7720,6 +7735,7 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "miccoengine",
    "michaamateurbot",
    "milanbot",
    "mimirbot",
@@ -7741,6 +7757,7 @@
    "ndr1sn",
    "nebubot",
    "negabot",
+   "neryba",
    "neurosocute",
    "nexastrat",
    "nibbleknight",
@@ -7796,7 +7813,6 @@
    "r0bspierre",
    "r4033",
    "radianceengine",
-   "rapidplayero",
    "raspfish",
    "ratsu-bot",
    "raven030",
@@ -7826,11 +7842,9 @@
    "shallowredbot",
    "sharprustic",
    "sharptools",
-   "shayanytbot",
    "shedletskybot",
    "sim3million",
    "simple-bot",
-   "simplechessengine",
    "simpleeval",
    "siromnius",
    "slate-engine",
@@ -7873,6 +7887,7 @@
    "the_chessmaster_3000",
    "thunfisch-bot",
    "tilapiabot",
+   "tinyairun",
    "to299d",
    "tobyalterego",
    "tonyengine",
@@ -7925,8 +7940,7 @@
    "zanak-bot",
    "zehnter",
    "zhugeliangbot",
-   "zion-bot",
-   "zoo_amrica"
+   "zion-bot"
   ]
  },
  "schema_version": 1
