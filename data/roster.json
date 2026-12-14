@@ -27,7 +27,7 @@
   },
   "abcd_engine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "abcd_engine"
   },
   "abdcebot": {
@@ -2275,6 +2275,11 @@
    "last_online": "2026-11-17",
    "username": "FireBot_PL"
   },
+  "fischer_bench": {
+   "first_seen": "2026-12-14",
+   "last_online": "2026-12-14",
+   "username": "fischer_bench"
+  },
   "fischer_bot": {
    "first_seen": "2026-11-07",
    "last_online": "2026-11-08",
@@ -2282,7 +2287,7 @@
   },
   "fischerrosenwald1956": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "FischerRosenwald1956"
   },
   "fishermans_puppet": {
@@ -2612,7 +2617,7 @@
   },
   "grandpafish": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "GrandpaFish"
   },
   "grapechessengine": {
@@ -2662,7 +2667,7 @@
   },
   "guitarfish-engine": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "guitarfish-engine"
   },
   "guofish": {
@@ -5237,7 +5242,7 @@
   },
   "queensgambot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "QueensGamBOT"
   },
   "quirkafleeg-pc": {
@@ -7467,8 +7472,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-14T01:43:15Z",
+  "checked_at": "2026-12-14T02:43:14Z",
   "ids": [
+   "abcd_engine",
    "aconcaguabot",
    "aetherbot",
    "aethertal_bot",
@@ -7476,7 +7482,6 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
-   "ajankitir",
    "alarm2001",
    "alehkine_cat",
    "alexandrya",
@@ -7498,7 +7503,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "azzbot",
    "baby_eubos",
    "ballin-bot",
@@ -7513,7 +7517,6 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7544,7 +7547,6 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
-   "chessneuralnetwork",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -7577,7 +7579,6 @@
    "davidsguterbot",
    "debzero",
    "deepbecky",
-   "deepseekbot",
    "deepsquare-ai",
    "deepzugzwangbot",
    "demen100ns-bot",
@@ -7610,6 +7611,8 @@
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
+   "fischer_bench",
+   "fischerrosenwald1956",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7627,8 +7630,10 @@
    "gopandafish",
    "grail-bot",
    "grandmasters_1",
+   "grandpafish",
    "grindfish",
    "gryndor",
+   "guitarfish-engine",
    "halcyonbot",
    "hardrok",
    "homoludensbot",
@@ -7663,7 +7668,6 @@
    "kestrelenginebot",
    "kestrelstrike",
    "kirinchessbot",
-   "kittyenginev5",
    "kurganuci",
    "kybot",
    "lamprook",
@@ -7771,13 +7775,13 @@
    "piglet_engine",
    "plumbot",
    "ponderbot",
-   "potential_engine",
    "prokopakop",
    "prosperobot",
    "pruningbot",
    "psion-chess",
    "ptit-biscuit",
    "puisne",
+   "queensgambot",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -7804,7 +7808,6 @@
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "s1hn",
-   "sableengine",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -7877,10 +7880,8 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "twosillypandas",
-   "typhoonbot",
    "ultrabrick",
    "unimark",
-   "ursus_bot",
    "usunfish",
    "usunfish-l0",
    "usunfish-l1",
@@ -7907,7 +7908,6 @@
    "wrenqwen",
    "wustite",
    "xen-0",
-   "xod_fin",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
