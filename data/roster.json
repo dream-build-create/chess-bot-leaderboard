@@ -187,7 +187,7 @@
   },
   "alphaonebot": {
    "first_seen": "2026-12-06",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "AlphaOneBot"
   },
   "alynx_bot": {
@@ -712,7 +712,7 @@
   },
   "borkatower": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "BorkaTower"
   },
   "bot-kut": {
@@ -4127,7 +4127,7 @@
   },
   "miccoengine": {
    "first_seen": "2026-10-29",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "MiccoEngine"
   },
   "michaamateurbot": {
@@ -5242,7 +5242,7 @@
   },
   "quartzthechessbot": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "QuartzTheChessBot"
   },
   "queensgambot": {
@@ -6167,7 +6167,7 @@
   },
   "spiderbotchess": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "SpiderBotChess"
   },
   "springerbot": {
@@ -6307,7 +6307,7 @@
   },
   "stonechessgo": {
    "first_seen": "2026-12-07",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "StoneChessGo"
   },
   "stormbot": {
@@ -6377,7 +6377,7 @@
   },
   "subject_ayanokoji": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "Subject_Ayanokoji"
   },
   "subnorbot": {
@@ -7407,7 +7407,7 @@
   },
   "zero-dot": {
    "first_seen": "2026-11-20",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "ZERO-DOT"
   },
   "zero3-now": {
@@ -7477,7 +7477,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-14T03:43:16Z",
+  "checked_at": "2026-12-14T04:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7493,6 +7493,7 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7501,14 +7502,12 @@
    "anti-bot",
    "antibotv3-7",
    "aposeij",
-   "arasanx",
    "arkchessbot",
    "arkiplayschess",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azzbot",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
@@ -7529,6 +7528,7 @@
    "boberchessbot",
    "bongaclang",
    "boris-trapsky",
+   "borkatower",
    "bot5551",
    "bot913",
    "bot_adario",
@@ -7537,7 +7537,6 @@
    "bottios",
    "bretemabot",
    "bubblebot2",
-   "buddyone-v4",
    "bytefish",
    "ca4e",
    "calibanbot",
@@ -7621,7 +7620,6 @@
    "fetacompli",
    "fischer_bench",
    "fischerrosenwald1956",
-   "fjord443",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7668,9 +7666,9 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
+   "jychessbot",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "kern-0",
    "kestrelchess",
    "kestrelenginebot",
@@ -7726,6 +7724,7 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "miccoengine",
    "michaamateurbot",
    "milanbot",
    "mimirbot",
@@ -7764,7 +7763,6 @@
    "onechessbot",
    "onezenpanda",
    "openingsbot",
-   "owenbot",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -7787,12 +7785,14 @@
    "piglet_engine",
    "plumbot",
    "ponderbot",
+   "potential_engine",
    "prokopakop",
    "prosperobot",
    "pruningbot",
    "psion-chess",
    "ptit-biscuit",
    "puisne",
+   "quartzthechessbot",
    "queensgambot",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
@@ -7820,6 +7820,7 @@
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "s1hn",
+   "sableengine",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -7838,9 +7839,9 @@
    "slate-engine",
    "sleepish",
    "sleepmindengine",
-   "smartfellaplusbot",
    "smartysprout",
    "solobot",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -7850,13 +7851,14 @@
    "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
+   "stonechessgo",
    "streamervschat",
-   "strix_bot",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
    "styx-chess",
    "styx_reckless",
+   "subject_ayanokoji",
    "subnorbot",
    "sunfish-engine",
    "sunfish-nnue-engine",
@@ -7918,12 +7920,14 @@
    "wrenqwen",
    "wustite",
    "xen-0",
+   "xod_fin",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
    "zanak-bot",
    "zehnter",
    "zenithfrost",
+   "zero-dot",
    "zhugeliangbot",
    "zion-bot"
   ]
