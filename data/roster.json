@@ -127,7 +127,7 @@
   },
   "ajankitir": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "AjanKitir"
   },
   "ajedrezchamberi": {
@@ -662,7 +662,7 @@
   },
   "blundeel67": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "blundeel67"
   },
   "blunder-engine": {
@@ -907,7 +907,7 @@
   },
   "buddyone-v4": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-14",
    "username": "BuddyOne-V4"
   },
   "bufffishnet": {
@@ -1422,7 +1422,7 @@
   },
   "coach_uci": {
    "first_seen": "2026-12-09",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "Coach_UCI"
   },
   "coda_bot": {
@@ -1637,7 +1637,7 @@
   },
   "darkonbot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "DarkOnBot"
   },
   "darkonweakbot": {
@@ -2227,7 +2227,7 @@
   },
   "felabot": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "felabot"
   },
   "felipe_bot_53": {
@@ -4697,12 +4697,12 @@
   },
   "ojdaw": {
    "first_seen": "2026-11-30",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "Ojdaw"
   },
   "ojdaw1": {
    "first_seen": "2026-11-30",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "Ojdaw1"
   },
   "olifish": {
@@ -6322,7 +6322,7 @@
   },
   "strix_bot": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-14",
    "username": "Strix_bot"
   },
   "stroberibot": {
@@ -6467,7 +6467,7 @@
   },
   "tallikebotv2": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "tallikebotv2"
   },
   "talonengine": {
@@ -6847,7 +6847,7 @@
   },
   "typhoonbot": {
    "first_seen": "2026-11-30",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "TyphoonBot"
   },
   "uiagbot": {
@@ -7385,6 +7385,11 @@
    "last_online": "2026-11-06",
    "username": "ZekiMuren_bot"
   },
+  "zenithfrost": {
+   "first_seen": "2026-12-14",
+   "last_online": "2026-12-14",
+   "username": "zenithfrost"
+  },
   "zeno-bot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-13",
@@ -7462,7 +7467,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-14T00:43:09Z",
+  "checked_at": "2026-12-14T01:43:15Z",
   "ids": [
    "aconcaguabot",
    "aetherbot",
@@ -7471,6 +7476,7 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "ajankitir",
    "alarm2001",
    "alehkine_cat",
    "alexandrya",
@@ -7507,6 +7513,7 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
+   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7521,6 +7528,7 @@
    "bottios",
    "bretemabot",
    "bubblebot2",
+   "buddyone-v4",
    "bytefish",
    "ca4e",
    "calibanbot",
@@ -7530,7 +7538,6 @@
    "catnail",
    "catriever",
    "charibot",
-   "chess_set_manager",
    "chessbook-1",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -7547,6 +7554,7 @@
    "classical-leela",
    "cloudia-chess",
    "clrsrc_lc0",
+   "coach_uci",
    "colinbot",
    "compact256",
    "confidencebuilder",
@@ -7562,6 +7570,7 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -7597,6 +7606,7 @@
    "falconengine",
    "fathzer-jchess",
    "fatihbot",
+   "felabot",
    "felipe_bot_53",
    "fenrirbot",
    "fetacompli",
@@ -7620,13 +7630,11 @@
    "grindfish",
    "gryndor",
    "halcyonbot",
-   "halcyone_1_0_0",
    "hardrok",
    "homoludensbot",
    "humaia",
    "humaia-strong",
    "humanbotrook",
-   "hydrabot3141",
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
@@ -7718,7 +7726,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -7737,6 +7744,8 @@
    "o-rei-cx",
    "octarine-bot",
    "odonata-bot",
+   "ojdaw",
+   "ojdaw1",
    "onechessbot",
    "onezenpanda",
    "owenbot",
@@ -7762,7 +7771,6 @@
    "piglet_engine",
    "plumbot",
    "ponderbot",
-   "pontiengine",
    "potential_engine",
    "prokopakop",
    "prosperobot",
@@ -7829,6 +7837,7 @@
    "stockdory",
    "stockfishlowdepth",
    "streamervschat",
+   "strix_bot",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
@@ -7842,6 +7851,7 @@
    "sybaibot",
    "sykorabot",
    "tallikebot",
+   "tallikebotv2",
    "tandavbot",
    "taudambot",
    "territorybot",
@@ -7855,7 +7865,6 @@
    "tonyengine",
    "topasbot",
    "trainer-bot",
-   "trainingbuddy",
    "trenerhetman",
    "trident-bot",
    "trinculobot",
@@ -7868,6 +7877,7 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "twosillypandas",
+   "typhoonbot",
    "ultrabrick",
    "unimark",
    "ursus_bot",
@@ -7903,6 +7913,7 @@
    "z-o_aspenlabs",
    "zanak-bot",
    "zehnter",
+   "zenithfrost",
    "zhugeliangbot",
    "zion-bot"
   ]
