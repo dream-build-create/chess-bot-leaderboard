@@ -3032,7 +3032,7 @@
   },
   "jamchess_app": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "JamChess_App"
   },
   "jangine": {
@@ -3747,7 +3747,7 @@
   },
   "lucena_973": {
    "first_seen": "2026-11-19",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-14",
    "username": "Lucena_973"
   },
   "lucientupin_bot": {
@@ -4057,7 +4057,7 @@
   },
   "mcdonalds1955": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "McDonalds1955"
   },
   "mchess-engine": {
@@ -4342,7 +4342,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "Musashi-thebot"
   },
   "museplayschess": {
@@ -5607,7 +5607,7 @@
   },
   "rustyrival": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "RustyRival"
   },
   "rutomustgooo": {
@@ -5942,7 +5942,7 @@
   },
   "siromnius": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-14",
    "username": "siromnius"
   },
   "sisyphus-engine": {
@@ -6277,7 +6277,7 @@
   },
   "stockfish_bot3": {
    "first_seen": "2026-12-02",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "Stockfish_bot3"
   },
   "stockfishlowdepth": {
@@ -6527,12 +6527,12 @@
   },
   "tente-v2": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "Tente-V2"
   },
   "tente8x": {
    "first_seen": "2026-10-27",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "Tente8x"
   },
   "terconari": {
@@ -7477,7 +7477,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-14T05:43:10Z",
+  "checked_at": "2026-12-14T06:43:10Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7508,6 +7508,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
@@ -7521,7 +7522,6 @@
    "bhaaibot",
    "bitbitbot",
    "black-icebot",
-   "blueberry-engine",
    "bluemoonbot",
    "blujay-bot",
    "blundermind-01",
@@ -7530,7 +7530,6 @@
    "boberchessbot",
    "bongaclang",
    "boris-trapsky",
-   "borkatower",
    "bot5551",
    "bot913",
    "bot_adario",
@@ -7646,6 +7645,7 @@
    "humaia",
    "humaia-strong",
    "humanbotrook",
+   "hydrabot3141",
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
@@ -7653,6 +7653,7 @@
    "io-bot",
    "ironrook_bot",
    "iskelt-corax",
+   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -7667,9 +7668,9 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "kern-0",
    "kestrelchess",
-   "kestrelenginebot",
    "kestrelstrike",
    "kirinchessbot",
    "kurganuci",
@@ -7697,6 +7698,7 @@
    "littlepatricia",
    "littleply",
    "louischess48-6k",
+   "lucena_973",
    "lukebot",
    "lunaenginechess",
    "lynx_bot",
@@ -7707,7 +7709,6 @@
    "maia3-79m_1600",
    "maia3-79m_2600",
    "maia5",
-   "maia9",
    "maia960-1600",
    "maia960-1900",
    "martuni",
@@ -7716,10 +7717,10 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
+   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
-   "miccoengine",
    "michaamateurbot",
    "milanbot",
    "mimirbot",
@@ -7735,6 +7736,7 @@
    "mrtonnerre",
    "mudskipperbot",
    "munzurbot2",
+   "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -7813,6 +7815,7 @@
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
+   "rustyrival",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
@@ -7830,6 +7833,7 @@
    "simple-bot",
    "simplechessengine",
    "simpleeval",
+   "siromnius",
    "slate-engine",
    "sleepish",
    "sleepmindengine",
@@ -7844,6 +7848,7 @@
    "stockconda",
    "stockcotsfish",
    "stockdory",
+   "stockfish_bot3",
    "stockfishlowdepth",
    "stonechessgo",
    "streamervschat",
@@ -7864,6 +7869,8 @@
    "tallikebotv2",
    "tandavbot",
    "taudambot",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "throrbjorn",
