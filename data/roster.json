@@ -705,6 +705,11 @@
    "last_online": "2026-10-20",
    "username": "BonyaBot"
   },
+  "book-bot": {
+   "first_seen": "2026-12-14",
+   "last_online": "2026-12-14",
+   "username": "book-bot"
+  },
   "boris-trapsky": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-14",
@@ -1217,7 +1222,7 @@
   },
   "chessbotbuddy": {
    "first_seen": "2026-11-25",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "chessbotbuddy"
   },
   "chessbzero": {
@@ -5897,7 +5902,7 @@
   },
   "shrevenbot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-14",
    "username": "shrevenBOT"
   },
   "sigmanano": {
@@ -6097,7 +6102,7 @@
   },
   "sniper2027": {
    "first_seen": "2026-12-10",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-14",
    "username": "sniper2027"
   },
   "sociopathchess": {
@@ -6870,6 +6875,11 @@
    "last_online": "2026-11-13",
    "username": "TurquoiseBOT"
   },
+  "tutorialbotelmejor": {
+   "first_seen": "2026-12-14",
+   "last_online": "2026-12-14",
+   "username": "TutorialBotelmejor"
+  },
   "twitchplayschess67": {
    "first_seen": "2026-12-02",
    "last_online": "2026-12-14",
@@ -7507,7 +7517,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-14T19:43:10Z",
+  "checked_at": "2026-12-14T20:43:10Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7560,6 +7570,7 @@
    "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
+   "book-bot",
    "boris-trapsky",
    "bot913",
    "bot_adario",
@@ -7580,6 +7591,7 @@
    "charibot",
    "chessai4f",
    "chessbook-1",
+   "chessbotbuddy",
    "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -7629,7 +7641,6 @@
    "devilfishbot",
    "devilfishzero",
    "devilfishzerotwo",
-   "dfy-bot",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -7668,11 +7679,9 @@
    "giffibot",
    "goldfish-engine",
    "goliaths3",
-   "goopis",
    "gopandafish",
    "grail-bot",
    "grandmasters_1",
-   "grandpafish",
    "grindfish",
    "gryndor",
    "halcyonbot",
@@ -7680,14 +7689,12 @@
    "homoludensbot",
    "humaia",
    "humaia-strong",
-   "humanbotrook",
-   "hydrabot3141",
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
-   "intermediateplay2026",
+   "io-bot",
    "iskelt-corax",
    "jangine",
    "jaxman_n",
@@ -7733,16 +7740,13 @@
    "lilitbot",
    "little-0",
    "littlepatricia",
-   "littleply",
    "lochinbot",
-   "lord-bot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
    "maello_bot",
-   "magic11bot_coach",
    "mahixbot",
    "maia1",
    "maia3-79m_1400",
@@ -7752,7 +7756,6 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
-   "makechessbetter",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -7780,7 +7783,6 @@
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
-   "nebubot",
    "negabot",
    "neurosocute",
    "nexastrat",
@@ -7795,7 +7797,6 @@
    "o-rei-cx",
    "octarine-bot",
    "odonata-bot",
-   "ogd_bot",
    "ojdaw",
    "ojdaw1",
    "onechessbot",
@@ -7812,7 +7813,6 @@
    "pawnopenings",
    "pawnrobot",
    "pawny_bot",
-   "pcma1_0_0",
    "peacemaker-0_0",
    "peachfruit",
    "pelanca_v2",
@@ -7842,6 +7842,7 @@
    "ravenengine",
    "ray-bot",
    "rdtchessbot",
+   "reality_bot",
    "recklessengine",
    "reflexbert",
    "renegadeengine",
@@ -7855,7 +7856,6 @@
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "sableengine",
-   "saleybot",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -7865,14 +7865,17 @@
    "shallowredbot",
    "sharprustic",
    "sharptools",
+   "shrevenbot",
    "sim3million",
    "simple-bot",
+   "simplechessengine",
    "simpleeval",
    "siromnius",
    "slate-engine",
    "sleepish",
    "sleepmindengine",
    "smartysprout",
+   "sniper2027",
    "solobot",
    "springerbot",
    "squarefish-900",
@@ -7926,6 +7929,7 @@
    "turkjs",
    "turochamp-1ply",
    "turochamp-2ply",
+   "tutorialbotelmejor",
    "twitchplayschess67",
    "twosillypandas",
    "ultrabrick",
@@ -7957,11 +7961,11 @@
    "wrenqwen",
    "wustite",
    "xen-0",
-   "xtremeeas",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
    "zanak-bot",
+   "zehnter",
    "zhugeliangbot",
    "zion-bot"
   ]
