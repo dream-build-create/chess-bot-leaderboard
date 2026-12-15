@@ -1282,7 +1282,7 @@
   },
   "chessmind123vip": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "ChessMind123Vip"
   },
   "chessmind_bot": {
@@ -1542,7 +1542,7 @@
   },
   "crapbot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "crapBot"
   },
   "crazyfishbot": {
@@ -1837,7 +1837,7 @@
   },
   "dfy-bot": {
    "first_seen": "2026-10-18",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "Dfy-Bot"
   },
   "dgtrychess": {
@@ -1994,6 +1994,11 @@
    "first_seen": "2026-12-06",
    "last_online": "2026-12-07",
    "username": "e418Imateapot"
+  },
+  "echekinator": {
+   "first_seen": "2026-12-15",
+   "last_online": "2026-12-15",
+   "username": "Echekinator"
   },
   "echoprimebot": {
    "first_seen": "2026-12-10",
@@ -6342,7 +6347,7 @@
   },
   "stockfish_bot3": {
    "first_seen": "2026-12-02",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "Stockfish_bot3"
   },
   "stockfishlowdepth": {
@@ -7552,7 +7557,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-15T09:43:09Z",
+  "checked_at": "2026-12-15T10:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7638,6 +7643,7 @@
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
+   "chessmind123vip",
    "chessmindbot",
    "chesstransformerbot",
    "cheszter",
@@ -7646,7 +7652,6 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
-   "cl4ddy",
    "classical-leela",
    "cloudia-chess",
    "clrsrc_lc0",
@@ -7654,6 +7659,7 @@
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
+   "crapbot",
    "croco_bot",
    "croco_little_bot",
    "crocodile_bot",
@@ -7676,24 +7682,19 @@
    "deepzugzwangbot",
    "demen100ns-bot",
    "devchessplayer-bot",
-   "devilfishalpha",
-   "devilfishbot",
-   "devilfishzero",
-   "devilfishzerotwo",
+   "dfy-bot",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
    "duckchessengine",
+   "echekinator",
    "edwardkillick",
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
    "escacsgba_1",
-   "espercat",
-   "esperengine",
-   "esperimental",
    "eubos",
    "fairytailregimebot",
    "falconengine",
@@ -7713,7 +7714,6 @@
    "geotsibot",
    "germaz",
    "giffibot",
-   "gmb0t",
    "goldfish-engine",
    "goliaths3",
    "goopis",
@@ -7736,6 +7736,7 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "io-bot",
    "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
@@ -7758,10 +7759,8 @@
    "kebnebot",
    "kern-0",
    "kestrelchess",
-   "kestrelenginebot",
    "kestrelstrike",
    "kirinchessbot",
-   "kleobot87",
    "kurganuci",
    "kybot",
    "lamprook",
@@ -7794,8 +7793,6 @@
    "maello_bot",
    "mahixbot",
    "maia1",
-   "maia3-79m_1400",
-   "maia3-79m_1600",
    "maia5",
    "maia9",
    "maia960-1600",
@@ -7806,7 +7803,6 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -7825,7 +7821,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
@@ -7883,7 +7878,6 @@
    "ptit-biscuit",
    "puisne",
    "pulsepatzer",
-   "puzzlefox",
    "quartzthechessbot",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
@@ -7924,7 +7918,6 @@
    "sim3million",
    "simple-bot",
    "simplechessengine",
-   "simpleeval",
    "siromnius",
    "slate-engine",
    "sleepish",
@@ -7939,13 +7932,13 @@
    "stoatbot",
    "stockcotsfish",
    "stockdory",
+   "stockfish_bot3",
    "stockfishlowdepth",
    "stonechessgo",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
-   "stupiditybot",
    "styx-chess",
    "styx_reckless",
    "subject_ayanokoji",
