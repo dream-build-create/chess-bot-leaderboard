@@ -677,7 +677,7 @@
   },
   "blunder-engine": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-12-08",
+   "last_online": "2026-12-15",
    "username": "Blunder-Engine"
   },
   "blundermind-01": {
@@ -4752,7 +4752,7 @@
   },
   "ogd_bot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "OGD_BOT"
   },
   "ojdaw": {
@@ -4782,7 +4782,7 @@
   },
   "omnisengine": {
    "first_seen": "2026-12-07",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-15",
    "username": "OmnisEngine"
   },
   "onechessbot": {
@@ -5542,7 +5542,7 @@
   },
   "rodent-v": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-15",
    "username": "Rodent-V"
   },
   "rodrisala-bot": {
@@ -5945,6 +5945,11 @@
    "last_online": "2026-12-14",
    "username": "ShedletskyBot"
   },
+  "shimmie": {
+   "first_seen": "2026-12-15",
+   "last_online": "2026-12-15",
+   "username": "shimmie"
+  },
   "shrevenbot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-15",
@@ -6227,7 +6232,7 @@
   },
   "sparkfish-hce": {
    "first_seen": "2026-11-19",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "SparkFish-HCE"
   },
   "spartacusbot": {
@@ -6985,6 +6990,11 @@
    "last_online": "2026-12-08",
    "username": "UnlimitedSloth"
   },
+  "uraniumbot": {
+   "first_seen": "2026-12-15",
+   "last_online": "2026-12-15",
+   "username": "UraniumBOT"
+  },
   "ursus_bot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-14",
@@ -7567,7 +7577,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-15T15:43:18Z",
+  "checked_at": "2026-12-15T16:43:09Z",
   "ids": [
    "aconcaguabot",
    "aegis-chess-engine",
@@ -7599,7 +7609,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7613,6 +7622,8 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
+   "blundeel67",
+   "blunder-engine",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7659,7 +7670,6 @@
    "classical-leela",
    "cloudia-chess",
    "clrsrc_lc0",
-   "coach_uci",
    "compact256",
    "confidencebuilder",
    "cookiebot711",
@@ -7691,7 +7701,6 @@
    "devilfishbot",
    "devilfishzero",
    "devilfishzerotwo",
-   "dfy-bot",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -7724,6 +7733,7 @@
    "gazihamle",
    "geotsibot",
    "germaz",
+   "ghidorah_x",
    "giffibot",
    "gmb0t",
    "goldfish-engine",
@@ -7749,7 +7759,6 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
-   "io-bot",
    "isacrificeitall",
    "iskelt-corax",
    "jangine",
@@ -7851,8 +7860,10 @@
    "o-rei-cx",
    "octarine-bot",
    "odonata-bot",
+   "ogd_bot",
    "ojdaw",
    "ojdaw1",
+   "omnisengine",
    "onechessbot",
    "onezenpanda",
    "openingsbot",
@@ -7889,6 +7900,7 @@
    "psion-chess",
    "ptit-biscuit",
    "puisne",
+   "pulsepatzer",
    "quartzthechessbot",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -7906,7 +7918,7 @@
    "renegadeengine",
    "resolutebot",
    "rilke1999",
-   "robodoxadrez",
+   "rodent-v",
    "rodrisala-bot",
    "rookrusty",
    "rosaliaxadrez",
@@ -7927,6 +7939,7 @@
    "shallowredbot",
    "sharprustic",
    "sharptools",
+   "shimmie",
    "shrevenbot",
    "sim3million",
    "simple-bot",
@@ -7937,10 +7950,12 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
-   "sparkchessengine",
+   "sparkfish-hce",
    "springerbot",
    "squarefish-900",
+   "sselvakumaran-bot",
    "stardustengine",
+   "stargazerengine",
    "stickshark99",
    "stoatbot",
    "stockcotsfish",
@@ -7964,7 +7979,6 @@
    "sybaibot",
    "sykorabot",
    "tallikebot",
-   "tallikebotv2",
    "tandavbot",
    "taudambot",
    "tente-v2",
@@ -7992,6 +8006,7 @@
    "twosillypandas",
    "ultrabrick",
    "unimark",
+   "uraniumbot",
    "usunfish",
    "usunfish-l0",
    "usunfish-l1",
@@ -8013,15 +8028,12 @@
    "vortexaurafarm",
    "waldemar-the-elf",
    "walpurti",
-   "wannalearnbot",
-   "wedge_engine",
    "weiawaga",
    "wizfishv1",
    "worstfish",
    "wrenqwen",
    "wustite",
    "xen-0",
-   "xerachessai",
    "xod_fin",
    "yuligpro5",
    "yumei_1",
