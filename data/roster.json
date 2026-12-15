@@ -1037,7 +1037,7 @@
   },
   "capitolbot": {
    "first_seen": "2026-12-04",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "CapitolBot"
   },
   "caprastar": {
@@ -2472,7 +2472,7 @@
   },
   "gambitonlybot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "GambitOnlyBot"
   },
   "gambittai": {
@@ -5722,7 +5722,7 @@
   },
   "saleybot": {
    "first_seen": "2026-12-14",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "SaleyBot"
   },
   "saltettorrfisk": {
@@ -6732,7 +6732,7 @@
   },
   "tinyairun": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "tinyairun"
   },
   "tinynnue-bot": {
@@ -7557,7 +7557,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-15T10:43:09Z",
+  "checked_at": "2026-12-15T11:43:10Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7627,6 +7627,7 @@
    "ca4e",
    "calibanbot",
    "cannotcheckmateme",
+   "capitolbot",
    "casanchess-nnue",
    "cassidychess-bot",
    "catnail",
@@ -7643,7 +7644,6 @@
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
-   "chessmind123vip",
    "chessmindbot",
    "chesstransformerbot",
    "cheszter",
@@ -7682,6 +7682,11 @@
    "deepzugzwangbot",
    "demen100ns-bot",
    "devchessplayer-bot",
+   "devilfish3030",
+   "devilfishalpha",
+   "devilfishbot",
+   "devilfishzero",
+   "devilfishzerotwo",
    "dfy-bot",
    "disrespect_fish",
    "dravox",
@@ -7695,12 +7700,14 @@
    "elexunix_chess_bot",
    "elmichess",
    "escacsgba_1",
+   "espercat",
+   "esperengine",
+   "esperimental",
    "eubos",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
    "fatihbot",
-   "felabot",
    "felipe_bot_53",
    "fetacompli",
    "fischerrosenwald1956",
@@ -7708,6 +7715,7 @@
    "flower-queen",
    "frostwolf-r",
    "fschess-engine",
+   "gambitonlybot",
    "garbobot",
    "gazihamle",
    "georgii_ai",
@@ -7902,9 +7910,11 @@
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
+   "rustintherain",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
+   "saleybot",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -7918,6 +7928,7 @@
    "sim3million",
    "simple-bot",
    "simplechessengine",
+   "simpleeval",
    "siromnius",
    "slate-engine",
    "sleepish",
@@ -7959,6 +7970,7 @@
    "the_chessmaster_3000",
    "thunfisch-bot",
    "tilapiabot",
+   "tinyairun",
    "to299d",
    "tobyalterego",
    "tonyengine",
