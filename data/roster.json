@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -54,6 +54,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-09-30",
    "username": "admete_bot"
+  },
+  "aegis-chess-engine": {
+   "first_seen": "2026-12-15",
+   "last_online": "2026-12-15",
+   "username": "aegis-chess-engine"
   },
   "aerialsbot": {
    "first_seen": "2026-10-09",
@@ -132,7 +137,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -154,6 +159,11 @@
    "first_seen": "2026-10-03",
    "last_online": "2026-12-15",
    "username": "Alexandrya"
+  },
+  "alexnajax_v2": {
+   "first_seen": "2026-12-15",
+   "last_online": "2026-12-15",
+   "username": "Alexnajax_v2"
   },
   "aliceshiro": {
    "first_seen": "2026-09-27",
@@ -1102,7 +1112,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -3162,7 +3172,7 @@
   },
   "jongsungkim": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "JongsungKim"
   },
   "josefschessenginebot": {
@@ -3567,7 +3577,7 @@
   },
   "leelamultiposs": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "LeelaMultiPoss"
   },
   "leelapieceodds": {
@@ -3682,7 +3692,7 @@
   },
   "lili-ai": {
    "first_seen": "2026-10-22",
-   "last_online": "2026-12-04",
+   "last_online": "2026-12-15",
    "username": "Lili-ai"
   },
   "lilitbot": {
@@ -7542,21 +7552,25 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-15T07:43:10Z",
+  "checked_at": "2026-12-15T08:43:09Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
+   "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
-   "aggressivestockfish",
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "ajedrezchamberi",
    "alehkine_cat",
    "alexandrya",
+   "alexnajax_v2",
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7574,7 +7588,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7587,7 +7600,6 @@
    "bhaaibot",
    "bitbitbot",
    "bluemoonbot",
-   "blujay-bot",
    "blundeel67",
    "blundermind-01",
    "blundermind-m3",
@@ -7595,7 +7607,7 @@
    "boberchessbot",
    "bongaclang",
    "book-bot",
-   "boris-trapsky",
+   "borkatower",
    "bot-caissal2",
    "bot913",
    "bot_adario",
@@ -7611,6 +7623,7 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "chess_set_manager",
    "chessbook-1",
@@ -7624,7 +7637,6 @@
    "cheszter",
    "chill4ce",
    "chiral_ebt",
-   "chmod-bot",
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
@@ -7721,6 +7733,7 @@
    "jjugle",
    "joan_clone",
    "joey_chessengine",
+   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -7742,6 +7755,7 @@
    "laura-bot",
    "learnfish",
    "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7751,6 +7765,7 @@
    "less_than_one",
    "levymaia",
    "likeawizard-bot",
+   "lili-ai",
    "lilitbot",
    "little-0",
    "littlepatricia",
@@ -7798,7 +7813,6 @@
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
-   "nebubot",
    "negabot",
    "neryba",
    "neurosocute",
@@ -7903,7 +7917,6 @@
    "stardustengine",
    "stickshark99",
    "stoatbot",
-   "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
    "stonechessgo",
@@ -7923,6 +7936,7 @@
    "sybaibot",
    "sykorabot",
    "tallikebot",
+   "tallikebotv2",
    "tandavbot",
    "taudambot",
    "tente-v2",
