@@ -4217,7 +4217,7 @@
   },
   "mind_bot": {
    "first_seen": "2026-10-03",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "Mind_BOT"
   },
   "minibotapi": {
@@ -5057,7 +5057,7 @@
   },
   "pierreai": {
    "first_seen": "2026-10-23",
-   "last_online": "2026-12-10",
+   "last_online": "2026-12-15",
    "username": "pierreai"
   },
   "pifish": {
@@ -6465,6 +6465,11 @@
    "last_online": "2026-10-06",
    "username": "succulent-bot"
   },
+  "sudo12345": {
+   "first_seen": "2026-12-15",
+   "last_online": "2026-12-15",
+   "username": "Sudo12345"
+  },
   "sunfish-engine": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-15",
@@ -7247,7 +7252,7 @@
   },
   "wedge_engine": {
    "first_seen": "2026-10-22",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-15",
    "username": "wedge_engine"
   },
   "weeebot": {
@@ -7357,7 +7362,7 @@
   },
   "xerachessai": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-15",
    "username": "XeraChessAI"
   },
   "xewali": {
@@ -7562,9 +7567,8 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-15T14:43:10Z",
+  "checked_at": "2026-12-15T15:43:18Z",
   "ids": [
-   "abcd_engine",
    "aconcaguabot",
    "aegis-chess-engine",
    "aetherbot",
@@ -7588,7 +7592,6 @@
    "antibotv3-7",
    "aoi-flow",
    "aposeij",
-   "aqueval-chess",
    "arasanx",
    "arkchessbot",
    "arkiplayschess",
@@ -7610,7 +7613,6 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7712,6 +7714,7 @@
    "fatihbot",
    "felipe_bot_53",
    "fetacompli",
+   "fischer_bench",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
@@ -7749,7 +7752,6 @@
    "io-bot",
    "isacrificeitall",
    "iskelt-corax",
-   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -7758,7 +7760,6 @@
    "jjugle",
    "joan_clone",
    "joey_chessengine",
-   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -7778,7 +7779,6 @@
    "lantern_version01",
    "latrunculi-bot",
    "laura-bot",
-   "learnfish",
    "leelaknightodds",
    "leelapieceodds",
    "leelaqueenforknight",
@@ -7819,6 +7819,7 @@
    "michaamateurbot",
    "milanbot",
    "mimirbot",
+   "mind_bot",
    "minopponentmoves",
    "mithandros",
    "mochi-fat",
@@ -7876,6 +7877,7 @@
    "philidor-142m",
    "pi0w",
    "piebot",
+   "pierreai",
    "piglet_engine",
    "plumbot",
    "ponderbot",
@@ -7928,7 +7930,6 @@
    "shrevenbot",
    "sim3million",
    "simple-bot",
-   "simplechessengine",
    "simpleeval",
    "siromnius",
    "slate-engine",
@@ -7955,6 +7956,7 @@
    "styx_reckless",
    "subject_ayanokoji",
    "subnorbot",
+   "sudo12345",
    "sunfish-engine",
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
@@ -7971,7 +7973,6 @@
    "the_chessmaster_3000",
    "thunfisch-bot",
    "tilapiabot",
-   "tinyairun",
    "to299d",
    "tobyalterego",
    "tonyengine",
@@ -8013,12 +8014,14 @@
    "waldemar-the-elf",
    "walpurti",
    "wannalearnbot",
+   "wedge_engine",
    "weiawaga",
    "wizfishv1",
    "worstfish",
    "wrenqwen",
    "wustite",
    "xen-0",
+   "xerachessai",
    "xod_fin",
    "yuligpro5",
    "yumei_1",
