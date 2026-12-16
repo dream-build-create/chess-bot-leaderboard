@@ -202,7 +202,7 @@
   },
   "alphaonebot": {
    "first_seen": "2026-12-06",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "AlphaOneBot"
   },
   "alynx_bot": {
@@ -297,7 +297,7 @@
   },
   "apexchess-bot": {
    "first_seen": "2026-10-31",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "ApexChess-Bot"
   },
   "aposeij": {
@@ -727,7 +727,7 @@
   },
   "boris-trapsky": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "Boris-Trapsky"
   },
   "borkatower": {
@@ -737,7 +737,7 @@
   },
   "bot-caissal2": {
    "first_seen": "2026-12-14",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "BOT-Caissal2"
   },
   "bot-kut": {
@@ -1112,7 +1112,7 @@
   },
   "ceraf": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-16",
    "username": "CERAF"
   },
   "chamberiajedrez": {
@@ -1202,7 +1202,7 @@
   },
   "chess_set_manager": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "chess_set_manager"
   },
   "chessai4f": {
@@ -2897,7 +2897,7 @@
   },
   "hydrabot3141": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "HydraBot3141"
   },
   "hydrachessbot": {
@@ -3032,7 +3032,7 @@
   },
   "ironrook_bot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "IronRook_Bot"
   },
   "ironrooks": {
@@ -3104,6 +3104,11 @@
    "first_seen": "2026-10-22",
    "last_online": "2026-12-10",
    "username": "Jaxakos13_bot"
+  },
+  "jaxlbot": {
+   "first_seen": "2026-12-16",
+   "last_online": "2026-12-16",
+   "username": "JaxlBot"
   },
   "jaxman_n": {
    "first_seen": "2026-10-26",
@@ -5322,7 +5327,7 @@
   },
   "quartzthechessbot": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "QuartzTheChessBot"
   },
   "queensgambot": {
@@ -7602,14 +7607,13 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-16T03:43:10Z",
+  "checked_at": "2026-12-16T04:43:10Z",
   "ids": [
    "aconcaguabot",
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
    "aggressivestockfish",
-   "agilebot",
    "ai-con",
    "ailedbot",
    "ailenbot",
@@ -7619,6 +7623,7 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7627,6 +7632,7 @@
    "anti-bot",
    "antibotv3-7",
    "aoi-flow",
+   "apexchess-bot",
    "aposeij",
    "arasanx",
    "arkchessbot",
@@ -7655,7 +7661,9 @@
    "boberchessbot",
    "bongaclang",
    "book-bot",
+   "boris-trapsky",
    "borkatower",
+   "bot-caissal2",
    "bot913",
    "bot_adario",
    "botkill-v18x",
@@ -7671,10 +7679,12 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "ceraf",
    "charibot",
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
+   "chess_set_manager",
    "chessbook-1",
    "chesschildren",
    "chessiverse_ethan",
@@ -7688,9 +7698,9 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
+   "classical-leela",
    "cloudia-chess",
    "clrsrc_lc0",
-   "compact256",
    "confidencebuilder",
    "cookiebot711",
    "croco_bot",
@@ -7744,12 +7754,12 @@
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
+   "fischerrosenwald1956",
    "flounderbot",
    "flower-queen",
    "frostwolf-r",
    "fschess-engine",
    "garbobot",
-   "gargler-763",
    "gazihamle",
    "geotsibot",
    "germaz",
@@ -7772,15 +7782,18 @@
    "humaia",
    "humaia-strong",
    "humanbotrook",
+   "hydrabot3141",
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
    "io-bot",
+   "ironrook_bot",
    "isacrificeitall",
    "iskelt-corax",
    "jangine",
+   "jaxlbot",
    "jaxman_n",
    "jibbby",
    "jimmy_inc3710",
@@ -7794,7 +7807,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "kebnebot",
    "kern-0",
    "kestrelchess",
@@ -7920,13 +7932,12 @@
    "ptit-biscuit",
    "puisne",
    "pulsepatzer",
-   "queensgambot",
+   "quartzthechessbot",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
    "r4033",
-   "radianceengine",
    "raspfish",
    "ratsu-bot",
    "raven030",
@@ -7969,7 +7980,6 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
-   "sparkchessengine",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -7981,7 +7991,6 @@
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
-   "stonechessgo",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
