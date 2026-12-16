@@ -142,7 +142,7 @@
   },
   "alarm2001": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "Alarm2001"
   },
   "alehkine_cat": {
@@ -437,7 +437,7 @@
   },
   "azally": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "AZALLY"
   },
   "azchess-1": {
@@ -1995,6 +1995,11 @@
    "last_online": "2026-12-07",
    "username": "e418Imateapot"
   },
+  "easternknightbot": {
+   "first_seen": "2026-12-16",
+   "last_online": "2026-12-16",
+   "username": "EasternKnightBot"
+  },
   "echekinator": {
    "first_seen": "2026-12-15",
    "last_online": "2026-12-15",
@@ -2262,7 +2267,7 @@
   },
   "felabot": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "felabot"
   },
   "felipe_bot_53": {
@@ -3033,7 +3038,7 @@
   "isacrificeitall": {
    "first_seen": "2026-12-15",
    "last_online": "2026-12-16",
-   "username": "ISACRIFICEITALL"
+   "username": "ISacrificeItAll"
   },
   "iskelt-corax": {
    "first_seen": "2026-09-29",
@@ -5322,7 +5327,7 @@
   },
   "quirkafleeg-zx48k": {
    "first_seen": "2026-11-02",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "Quirkafleeg-ZX48K"
   },
   "quirkafleeg-zxnext": {
@@ -6092,7 +6097,7 @@
   },
   "slychessbot": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-06",
+   "last_online": "2026-12-16",
    "username": "SlyChessBot"
   },
   "smartfellabot": {
@@ -6372,7 +6377,7 @@
   },
   "stockfishroulettebot": {
    "first_seen": "2026-11-25",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-16",
    "username": "StockfishRouletteBot"
   },
   "stockfishv19": {
@@ -7402,7 +7407,7 @@
   },
   "xod_fin": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "xod_fin"
   },
   "xtremeeas": {
@@ -7587,7 +7592,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-16T00:43:17Z",
+  "checked_at": "2026-12-16T01:43:08Z",
   "ids": [
    "aconcaguabot",
    "aegis-chess-engine",
@@ -7597,6 +7602,7 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "alarm2001",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -7618,6 +7624,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7631,7 +7638,6 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7649,7 +7655,6 @@
    "ca4e",
    "calibanbot",
    "cannotcheckmateme",
-   "capitolbot",
    "carmin-brilliant",
    "casanchess-nnue",
    "cassidychess-bot",
@@ -7660,7 +7665,6 @@
    "cheng-4-nn",
    "chengine_rookery",
    "chessbook-1",
-   "chessbotbuddy",
    "chesschildren",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -7674,7 +7678,6 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
-   "classical-leela",
    "cloudia-chess",
    "clrsrc_lc0",
    "compact256",
@@ -7713,6 +7716,7 @@
    "drewschessmachine",
    "duchessai",
    "duckchessengine",
+   "easternknightbot",
    "edwardkillick",
    "eigenmann-chess",
    "elexunix_chess_bot",
@@ -7725,6 +7729,7 @@
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
+   "felabot",
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
@@ -7736,7 +7741,6 @@
    "gazihamle",
    "geotsibot",
    "germaz",
-   "ghidorah_x",
    "giffibot",
    "goldfish-engine",
    "goliaths3",
@@ -7904,6 +7908,7 @@
    "puisne",
    "pulsepatzer",
    "quirkafleeg-pc",
+   "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
    "r4033",
@@ -7940,7 +7945,6 @@
    "shallowredbot",
    "sharprustic",
    "sharptools",
-   "shimmie",
    "shrevenbot",
    "sim3million",
    "simple-bot",
@@ -7950,6 +7954,7 @@
    "slate-engine",
    "sleepish",
    "sleepmindengine",
+   "slychessbot",
    "smartysprout",
    "solobot",
    "spiderbotchess",
@@ -7963,6 +7968,7 @@
    "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
+   "stockfishroulettebot",
    "stonechessgo",
    "streamervschat",
    "stroberibot",
@@ -7984,7 +7990,6 @@
    "the_chessmaster_3000",
    "thunfisch-bot",
    "tilapiabot",
-   "to299d",
    "tobyalterego",
    "tonyengine",
    "topasbot",
@@ -8028,6 +8033,7 @@
    "worstfish",
    "wrenqwen",
    "wustite",
+   "xod_fin",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
