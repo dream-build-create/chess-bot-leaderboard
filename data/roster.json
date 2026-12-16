@@ -3027,7 +3027,7 @@
   },
   "intermediateplay2026": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "IntermediatePlay2026"
   },
   "io-bot": {
@@ -3257,7 +3257,7 @@
   },
   "jychessbot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-16",
    "username": "JYChessBot"
   },
   "kagisane": {
@@ -6527,7 +6527,7 @@
   },
   "sudo12345": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "Sudo12345"
   },
   "sunfish-engine": {
@@ -7347,7 +7347,7 @@
   },
   "weledar-bot": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-16",
    "username": "Weledar-bot"
   },
   "weyew1": {
@@ -7462,7 +7462,7 @@
   },
   "xtremeeas": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-16",
    "username": "XtremeEAS"
   },
   "xxx_another_xxx": {
@@ -7592,7 +7592,7 @@
   },
   "zfishbot": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-07",
+   "last_online": "2026-12-16",
    "username": "ZFishBot"
   },
   "zhugeliangbot": {
@@ -7642,7 +7642,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-16T19:43:09Z",
+  "checked_at": "2026-12-16T20:43:11Z",
   "ids": [
    "aaronsengine",
    "aconcaguabot",
@@ -7687,8 +7687,10 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
+   "black-icebot",
    "bluemoonbot",
    "blujay-bot",
+   "blunder-engine",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7715,6 +7717,7 @@
    "chengine_rookery",
    "chess_set_manager",
    "chessbook-1",
+   "chessbotbuddy",
    "chesschildren",
    "chessgeniusbot",
    "chessiverse_ethan",
@@ -7728,7 +7731,6 @@
    "chiral_ebt",
    "chmod-bot",
    "chronicgambler",
-   "chrusty",
    "chuckmate_bot",
    "cinder-bot",
    "classical-leela",
@@ -7784,7 +7786,6 @@
    "espercat",
    "esperengine",
    "esperimental",
-   "eubos",
    "excellbot",
    "fairytailregimebot",
    "falconengine",
@@ -7814,18 +7815,18 @@
    "guitarfish-engine",
    "halcyonbot",
    "hardrok",
+   "hedgine",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
-   "humanbotrook",
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
-   "io-bot",
+   "intermediateplay2026",
    "isacrificeitall",
    "iskelt-corax",
    "jamchess_app",
@@ -7841,6 +7842,7 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
+   "jychessbot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
@@ -7859,7 +7861,6 @@
    "latrunculi-bot",
    "laura-bot",
    "leelaknightodds",
-   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7919,7 +7920,6 @@
    "ndr1sn",
    "nebubot",
    "negabot",
-   "neryba",
    "neurosocute",
    "newengine2022",
    "nexastrat",
@@ -7940,7 +7940,6 @@
    "onezenpanda",
    "openingsbot",
    "overfitted",
-   "paconbot",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -7997,9 +7996,7 @@
    "rudim-bot",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
-   "s1hn",
    "sableengine",
-   "saleybot",
    "sargon-1ply",
    "sargon-3ply",
    "sbnovella",
@@ -8019,7 +8016,6 @@
    "slate-engine",
    "sleepish",
    "sleepmindengine",
-   "sluicing",
    "smartysprout",
    "solobot",
    "springerbot",
@@ -8040,6 +8036,7 @@
    "styx_reckless",
    "subject_ayanokoji",
    "subnorbot",
+   "sudo12345",
    "sunfish-engine",
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
@@ -8100,6 +8097,7 @@
    "walpurti",
    "wannalearnbot",
    "weiawaga",
+   "weledar-bot",
    "weyew1",
    "wizfishv1",
    "worstfish",
@@ -8107,11 +8105,13 @@
    "wustite",
    "xen-0",
    "xod_fin",
+   "xtremeeas",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
    "zanak-bot",
    "zehnter",
+   "zfishbot",
    "zhugeliangbot",
    "zion-bot"
   ]
