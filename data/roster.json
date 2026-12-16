@@ -330,6 +330,11 @@
    "last_online": "2026-12-16",
    "username": "ArasanX"
   },
+  "arcanumbot": {
+   "first_seen": "2026-12-16",
+   "last_online": "2026-12-16",
+   "username": "ArcanumBot"
+  },
   "ariadne-bot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-10-31",
@@ -4827,7 +4832,7 @@
   },
   "omnisengine": {
    "first_seen": "2026-12-07",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-16",
    "username": "OmnisEngine"
   },
   "onechessbot": {
@@ -5657,7 +5662,7 @@
   },
   "rubus": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-16",
    "username": "Rubus"
   },
   "rubyai": {
@@ -6607,7 +6612,7 @@
   },
   "talbotbot": {
    "first_seen": "2026-11-17",
-   "last_online": "2026-11-26",
+   "last_online": "2026-12-16",
    "username": "Talbotbot"
   },
   "tallikebot": {
@@ -7642,7 +7647,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-16T21:22:25Z",
+  "checked_at": "2026-12-16T21:43:10Z",
   "ids": [
    "aconcaguabot",
    "aegis-chess-engine",
@@ -7668,6 +7673,7 @@
    "aoi-flow",
    "aposeij",
    "arasanx",
+   "arcanumbot",
    "arkiplayschess",
    "artidigm_research",
    "ashnostromo",
@@ -7688,7 +7694,6 @@
    "black-icebot",
    "bluemoonbot",
    "blujay-bot",
-   "blunder-engine",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7770,7 +7775,6 @@
    "devilfishzerotwo",
    "diogenes-bot",
    "disrespect_fish",
-   "dravox",
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
@@ -7914,7 +7918,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
@@ -7937,6 +7940,7 @@
    "odonata-bot",
    "ojdaw",
    "ojdaw1",
+   "omnisengine",
    "onechessbot",
    "onezenpanda",
    "openingsbot",
@@ -7993,6 +7997,7 @@
    "rodrisala-bot",
    "rookrusty",
    "rosaliaxadrez",
+   "rubus",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
@@ -8012,7 +8017,7 @@
    "shimmie",
    "shrevenbot",
    "sim3million",
-   "simpleeval",
+   "simplechessengine",
    "siromnius",
    "slate-engine",
    "sleepish",
@@ -8020,6 +8025,7 @@
    "sluicing",
    "smartysprout",
    "solobot",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -8045,6 +8051,7 @@
    "sxphia",
    "sybaibot",
    "sykorabot",
+   "talbotbot",
    "tallikebot",
    "tallikebotv2",
    "tandavbot",
@@ -8107,6 +8114,7 @@
    "wrenqwen",
    "wustite",
    "xen-0",
+   "xod_fin",
    "xtremeeas",
    "yuligpro5",
    "yumei_1",
