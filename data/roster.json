@@ -2597,7 +2597,7 @@
   },
   "gmb0t": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-17",
    "username": "gmb0t"
   },
   "gnu4u": {
@@ -4060,6 +4060,11 @@
    "last_online": "2026-12-14",
    "username": "MakeChessBetter"
   },
+  "mako_engine": {
+   "first_seen": "2026-12-17",
+   "last_online": "2026-12-17",
+   "username": "Mako_Engine"
+  },
   "malanchess": {
    "first_seen": "2026-10-01",
    "last_online": "2026-11-13",
@@ -4447,7 +4452,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "Musashi-thebot"
   },
   "museplayschess": {
@@ -7662,7 +7667,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-17T04:43:18Z",
+  "checked_at": "2026-12-17T05:43:12Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7707,7 +7712,6 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
-   "black-icebot",
    "bluemoonbot",
    "blujay-bot",
    "blundeel67",
@@ -7717,9 +7721,7 @@
    "boberchessbot",
    "bongaclang",
    "book-bot",
-   "boris-trapsky",
    "borkatower",
-   "bot-caissal2",
    "bot_adario",
    "botkill-v18x",
    "bottios",
@@ -7823,6 +7825,7 @@
    "geotsibot",
    "germaz",
    "giffibot",
+   "gmb0t",
    "goldfish-engine",
    "goliaths3",
    "goopis",
@@ -7830,7 +7833,6 @@
    "grandmasters_1",
    "grindfish",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -7845,7 +7847,6 @@
    "infarchess_bot",
    "io-bot",
    "ironrook_bot",
-   "isacrificeitall",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -7901,6 +7902,7 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
+   "mako_engine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -7927,6 +7929,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8007,7 +8010,6 @@
    "rosaliaxadrez",
    "rubyai",
    "rudim-bot",
-   "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "s1hn",
@@ -8020,7 +8022,6 @@
    "scipio-bot",
    "shahmatbot",
    "shallowredbot",
-   "shamatabot",
    "sharprustic",
    "sharptools",
    "shimmie",
@@ -8033,7 +8034,6 @@
    "sleepish",
    "sleepmindengine",
    "smartysprout",
-   "solobot",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
