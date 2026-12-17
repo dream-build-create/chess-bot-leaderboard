@@ -317,7 +317,7 @@
   },
   "aqueval-chess": {
    "first_seen": "2026-11-06",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-17",
    "username": "aqueval-chess"
   },
   "arabicahce": {
@@ -3912,7 +3912,7 @@
   },
   "macbotitsmagic": {
    "first_seen": "2026-11-17",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-17",
    "username": "macbotitsmagic"
   },
   "mackbot": {
@@ -4617,7 +4617,7 @@
   },
   "newengine2022": {
    "first_seen": "2026-10-06",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "newengine2022"
   },
   "newtsbot": {
@@ -7427,7 +7427,7 @@
   },
   "wizfishv1": {
    "first_seen": "2026-12-04",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "WizFishV1"
   },
   "wolfuhfuhbot": {
@@ -7692,7 +7692,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-17T13:43:55Z",
+  "checked_at": "2026-12-17T14:43:14Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7721,6 +7721,7 @@
    "antibotv3-7",
    "aoi-flow",
    "aposeij",
+   "aqueval-chess",
    "arasanx",
    "arkchessbot",
    "arkiplayschess",
@@ -7729,7 +7730,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7759,6 +7759,7 @@
    "ca4e",
    "calibanbot",
    "cannotcheckmateme",
+   "capitolbot",
    "casanchess-nnue",
    "cassidychess-bot",
    "catnail",
@@ -7804,7 +7805,6 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -7880,10 +7880,8 @@
    "incipit_bot",
    "infarchess_bot",
    "io-bot",
-   "ironrook_bot",
    "isacrificeitall",
    "iskelt-corax",
-   "jamchess_app",
    "jangine",
    "jaxman_n",
    "jibbby",
@@ -7912,7 +7910,6 @@
    "latrunculi-bot",
    "laura-bot",
    "leelaknightodds",
-   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -7934,6 +7931,7 @@
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
+   "macbotitsmagic",
    "maello_bot",
    "mahixbot",
    "maia1",
@@ -7976,6 +7974,7 @@
    "negabot",
    "neryba",
    "neurosocute",
+   "newengine2022",
    "nexastrat",
    "nibbleknight",
    "nichteliasbot",
@@ -8027,6 +8026,7 @@
    "psion-chess",
    "ptit-biscuit",
    "puisne",
+   "pulsepatzer",
    "pzchessbot",
    "quartzthechessbot",
    "quirkafleeg-pc",
@@ -8123,13 +8123,11 @@
    "tonyengine",
    "topasbot",
    "torombot",
-   "torres3mcu",
    "trainer-bot",
    "trenerhetman",
    "trident-bot",
    "trinculobot",
    "troutbot",
-   "trrchessbot",
    "truezero-bot",
    "tucuengine",
    "turk_gambit",
@@ -8155,7 +8153,6 @@
    "viet-ai",
    "vietnamesecoffee",
    "virutor",
-   "voidedfish",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
@@ -8163,6 +8160,7 @@
    "walpurti",
    "wannalearnbot",
    "weiawaga",
+   "wizfishv1",
    "worstfish",
    "wrenqwen",
    "wustite",
