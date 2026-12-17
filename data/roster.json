@@ -1002,7 +1002,7 @@
   },
   "ca4e": {
    "first_seen": "2026-12-01",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "ca4e"
   },
   "cactus_bot": {
@@ -3030,6 +3030,11 @@
    "last_online": "2026-11-27",
    "username": "IndomitasBot"
   },
+  "infarchess_bot": {
+   "first_seen": "2026-12-17",
+   "last_online": "2026-12-17",
+   "username": "INFARCHESS_BOT"
+  },
   "intermediateplay2026": {
    "first_seen": "2026-11-22",
    "last_online": "2026-12-16",
@@ -3057,7 +3062,7 @@
   },
   "ironrook_bot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "IronRook_Bot"
   },
   "ironrooks": {
@@ -5367,7 +5372,7 @@
   },
   "quartzthechessbot": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "QuartzTheChessBot"
   },
   "queensgambot": {
@@ -7657,7 +7662,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-17T03:43:09Z",
+  "checked_at": "2026-12-17T04:43:18Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7683,7 +7688,6 @@
    "anti-bot",
    "antibotv3-7",
    "aoi-flow",
-   "apexchess-bot",
    "aposeij",
    "arasanx",
    "arkiplayschess",
@@ -7706,6 +7710,7 @@
    "black-icebot",
    "bluemoonbot",
    "blujay-bot",
+   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7721,6 +7726,7 @@
    "bretemabot",
    "bubblebot2",
    "bytefish",
+   "ca4e",
    "calibanbot",
    "cannotcheckmateme",
    "casanchess-nnue",
@@ -7751,7 +7757,6 @@
    "cloudia-chess",
    "clrsrc_lc0",
    "coach_uci",
-   "compact256",
    "confidencebuilder",
    "cookiebot711",
    "croco_bot",
@@ -7814,7 +7819,6 @@
    "fschess-engine",
    "gaiachessengine",
    "garbobot",
-   "gargler-763",
    "gazihamle",
    "geotsibot",
    "germaz",
@@ -7822,11 +7826,9 @@
    "goldfish-engine",
    "goliaths3",
    "goopis",
-   "gopandafish",
    "grail-bot",
    "grandmasters_1",
    "grindfish",
-   "guitarfish-engine",
    "halcyonbot",
    "hardrok",
    "homoludensbot",
@@ -7840,6 +7842,9 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "infarchess_bot",
+   "io-bot",
+   "ironrook_bot",
    "isacrificeitall",
    "iskelt-corax",
    "jamchess_app",
@@ -7857,7 +7862,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "kebnebot",
    "kern-0",
    "kestrelchess",
@@ -7940,13 +7944,11 @@
    "noabot",
    "notropis",
    "nx_horse",
-   "o-rei-cx",
    "octarine-bot",
    "odonata-bot",
    "ojdaw",
    "ojdaw1",
    "onechessbot",
-   "onezenpanda",
    "openingsbot",
    "overfitted",
    "pacu_bot",
@@ -7980,9 +7982,8 @@
    "psion-chess",
    "ptit-biscuit",
    "puisne",
-   "pulsepatzer",
    "pzchessbot",
-   "queensgambot",
+   "quartzthechessbot",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -8033,6 +8034,7 @@
    "sleepmindengine",
    "smartysprout",
    "solobot",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "sselvakumaran-bot",
@@ -8060,6 +8062,7 @@
    "talbotbot",
    "tallikebot",
    "tallikebotv2",
+   "tandavbot",
    "taudambot",
    "territorybot",
    "the_chessmaster_3000",
@@ -8083,7 +8086,6 @@
    "turochamp-1ply",
    "turochamp-2ply",
    "twitchplayschess67",
-   "twosillypandas",
    "ultrabrick",
    "unimark",
    "usunfish",
@@ -8119,7 +8121,6 @@
    "z-o_aspenlabs",
    "zanak-bot",
    "zehnter",
-   "zfishbot",
    "zhugeliangbot",
    "zion-bot"
   ]
