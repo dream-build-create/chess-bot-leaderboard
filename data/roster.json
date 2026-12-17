@@ -372,7 +372,7 @@
   },
   "arthurai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-10-01",
+   "last_online": "2026-12-17",
    "username": "ArthurAI"
   },
   "artidigm_research": {
@@ -1222,7 +1222,7 @@
   },
   "chessai4f": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "ChessAI4F"
   },
   "chessailab": {
@@ -1267,7 +1267,7 @@
   },
   "chessgeniusbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "ChessGeniusBot"
   },
   "chessiverse_ethan": {
@@ -1302,7 +1302,7 @@
   },
   "chessmind123vip": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "ChessMind123Vip"
   },
   "chessmind_bot": {
@@ -1507,7 +1507,7 @@
   },
   "consolechessdev": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-03",
+   "last_online": "2026-12-17",
    "username": "ConsoleChessDev"
   },
   "consolechessfastbot": {
@@ -3422,7 +3422,7 @@
   },
   "kittyenginev5": {
    "first_seen": "2026-10-20",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "KittyEngineV5"
   },
   "kiwi_cube": {
@@ -4432,7 +4432,7 @@
   },
   "munzurbot2": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "MunzurBOT2"
   },
   "muonbot": {
@@ -4889,6 +4889,11 @@
    "first_seen": "2026-09-29",
    "last_online": "2026-11-15",
    "username": "OSaurus"
+  },
+  "ovaltable": {
+   "first_seen": "2026-12-17",
+   "last_online": "2026-12-17",
+   "username": "OvalTable"
   },
   "overfitted": {
    "first_seen": "2026-09-27",
@@ -5647,7 +5652,7 @@
   },
   "rookchessbot": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-17",
    "username": "RookChessBot"
   },
   "rookiemaia": {
@@ -5682,7 +5687,7 @@
   },
   "rubus": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "Rubus"
   },
   "rubyai": {
@@ -6692,12 +6697,12 @@
   },
   "tente-v2": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "Tente-V2"
   },
   "tente8x": {
    "first_seen": "2026-10-27",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "Tente8x"
   },
   "terconari": {
@@ -7667,7 +7672,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-17T05:43:12Z",
+  "checked_at": "2026-12-17T06:33:20Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7684,7 +7689,6 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
-   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7696,11 +7700,11 @@
    "aposeij",
    "arasanx",
    "arkiplayschess",
+   "arthurai",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7740,12 +7744,15 @@
    "cheng-4-nn",
    "chengine_rookery",
    "chess_set_manager",
+   "chessai4f",
    "chessbook-1",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
+   "chessmind123vip",
    "chessmindbot",
    "chesstango_bot",
    "cheszter",
@@ -7760,6 +7767,7 @@
    "clrsrc_lc0",
    "coach_uci",
    "confidencebuilder",
+   "consolechessdev",
    "cookiebot711",
    "croco_bot",
    "croco_little_bot",
@@ -7825,7 +7833,6 @@
    "geotsibot",
    "germaz",
    "giffibot",
-   "gmb0t",
    "goldfish-engine",
    "goliaths3",
    "goopis",
@@ -7863,12 +7870,14 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "kebnebot",
    "kern-0",
    "kestrelchess",
    "kestrelenginebot",
    "kestrelstrike",
    "kirinchessbot",
+   "kittyenginev5",
    "kurganuci",
    "kybot",
    "lamprook",
@@ -7929,6 +7938,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
@@ -7953,6 +7963,7 @@
    "ojdaw1",
    "onechessbot",
    "openingsbot",
+   "ovaltable",
    "overfitted",
    "pacu_bot",
    "pangubot",
@@ -8006,8 +8017,10 @@
    "rilke1999",
    "robodoxadrez",
    "rodrisala-bot",
+   "rookchessbot",
    "rookrusty",
    "rosaliaxadrez",
+   "rubus",
    "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
@@ -8064,6 +8077,8 @@
    "tallikebotv2",
    "tandavbot",
    "taudambot",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
@@ -8109,7 +8124,6 @@
    "vortexaurafarm",
    "waldemar-the-elf",
    "walpurti",
-   "wedge_engine",
    "weiawaga",
    "worstfish",
    "wrenqwen",
