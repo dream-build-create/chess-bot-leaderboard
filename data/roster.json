@@ -692,7 +692,7 @@
   },
   "blundeel67": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "blundeel67"
   },
   "blunder-engine": {
@@ -1217,7 +1217,7 @@
   },
   "chess_set_manager": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "chess_set_manager"
   },
   "chessai4f": {
@@ -1337,7 +1337,7 @@
   },
   "chesstango_bot": {
    "first_seen": "2026-10-10",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "chesstango_bot"
   },
   "chesstitanspro": {
@@ -1682,7 +1682,7 @@
   },
   "darkonbot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "DarkOnBot"
   },
   "darkonweakbot": {
@@ -2277,7 +2277,7 @@
   },
   "fatihbot": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-17",
    "username": "Fatihbot"
   },
   "fattorini-bot": {
@@ -3262,7 +3262,7 @@
   },
   "jychessbot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "JYChessBot"
   },
   "kagisane": {
@@ -4665,6 +4665,11 @@
    "last_online": "2026-10-09",
    "username": "NightRuin"
   },
+  "nightshiftrook": {
+   "first_seen": "2026-12-17",
+   "last_online": "2026-12-17",
+   "username": "NightShiftRook"
+  },
   "nikeeai": {
    "first_seen": "2026-11-14",
    "last_online": "2026-12-05",
@@ -4762,7 +4767,7 @@
   },
   "o-rei-cx": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "O-Rei-CX"
   },
   "o9mniej_bot": {
@@ -5337,7 +5342,7 @@
   },
   "pulsepatzer": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "PulsePatzer"
   },
   "puzzlefox": {
@@ -6012,7 +6017,7 @@
   },
   "shimmie": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "shimmie"
   },
   "shrevenbot": {
@@ -7017,7 +7022,7 @@
   },
   "typhoonbot": {
    "first_seen": "2026-11-30",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-17",
    "username": "TyphoonBot"
   },
   "uiagbot": {
@@ -7467,7 +7472,7 @@
   },
   "xod_fin": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-17",
    "username": "xod_fin"
   },
   "xtremeeas": {
@@ -7652,7 +7657,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-17T00:43:10Z",
+  "checked_at": "2026-12-17T01:43:32Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -7700,6 +7705,7 @@
    "black-icebot",
    "bluemoonbot",
    "blujay-bot",
+   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7726,6 +7732,7 @@
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
+   "chess_set_manager",
    "chessbook-1",
    "chessbotbuddy",
    "chesschildren",
@@ -7734,12 +7741,12 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
+   "chesstango_bot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
    "chmod-bot",
    "chronicgambler",
-   "chrusty",
    "chuckmate_bot",
    "cinder-bot",
    "classical-leela",
@@ -7760,12 +7767,12 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
    "davidsguterbot",
    "debzero",
-   "deepbecky",
    "deepseekbot",
    "deepsquare-ai",
    "deepzugzwangbot",
@@ -7797,6 +7804,7 @@
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
+   "fatihbot",
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
@@ -7849,6 +7857,7 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
+   "jychessbot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
@@ -7928,12 +7937,14 @@
    "nexastrat",
    "nibbleknight",
    "nichteliasbot",
+   "nightshiftrook",
    "nilatacbot",
    "nittedal",
    "nnueisaura",
    "noabot",
    "notropis",
    "nx_horse",
+   "o-rei-cx",
    "octarine-bot",
    "odonata-bot",
    "ojdaw",
@@ -7973,6 +7984,7 @@
    "psion-chess",
    "ptit-biscuit",
    "puisne",
+   "pulsepatzer",
    "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -8012,6 +8024,7 @@
    "shamatabot",
    "sharprustic",
    "sharptools",
+   "shimmie",
    "shrevenbot",
    "sim3million",
    "simplechessengine",
@@ -8076,6 +8089,7 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "twosillypandas",
+   "typhoonbot",
    "ultrabrick",
    "unimark",
    "usunfish",
@@ -8105,6 +8119,7 @@
    "wrenqwen",
    "wustite",
    "xen-0",
+   "xod_fin",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
