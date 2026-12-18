@@ -3925,6 +3925,11 @@
    "last_online": "2026-12-18",
    "username": "LunaEngineChess"
   },
+  "lunar_arc": {
+   "first_seen": "2026-12-18",
+   "last_online": "2026-12-18",
+   "username": "Lunar_Arc"
+  },
   "lynx_bot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-18",
@@ -4582,7 +4587,7 @@
   },
   "neetroc-bot": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-18",
    "username": "neetroc-bot"
   },
   "negabot": {
@@ -4812,7 +4817,7 @@
   },
   "o-rei-cx": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-18",
    "username": "O-Rei-CX"
   },
   "o9mniej_bot": {
@@ -5177,7 +5182,7 @@
   },
   "pierreai": {
    "first_seen": "2026-10-23",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-18",
    "username": "pierreai"
   },
   "pifish": {
@@ -6947,7 +6952,7 @@
   },
   "torombot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-18",
    "username": "ToromBot"
   },
   "torre-s3": {
@@ -7552,7 +7557,7 @@
   },
   "xmasbot": {
    "first_seen": "2026-12-10",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-18",
    "username": "XmasBot"
   },
   "xmtcore": {
@@ -7747,11 +7752,10 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-18T13:43:32Z",
+  "checked_at": "2026-12-18T14:43:15Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
-   "abirbot",
    "aconcaguabot",
    "aegis-chess-engine",
    "aetherbot",
@@ -7762,6 +7766,7 @@
    "ailenbot",
    "ajedrezchamberi",
    "alehkine_cat",
+   "alex9347_engine",
    "alexandrya",
    "aliceshiro",
    "alieknek",
@@ -7785,7 +7790,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7800,7 +7804,6 @@
    "black-icebot",
    "bluemoonbot",
    "blujay-bot",
-   "blunder-engine",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -7864,6 +7867,7 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -7941,8 +7945,7 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
-   "io-bot",
-   "ironrook_bot",
+   "infarchess_bot",
    "isacrificeitall",
    "iskelt-corax",
    "jangine",
@@ -7996,8 +7999,8 @@
    "louischess48-6k",
    "lukebot",
    "lunaenginechess",
+   "lunar_arc",
    "lynx_bot",
-   "macbotitsmagic",
    "maello_bot",
    "mahixbot",
    "maia1",
@@ -8032,10 +8035,12 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "neetroc-bot",
    "negabot",
    "neurosocute",
    "nexastrat",
@@ -8046,6 +8051,7 @@
    "noabot",
    "notropis",
    "nx_horse",
+   "o-rei-cx",
    "octarine-bot",
    "ojdaw",
    "ojdaw1",
@@ -8071,8 +8077,8 @@
    "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
-   "pi0w",
    "piebot",
+   "pierreai",
    "piglet_engine",
    "playagainstmybot",
    "plumbot",
@@ -8096,7 +8102,6 @@
    "raspfish",
    "ratsu-bot",
    "raven030",
-   "ravenengine",
    "ray-bot",
    "rdtchessbot",
    "reflexbert",
@@ -8149,7 +8154,6 @@
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
-   "stonechessgo",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
@@ -8158,7 +8162,6 @@
    "styx_reckless",
    "subject_ayanokoji",
    "subnorbot",
-   "subnorchess",
    "sudo12345",
    "sunfish-engine",
    "sunfish-nnue-engine",
@@ -8167,7 +8170,6 @@
    "sybaibot",
    "sykorabot",
    "tallikebot",
-   "tallikebotv2",
    "tandavbot",
    "taudambot",
    "tente-v2",
@@ -8185,6 +8187,7 @@
    "togaii",
    "tonyengine",
    "topasbot",
+   "torombot",
    "torres3mcu",
    "trainer-bot",
    "trenerhetman",
@@ -8210,7 +8213,6 @@
    "vektr64",
    "vic98lg",
    "vicentlittle",
-   "vidbot",
    "viet-ai",
    "vietnamesecoffee",
    "virutor",
@@ -8224,6 +8226,7 @@
    "wrenqwen",
    "wustite",
    "xen-0",
+   "xmasbot",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
