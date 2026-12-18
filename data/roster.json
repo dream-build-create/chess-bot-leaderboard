@@ -3067,7 +3067,7 @@
   },
   "intermediateplay2026": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-18",
    "username": "IntermediatePlay2026"
   },
   "io-bot": {
@@ -4172,7 +4172,7 @@
   },
   "matemakingmachine": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-18",
    "username": "MateMakingMachine"
   },
   "matmoi": {
@@ -5177,7 +5177,7 @@
   },
   "pichichusautomatico": {
    "first_seen": "2026-12-16",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-18",
    "username": "pichichusautomatico"
   },
   "picosargon": {
@@ -7147,7 +7147,7 @@
   },
   "unicorn_attacker": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-18",
    "username": "Unicorn_Attacker"
   },
   "unifiedchess-bot": {
@@ -7380,6 +7380,11 @@
    "last_online": "2026-10-21",
    "username": "VortexInBRP"
   },
+  "vulpobot": {
+   "first_seen": "2026-12-18",
+   "last_online": "2026-12-18",
+   "username": "VulpoBot"
+  },
   "vyrchess": {
    "first_seen": "2026-11-28",
    "last_online": "2026-12-03",
@@ -7602,7 +7607,7 @@
   },
   "xtremeeas": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-18",
    "username": "XtremeEAS"
   },
   "xxx_another_xxx": {
@@ -7782,7 +7787,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-18T19:43:14Z",
+  "checked_at": "2026-12-18T20:43:26Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7820,7 +7825,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7832,7 +7836,6 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
-   "black-icebot",
    "bluemoonbot",
    "blujay-bot",
    "blundermind-01",
@@ -7863,6 +7866,7 @@
    "chengine_rookery",
    "chess_set_manager",
    "chessbook-1",
+   "chessbotbuddy",
    "chesschildren",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -7922,7 +7926,6 @@
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
-   "engine_404",
    "epimetheusbot",
    "escacsgba_1",
    "eubos",
@@ -7965,6 +7968,7 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "intermediateplay2026",
    "io-bot",
    "iskelt-corax",
    "jamchess_app",
@@ -7989,7 +7993,6 @@
    "kestrelchess",
    "kestrelenginebot",
    "kestrelstrike",
-   "killerstapler420bot",
    "kingbobiv",
    "kirinchessbot",
    "kurganuci",
@@ -8012,7 +8015,6 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "louischess48-6k",
    "lukebot",
    "lunaenginechess",
@@ -8024,12 +8026,12 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
-   "mako_engine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
    "mate-in-twenty",
    "mate1-bot",
+   "matemakingmachine",
    "matmoi",
    "mcdonalds1955",
    "mdbot",
@@ -8040,7 +8042,6 @@
    "milanbot",
    "mimirbot",
    "minopponentmoves",
-   "mithandros",
    "mochi-fat",
    "mochi_bot",
    "moorwen",
@@ -8094,19 +8095,19 @@
    "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
+   "pichichusautomatico",
    "piebot",
    "pierreai",
    "piglet_engine",
    "plumbot",
    "ponderbot",
+   "potential_engine",
    "prokopakop",
    "pruningbot",
    "pseudo-0",
    "pseudo-1",
    "psion-chess",
-   "ptit-biscuit",
    "puisne",
-   "pulsepatzer",
    "pzchessbot",
    "queensgambot",
    "quirkafleeg-pc",
@@ -8143,7 +8144,6 @@
    "schnecken_bot",
    "scipio-bot",
    "seitogakatsu",
-   "selimbabapro-bot",
    "shahmatbot",
    "shallowredbot",
    "sharprustic",
@@ -8157,9 +8157,7 @@
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
-   "sluicing",
    "smartysprout",
-   "sockfishengine",
    "solobot",
    "springerbot",
    "squarefish-900",
@@ -8174,7 +8172,6 @@
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stonechessgo",
-   "strategy_bot",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
@@ -8209,7 +8206,6 @@
    "togaii",
    "tonyengine",
    "topasbot",
-   "torombot",
    "torres3mcu",
    "trainer-bot",
    "trenerhetman",
@@ -8223,6 +8219,7 @@
    "twitchplayschess67",
    "twosillypandas",
    "ultrabrick",
+   "unicorn_attacker",
    "unimark",
    "usunfish",
    "usunfish-l0",
@@ -8241,16 +8238,17 @@
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
+   "vulpobot",
    "walpurti",
    "wannalearnbot",
    "wedge_engine",
    "weiawaga",
    "willi-bot",
-   "woodyparceiro",
    "worstfish",
    "wrenqwen",
    "wustite",
    "xen-0",
+   "xtremeeas",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
