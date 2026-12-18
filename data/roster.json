@@ -877,7 +877,7 @@
   },
   "botkingteam33": {
    "first_seen": "2026-10-11",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-18",
    "username": "Botkingteam33"
   },
   "botlankeshwara": {
@@ -1227,7 +1227,7 @@
   },
   "chess3bot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-28",
+   "last_online": "2026-12-18",
    "username": "Chess3Bot"
   },
   "chess_know": {
@@ -1687,7 +1687,7 @@
   },
   "darkdayonip": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-18",
    "username": "DarkDayOnip"
   },
   "darkelectronbot": {
@@ -2527,7 +2527,7 @@
   },
   "gam3play3r-bot": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-11-16",
+   "last_online": "2026-12-18",
    "username": "gam3play3r-BOT"
   },
   "gambitonlybot": {
@@ -2802,7 +2802,7 @@
   },
   "halcyone_1_0_0": {
    "first_seen": "2026-12-09",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-18",
    "username": "Halcyone_1_0_0"
   },
   "halloweanspooky": {
@@ -3302,7 +3302,7 @@
   },
   "jychessbot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-18",
    "username": "JYChessBot"
   },
   "kagisane": {
@@ -5502,7 +5502,7 @@
   },
   "rapidplayero": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-18",
    "username": "RapidplayerO"
   },
   "rascal1": {
@@ -6082,7 +6082,7 @@
   },
   "shayanytbot": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-18",
    "username": "shayanYTBOT"
   },
   "shedletskybot": {
@@ -6092,7 +6092,7 @@
   },
   "shimmie": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-18",
    "username": "shimmie"
   },
   "shrevenbot": {
@@ -6327,7 +6327,7 @@
   },
   "solidor59": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-18",
    "username": "SOLIDOR59"
   },
   "solobot": {
@@ -7742,7 +7742,7 @@
   },
   "zoo_amrica": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-18",
    "username": "Zoo_amrica"
   },
   "zuhammet": {
@@ -7767,10 +7767,11 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-18T17:43:16Z",
+  "checked_at": "2026-12-18T18:43:09Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
+   "abirbot",
    "aconcaguabot",
    "aegis-chess-engine",
    "aetherbot",
@@ -7805,7 +7806,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7830,6 +7830,7 @@
    "borkatower",
    "bot_adario",
    "botkill-v18x",
+   "botkingteam33",
    "bottios",
    "bretemabot",
    "bubblebot2",
@@ -7846,8 +7847,7 @@
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
-   "chessai4f",
-   "chessailab",
+   "chess3bot",
    "chessbook-1",
    "chesschildren",
    "chessiverse_ethan",
@@ -7856,7 +7856,6 @@
    "chessiverse_raak",
    "chessmindbot",
    "chesstango_bot",
-   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -7883,6 +7882,7 @@
    "dala-2000",
    "dala-700",
    "dala-900",
+   "darkdayonip",
    "darkelectronbot",
    "darkonbot",
    "darkonweakbot",
@@ -7895,6 +7895,11 @@
    "deepzugzwangbot",
    "demen100ns-bot",
    "devchessplayer-bot",
+   "devilfish3030",
+   "devilfishalpha",
+   "devilfishbot",
+   "devilfishzero",
+   "devilfishzerotwo",
    "dhirajbhosale",
    "diogenes-bot",
    "disrespect_fish",
@@ -7908,10 +7913,13 @@
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
+   "engine_404",
    "epimetheusbot",
    "escacsgba_1",
+   "espercat",
+   "esperengine",
+   "esperimental",
    "eubos",
-   "excellbot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -7924,6 +7932,7 @@
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
+   "gam3play3r-bot",
    "garbobot",
    "gazihamle",
    "geotsibot",
@@ -7938,6 +7947,8 @@
    "grandmasters_1",
    "grindfish",
    "guitarfish-engine",
+   "halcyone_1_0_0",
+   "hardrok",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -7964,6 +7975,7 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
+   "jychessbot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
@@ -7995,7 +8007,6 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "livefishbot",
    "llmate",
    "louischess48-6k",
@@ -8016,7 +8027,6 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -8037,10 +8047,8 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
-   "narc_engine",
    "ndr1sn",
    "nebubot",
    "negabot",
@@ -8082,7 +8090,6 @@
    "piebot",
    "pierreai",
    "piglet_engine",
-   "playagainstmybot",
    "plumbot",
    "ponderbot",
    "potential_engine",
@@ -8101,6 +8108,7 @@
    "quirkafleeg-zxnext",
    "r0bspierre",
    "radianceengine",
+   "rapidplayero",
    "raspfish",
    "ratsu-bot",
    "raven030",
@@ -8122,7 +8130,6 @@
    "ryu-ishigori",
    "s1hn",
    "sableengine",
-   "saleybot",
    "sargon-1ply",
    "sargon-3ply",
    "satrancturnuvasibot",
@@ -8136,10 +8143,11 @@
    "shallowredbot",
    "sharprustic",
    "sharptools",
+   "shayanytbot",
+   "shimmie",
    "shrevenbot",
    "silasly",
    "sim3million",
-   "simple-bot",
    "simplechessengine",
    "simpleeval",
    "siromnius",
@@ -8148,6 +8156,7 @@
    "sleepish",
    "smartysprout",
    "sockfishengine",
+   "solidor59",
    "solobot",
    "springerbot",
    "squarefish-900",
@@ -8180,6 +8189,7 @@
    "sybaibot",
    "sykorabot",
    "tallikebot",
+   "tandavbot",
    "taudambot",
    "tente-v2",
    "tente8x",
@@ -8239,7 +8249,8 @@
    "z-o_aspenlabs",
    "zanak-bot",
    "zhugeliangbot",
-   "zion-bot"
+   "zion-bot",
+   "zoo_amrica"
   ]
  },
  "schema_version": 1
