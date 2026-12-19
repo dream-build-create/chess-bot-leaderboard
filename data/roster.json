@@ -477,7 +477,7 @@
   },
   "azchess-1": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-12-05",
+   "last_online": "2026-12-19",
    "username": "Azchess-1"
   },
   "azzbot": {
@@ -762,7 +762,7 @@
   },
   "boris-trapsky": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-19",
    "username": "Boris-Trapsky"
   },
   "borkatower": {
@@ -1147,7 +1147,7 @@
   },
   "ceraf": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "CERAF"
   },
   "chamberiajedrez": {
@@ -5450,6 +5450,11 @@
    "last_online": "2026-12-15",
    "username": "PuzzleFox"
   },
+  "pyromantal": {
+   "first_seen": "2026-12-19",
+   "last_online": "2026-12-19",
+   "username": "Pyromantal"
+  },
   "pzchessbot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-19",
@@ -7082,7 +7087,7 @@
   },
   "truezero-bot": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-19",
    "username": "TrueZero-Bot"
   },
   "trusia12345678": {
@@ -7342,7 +7347,7 @@
   },
   "vidbot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "VidBot"
   },
   "viet-ai": {
@@ -7817,7 +7822,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-19T11:43:14Z",
+  "checked_at": "2026-12-19T12:43:14Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7830,7 +7835,6 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
-   "alarm2001",
    "alehkine_cat",
    "alex9347_engine",
    "alexandrya",
@@ -7853,7 +7857,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
+   "azchess-1",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7867,12 +7871,13 @@
    "bitbitbot",
    "bluemoonbot",
    "blujay-bot",
+   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
    "bongaclang",
    "book-bot",
-   "borkatower",
+   "boris-trapsky",
    "bot_adario",
    "botkill-v18x",
    "botkingteam33",
@@ -7887,6 +7892,7 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "ceraf",
    "charibot",
    "cheng-4",
    "cheng-4-nn",
@@ -7902,7 +7908,6 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
-   "chesstango_bot",
    "chesstransformerbot",
    "cheszter",
    "chill4ce",
@@ -7985,7 +7990,6 @@
    "gaiachessengine",
    "garbobot",
    "gazihamle",
-   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8012,7 +8016,7 @@
    "imacg3-400mhz",
    "incipit_bot",
    "infarchess_bot",
-   "ironfang",
+   "io-bot",
    "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
@@ -8083,6 +8087,7 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
+   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -8102,13 +8107,13 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
    "negabot",
-   "neryba",
    "neurosocute",
    "nexastrat",
    "nibbleknight",
@@ -8161,6 +8166,7 @@
    "pseudo-1",
    "psion-chess",
    "puisne",
+   "pyromantal",
    "pzchessbot",
    "queensgambot",
    "quirkafleeg-pc",
@@ -8185,10 +8191,10 @@
    "rosaliaxadrez",
    "rubyai",
    "rudim-bot",
+   "rust-in-pieces-nnue",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
-   "saherator",
    "saleybot",
    "sargon-1ply",
    "sargon-3ply",
@@ -8214,7 +8220,6 @@
    "sluicing",
    "smartysprout",
    "solobot",
-   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8266,6 +8271,7 @@
    "trident-bot",
    "trinculobot",
    "troutbot",
+   "truezero-bot",
    "turk_gambit",
    "turkjs",
    "turochamp-1ply",
@@ -8285,13 +8291,13 @@
    "vektr64",
    "vic98lg",
    "vicentlittle",
+   "vidbot",
    "viet-ai",
    "vietnamesecoffee",
    "virutor",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
-   "vulpobot",
    "walpurti",
    "wannalearnbot",
    "weiawaga",
