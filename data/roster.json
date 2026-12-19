@@ -387,7 +387,7 @@
   },
   "arsenic_bot": {
    "first_seen": "2026-12-16",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "Arsenic_BOT"
   },
   "arthurai": {
@@ -737,7 +737,7 @@
   },
   "boberchessbot": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "BoberChessBot"
   },
   "bobettetheengine": {
@@ -3460,6 +3460,11 @@
    "last_online": "2026-12-18",
    "username": "killerstapler420BOT"
   },
+  "kilochess16": {
+   "first_seen": "2026-12-19",
+   "last_online": "2026-12-19",
+   "username": "kilochess16"
+  },
   "kingbobiv": {
    "first_seen": "2026-11-20",
    "last_online": "2026-12-19",
@@ -4222,7 +4227,7 @@
   },
   "matemakingmachine": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "MateMakingMachine"
   },
   "matmoi": {
@@ -4554,6 +4559,11 @@
    "first_seen": "2026-09-28",
    "last_online": "2026-12-19",
    "username": "Musashi-thebot"
+  },
+  "musebotrafa": {
+   "first_seen": "2026-12-19",
+   "last_online": "2026-12-19",
+   "username": "MuseBotRafa"
   },
   "museoccho": {
    "first_seen": "2026-12-19",
@@ -5215,6 +5225,11 @@
    "last_online": "2026-12-19",
    "username": "Perl-GigaChess"
   },
+  "petrosicle": {
+   "first_seen": "2026-12-19",
+   "last_online": "2026-12-19",
+   "username": "petrosicle"
+  },
   "phalanx-xxv": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-19",
@@ -5707,7 +5722,7 @@
   },
   "ribfish-bot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-19",
    "username": "Ribfish-Bot"
   },
   "rictuschess": {
@@ -7877,7 +7892,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-19T19:43:14Z",
+  "checked_at": "2026-12-19T20:43:23Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7909,11 +7924,11 @@
    "arasanx",
    "arkchessbot",
    "arkiplayschess",
+   "arsenic_bot",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7932,6 +7947,7 @@
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
+   "boberchessbot",
    "bongaclang",
    "book-bot",
    "boris-trapsky",
@@ -7952,7 +7968,6 @@
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
-   "chess3bot",
    "chess_set_manager",
    "chessailab",
    "chessbook-1",
@@ -7965,7 +7980,6 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
-   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -8016,7 +8030,6 @@
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
-   "drewschessmachine",
    "duchessai",
    "duckchessengine",
    "easternknightbot",
@@ -8029,7 +8042,6 @@
    "esperengine",
    "esperimental",
    "eubos",
-   "evilangel47",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -8062,7 +8074,6 @@
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
-   "hordecasualbot",
    "humaia",
    "humaia-strong",
    "hustler_1mb",
@@ -8097,6 +8108,7 @@
    "kestrelchess",
    "kestrelenginebot",
    "kestrelstrike",
+   "kilochess16",
    "kingbobiv",
    "kirinchessbot",
    "kittyenginev5",
@@ -8158,12 +8170,12 @@
    "mate-in-thirty",
    "mate-in-twenty",
    "mate1-bot",
+   "matemakingmachine",
    "matmoi",
    "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
-   "miccoengine",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -8179,6 +8191,7 @@
    "mrtonnerre",
    "mudskipperbot",
    "munzurbot2",
+   "musebotrafa",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8199,13 +8212,13 @@
    "octarine-bot",
    "odonata-bot",
    "officalshadowbot",
+   "ogd_bot",
    "ojdaw",
    "ojdaw1",
    "onechessbot",
    "onezenpanda",
    "openingsbot",
    "otalzero",
-   "oulipawn",
    "ovaltable",
    "overfitted",
    "pacu_bot",
@@ -8223,13 +8236,13 @@
    "pelanca_v2",
    "peppermintpatty",
    "perl-gigachess",
+   "petrosicle",
    "phalanx-xxv",
    "philidor-142m",
    "piebot",
    "pierreai",
    "piglet_engine",
    "plumbot",
-   "pomeranian_bot",
    "ponderbot",
    "potential_engine",
    "prokopakop",
@@ -8256,6 +8269,7 @@
    "rdtchessbot",
    "renegadeengine",
    "resolutebot",
+   "ribfish-bot",
    "rictuschess",
    "rilke1999",
    "robodoxadrez",
@@ -8284,6 +8298,7 @@
    "sim3million",
    "simple-bot",
    "simple_chess_lab",
+   "simplechessengine",
    "simpleeval",
    "sketchmate-bot",
    "slate-engine",
@@ -8311,7 +8326,6 @@
    "styx_reckless",
    "subject_ayanokoji",
    "subnorbot",
-   "subnorchess",
    "sudo12345",
    "sunfish-engine",
    "sunfish-nnue-engine",
@@ -8320,7 +8334,6 @@
    "sxphia",
    "sybaibot",
    "sykorabot",
-   "tallikebot",
    "tallikebotv2",
    "tandavbot",
    "taudambot",
