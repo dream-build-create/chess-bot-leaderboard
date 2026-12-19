@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "generated_at": "2026-12-19T01:05:12Z",
- "online_checked_at": "2026-12-19T05:41:57Z",
+ "online_checked_at": "2026-12-19T05:43:29Z",
  "source": "Lichess public API",
  "rules": {
   "activity_days": 7,
@@ -11850,7 +11850,7 @@
     "rd": 45,
     "games": 305,
     "last_active": "2026-12-19",
-    "online": false,
+    "online": true,
     "stockfish": false,
     "declared_engine": null,
     "bio": "Step A - a tiny chess engine built for the make.fun Tiny Chess bounty, packed into 4 KB of Python. Fixed 130,000-node alpha-beta search. Accepts standard blitz, rapid, classical and correspondence challenges, rated or casual.",
@@ -17650,7 +17650,7 @@
     "rd": 45,
     "games": 232,
     "last_active": "2026-12-19",
-    "online": false,
+    "online": true,
     "stockfish": false,
     "declared_engine": null,
     "bio": "Step A - a tiny chess engine built for the make.fun Tiny Chess bounty, packed into 4 KB of Python. Fixed 130,000-node alpha-beta search. Accepts standard blitz, rapid, classical and correspondence challenges, rated or casual.",
