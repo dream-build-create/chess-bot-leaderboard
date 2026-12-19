@@ -382,7 +382,7 @@
   },
   "arsbot": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "ArsBot"
   },
   "arsenic_bot": {
@@ -1227,7 +1227,7 @@
   },
   "chess3bot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "Chess3Bot"
   },
   "chess_know": {
@@ -1367,7 +1367,7 @@
   },
   "chesstransformerbot": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "ChessTransformerBot"
   },
   "cheszter": {
@@ -2255,6 +2255,11 @@
    "last_online": "2026-11-22",
    "username": "EvanCipher"
   },
+  "evilsmooch": {
+   "first_seen": "2026-12-19",
+   "last_online": "2026-12-19",
+   "username": "EvilSmooch"
+  },
   "excellbot": {
    "first_seen": "2026-12-16",
    "last_online": "2026-12-18",
@@ -2697,7 +2702,7 @@
   },
   "gopandafish": {
    "first_seen": "2026-11-11",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "GoPandaFish"
   },
   "gortbot": {
@@ -4932,7 +4937,7 @@
   },
   "onezenpanda": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "OneZenPanda"
   },
   "openinggenie2000": {
@@ -7137,7 +7142,7 @@
   },
   "twosillypandas": {
    "first_seen": "2026-10-06",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "TwoSillyPandas"
   },
   "typhoonbot": {
@@ -7807,7 +7812,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-19T06:43:12Z",
+  "checked_at": "2026-12-19T07:43:13Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -7840,10 +7845,12 @@
    "arasanx",
    "arkchessbot",
    "arkiplayschess",
+   "arsbot",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7881,8 +7888,8 @@
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
+   "chess3bot",
    "chess_set_manager",
-   "chessailab",
    "chessbook-1",
    "chesschildren",
    "chessgeniusbot",
@@ -7892,6 +7899,7 @@
    "chessiverse_raak",
    "chessmindbot",
    "chesstango_bot",
+   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -7953,6 +7961,7 @@
    "esperengine",
    "esperimental",
    "eubos",
+   "evilsmooch",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -7976,6 +7985,7 @@
    "goldfish-engine",
    "goliaths3",
    "goopis",
+   "gopandafish",
    "gortbot",
    "grail-bot",
    "grandmasters_1",
@@ -7995,7 +8005,6 @@
    "incipit_bot",
    "io-bot",
    "ironrook_bot",
-   "isacrificeitall",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -8112,6 +8121,7 @@
    "ojdaw",
    "ojdaw1",
    "onechessbot",
+   "onezenpanda",
    "openingsbot",
    "ovaltable",
    "overfitted",
@@ -8189,7 +8199,6 @@
    "silasly",
    "sim3million",
    "simple-bot",
-   "simple_chess_lab",
    "simplechessengine",
    "simpleeval",
    "siromnius",
@@ -8210,7 +8219,6 @@
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
-   "stonechessgo",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
@@ -8255,6 +8263,7 @@
    "turochamp-1ply",
    "turochamp-2ply",
    "twitchplayschess67",
+   "twosillypandas",
    "ultrabrick",
    "unimark",
    "usunfish",
