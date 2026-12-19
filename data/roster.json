@@ -217,7 +217,7 @@
   },
   "alphaonebot": {
    "first_seen": "2026-12-06",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "AlphaOneBot"
   },
   "alynx_bot": {
@@ -667,7 +667,7 @@
   },
   "black-icebot": {
    "first_seen": "2026-10-16",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "BLACK-ICEbot"
   },
   "blackeventhorizon": {
@@ -982,7 +982,7 @@
   },
   "bullet-guitarfish": {
    "first_seen": "2026-10-25",
-   "last_online": "2026-10-26",
+   "last_online": "2026-12-19",
    "username": "bullet-guitarfish"
   },
   "burgentruck": {
@@ -1197,12 +1197,12 @@
   },
   "cheng-4": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "Cheng-4"
   },
   "cheng-4-nn": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "Cheng-4-NN"
   },
   "chengine_rookery": {
@@ -1282,7 +1282,7 @@
   },
   "chesschildren": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "ChessChildren"
   },
   "chessgeniusbot": {
@@ -2787,7 +2787,7 @@
   },
   "guitarfish-engine": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "guitarfish-engine"
   },
   "guofish": {
@@ -2902,12 +2902,12 @@
   },
   "honzovy-sachy": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "honzovy-sachy"
   },
   "honzovy-sachy-2": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "honzovy-sachy-2"
   },
   "hornetbot": {
@@ -4447,7 +4447,7 @@
   },
   "motor-0": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "Motor-0"
   },
   "mphobot": {
@@ -5167,7 +5167,7 @@
   },
   "phalanx-xxv": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "Phalanx-XXV"
   },
   "philidor-142m": {
@@ -5407,12 +5407,12 @@
   },
   "pseudo-0": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "Pseudo-0"
   },
   "pseudo-1": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "Pseudo-1"
   },
   "psion-chess": {
@@ -7352,7 +7352,7 @@
   },
   "virutor": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-19",
    "username": "Virutor"
   },
   "viviblitzfr": {
@@ -7807,7 +7807,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-19T04:43:15Z",
+  "checked_at": "2026-12-19T05:41:57Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -7826,6 +7826,7 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -7843,7 +7844,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -7855,6 +7855,7 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
+   "black-icebot",
    "bluemoonbot",
    "blujay-bot",
    "blundermind-01",
@@ -7868,6 +7869,7 @@
    "bottios",
    "bretemabot",
    "bubblebot2",
+   "bullet-guitarfish",
    "bytefish",
    "calibanbot",
    "cannotcheckmateme",
@@ -7876,10 +7878,13 @@
    "catnail",
    "catriever",
    "charibot",
+   "cheng-4",
+   "cheng-4-nn",
    "chengine_rookery",
    "chess_set_manager",
    "chessailab",
    "chessbook-1",
+   "chesschildren",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -7901,6 +7906,7 @@
    "compact256",
    "confidencebuilder",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -7973,9 +7979,11 @@
    "grail-bot",
    "grandmasters_1",
    "grindfish",
+   "guitarfish-engine",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
+   "honzovy-sachy",
+   "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
    "hydrabot3141",
@@ -7984,6 +7992,7 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "io-bot",
    "ironrook_bot",
    "isacrificeitall",
    "iskelt-corax",
@@ -8033,6 +8042,7 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
+   "littleply",
    "llmate",
    "lochinbot",
    "louischess48-6k",
@@ -8044,6 +8054,7 @@
    "maia1",
    "maia2200_10n",
    "maia5",
+   "maia9",
    "maia960-1600",
    "maia960-1900",
    "maia9_10n",
@@ -8071,6 +8082,7 @@
    "moorwen",
    "morabandbot",
    "mostlyhuman1900",
+   "motor-0",
    "mr_sandbar",
    "mrcoachbot",
    "mrdeepseekgpt",
@@ -8099,7 +8111,6 @@
    "ojdaw1",
    "onechessbot",
    "openingsbot",
-   "otalzero",
    "ovaltable",
    "overfitted",
    "pacu_bot",
@@ -8117,8 +8128,8 @@
    "pelanca_v2",
    "peppermintpatty",
    "perl-gigachess",
+   "phalanx-xxv",
    "philidor-142m",
-   "pichichusautomatico",
    "piebot",
    "pierreai",
    "piglet_engine",
@@ -8127,7 +8138,8 @@
    "ponderbot",
    "potential_engine",
    "prokopakop",
-   "prometheus_truce",
+   "pseudo-0",
+   "pseudo-1",
    "psion-chess",
    "puisne",
    "pzchessbot",
@@ -8155,7 +8167,6 @@
    "rosaliaxadrez",
    "rubyai",
    "rudim-bot",
-   "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "s1hn",
@@ -8184,7 +8195,6 @@
    "sleepish",
    "smartysprout",
    "solobot",
-   "sparkchessengine",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -8196,6 +8206,7 @@
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
+   "stonechessgo",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
@@ -8254,6 +8265,7 @@
    "vicentlittle",
    "viet-ai",
    "vietnamesecoffee",
+   "virutor",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
