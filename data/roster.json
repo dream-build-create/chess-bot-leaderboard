@@ -152,7 +152,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -1157,7 +1157,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -2962,7 +2962,7 @@
   },
   "hordecasualbot": {
    "first_seen": "2026-12-19",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "HordeCasualBot"
   },
   "hornetbot": {
@@ -4542,7 +4542,7 @@
   },
   "mrbeaubeauthebot": {
    "first_seen": "2026-11-10",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "MrBeauBeauTheBot"
   },
   "mrcoachbot": {
@@ -4697,7 +4697,7 @@
   },
   "neetroc-bot": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "neetroc-bot"
   },
   "negabot": {
@@ -4897,7 +4897,7 @@
   },
   "noksiy": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-20",
    "username": "Noksiy"
   },
   "noodlesnake": {
@@ -5367,7 +5367,7 @@
   },
   "playmarius": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-20",
    "username": "PlayMarius"
   },
   "playmimir": {
@@ -7942,7 +7942,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-20T09:43:15Z",
+  "checked_at": "2026-12-20T10:43:14Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -7955,6 +7955,7 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "ajedrezchamberi",
    "alarm2001",
    "alehkine_cat",
    "alex9347_engine",
@@ -7979,7 +7980,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "azchess-1",
    "baby_eubos",
    "ballin-bot",
@@ -8015,14 +8015,13 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
-   "ceraf",
+   "chamberiajedrez",
    "charibot",
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
    "chess3bot",
-   "chessai4f",
-   "chessailab",
+   "chess_set_manager",
    "chessbook-1",
    "chesschildren",
    "chessgeniusbot",
@@ -8036,7 +8035,6 @@
    "chill4ce",
    "chiral_ebt",
    "chmod-bot",
-   "chromatiquebot",
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
@@ -8091,14 +8089,12 @@
    "eigenmann-chess",
    "elexunix_chess_bot",
    "elmichess",
-   "engine_404",
    "erebusbot",
    "escacsgba_1",
    "espercat",
    "esperengine",
    "esperimental",
    "eubos",
-   "evilsmooch",
    "excellbot",
    "fairytailregimebot",
    "falconengine",
@@ -8133,6 +8129,7 @@
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
+   "hordecasualbot",
    "humaia",
    "humaia-strong",
    "hyperopic",
@@ -8184,7 +8181,6 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
-   "legotechniccontrolpl",
    "lentuschess",
    "less_than_one",
    "levymaia",
@@ -8228,16 +8224,17 @@
    "mostlyhuman1900",
    "motor-0",
    "mr_sandbar",
+   "mrbeaubeauthebot",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
    "musashi-thebot",
-   "my-bot",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "neetroc-bot",
    "negabot",
    "neurosocute",
    "nexastrat",
@@ -8248,12 +8245,14 @@
    "nimbus-engine",
    "nittedal",
    "noabot",
+   "noksiy",
    "notropis",
    "nx_horse",
    "o-rei-cx",
    "octarine-bot",
    "odonata-bot",
    "officalshadowbot",
+   "ogd_bot",
    "ojdaw",
    "ojdaw1",
    "onechessbot",
@@ -8280,6 +8279,7 @@
    "philidor-142m",
    "piebot",
    "piglet_engine",
+   "playmarius",
    "plumbot",
    "ponderbot",
    "potential_engine",
@@ -8303,7 +8303,6 @@
    "ravenengine",
    "ray-bot",
    "rdtchessbot",
-   "redboostersbot",
    "renegadeengine",
    "resolutebot",
    "ribfish-bot",
@@ -8320,6 +8319,7 @@
    "s1hn",
    "sableengine",
    "saleybot",
+   "salmaandpeter",
    "sargon-1ply",
    "sargon-3ply",
    "satrancturnuvasibot",
@@ -8335,7 +8335,6 @@
    "shimmie",
    "shrevenbot",
    "silasly",
-   "silhouette_bot",
    "sim3million",
    "simple-bot",
    "simpleeval",
@@ -8362,6 +8361,7 @@
    "styx_reckless",
    "subject_ayanokoji",
    "subnorbot",
+   "subnorchess",
    "sudo12345",
    "sunfish-engine",
    "sunfish-nnue-engine",
