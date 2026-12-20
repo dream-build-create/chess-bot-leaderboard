@@ -1400,6 +1400,11 @@
    "last_online": "2026-12-20",
    "username": "chmod-bot"
   },
+  "chromatiquebot": {
+   "first_seen": "2026-12-20",
+   "last_online": "2026-12-20",
+   "username": "ChromatiqueBot"
+  },
   "chronicgambler": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-20",
@@ -3122,7 +3127,7 @@
   },
   "infarchess_bot": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "INFARCHESS_BOT"
   },
   "instant500elo": {
@@ -3157,7 +3162,7 @@
   },
   "ironrook_bot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "IronRook_Bot"
   },
   "ironrooks": {
@@ -4374,6 +4379,11 @@
    "first_seen": "2026-12-01",
    "last_online": "2026-12-01",
    "username": "MICRO-ENGINE"
+  },
+  "miguelv2_bot": {
+   "first_seen": "2026-12-20",
+   "last_online": "2026-12-20",
+   "username": "MiguelV2_BOT"
   },
   "mikec666": {
    "first_seen": "2026-11-30",
@@ -6517,7 +6527,7 @@
   },
   "sparkchessengine": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "SparkchessEngine"
   },
   "sparkfish-hce": {
@@ -7922,7 +7932,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-20T03:43:13Z",
+  "checked_at": "2026-12-20T04:43:12Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -7930,7 +7940,6 @@
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
-   "aethon-aec4",
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
@@ -8000,6 +8009,7 @@
    "chess_set_manager",
    "chessbook-1",
    "chesschildren",
+   "chessebot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8009,6 +8019,7 @@
    "chill4ce",
    "chiral_ebt",
    "chmod-bot",
+   "chromatiquebot",
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
@@ -8022,7 +8033,6 @@
    "compact256",
    "confidencebuilder",
    "cookiebot711",
-   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8077,7 +8087,6 @@
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
-   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
    "friedchess-bot",
@@ -8112,8 +8121,10 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "infarchess_bot",
    "instant500elo",
    "io-bot",
+   "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -8129,7 +8140,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "kebnebot",
    "kern-0",
    "kestrelchess",
@@ -8153,6 +8163,7 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
+   "legotechniccontrolpl",
    "lentuschess",
    "less_than_one",
    "levymaia",
@@ -8185,6 +8196,7 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "miguelv2_bot",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -8221,7 +8233,6 @@
    "octarine-bot",
    "odonata-bot",
    "officalshadowbot",
-   "ogd_bot",
    "ojdaw",
    "ojdaw1",
    "onechessbot",
@@ -8257,7 +8268,6 @@
    "pseudo-1",
    "psion-chess",
    "puisne",
-   "pulsepatzer",
    "pzchessbot",
    "queensgambot",
    "quirkafleeg-pc",
@@ -8274,6 +8284,7 @@
    "ravenengine",
    "ray-bot",
    "rdtchessbot",
+   "redboostersbot",
    "renegadeengine",
    "resolutebot",
    "ribfish-bot",
@@ -8313,6 +8324,7 @@
    "sleepish",
    "smartysprout",
    "solobot",
+   "sparkchessengine",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
