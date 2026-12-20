@@ -1445,6 +1445,11 @@
    "last_online": "2026-10-12",
    "username": "Cizme"
   },
+  "ck-nnue": {
+   "first_seen": "2026-12-20",
+   "last_online": "2026-12-20",
+   "username": "ck-nnue"
+  },
   "cl4ddy": {
    "first_seen": "2026-12-11",
    "last_online": "2026-12-15",
@@ -2602,7 +2607,7 @@
   },
   "gambitonlybot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-20",
    "username": "GambitOnlyBot"
   },
   "gambittai": {
@@ -3152,7 +3157,7 @@
   },
   "intermediateplay2026": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "IntermediatePlay2026"
   },
   "io-bot": {
@@ -3502,7 +3507,7 @@
   },
   "killerstapler420bot": {
    "first_seen": "2026-10-12",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-20",
    "username": "killerstapler420BOT"
   },
   "kilochess16": {
@@ -3552,7 +3557,7 @@
   },
   "kittyenginev5": {
    "first_seen": "2026-10-20",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "KittyEngineV5"
   },
   "kiwi_cube": {
@@ -5517,7 +5522,7 @@
   },
   "proteinbender": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-20",
    "username": "ProteinBender"
   },
   "protyv2": {
@@ -6392,7 +6397,7 @@
   },
   "sleepycpu": {
    "first_seen": "2026-11-14",
-   "last_online": "2026-12-12",
+   "last_online": "2026-12-20",
    "username": "SleepyCPU"
   },
   "sleepypawnofficial": {
@@ -6512,7 +6517,7 @@
   },
   "solidor59": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "SOLIDOR59"
   },
   "solobot": {
@@ -7802,7 +7807,7 @@
   },
   "xtremeeas": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "XtremeEAS"
   },
   "xxx_another_xxx": {
@@ -7982,17 +7987,14 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-20T19:43:27Z",
+  "checked_at": "2026-12-20T21:15:48Z",
   "ids": [
-   "aaronsengine",
    "abcd_engine",
-   "abirbot",
    "aconcaguabot",
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
    "aggressivestockfish",
-   "agilebot",
    "ai-con",
    "ailedbot",
    "ailenbot",
@@ -8015,12 +8017,10 @@
    "aqueval-chess",
    "arkchessbot",
    "arkiplayschess",
-   "arthurai",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -8074,7 +8074,6 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
-   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -8083,6 +8082,7 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
+   "ck-nnue",
    "classical-leela",
    "claude_bot",
    "cloudia-chess",
@@ -8147,13 +8147,13 @@
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
-   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
+   "gambitonlybot",
    "garbobot",
    "gazihamle",
    "geotsibot",
@@ -8162,7 +8162,6 @@
    "gnu4u",
    "goldfish-engine",
    "goliaths3",
-   "goopis",
    "gopandafish",
    "gortbot",
    "grail-bot",
@@ -8182,14 +8181,15 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
-   "infarchess_bot",
    "instant500elo",
+   "intermediateplay2026",
    "io-bot",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
    "jass_b628",
    "jaxman_n",
+   "jess-hyperbullet",
    "jibbby",
    "jimmy_inc3710",
    "jjugle",
@@ -8207,12 +8207,15 @@
    "kestrelchess",
    "kestrelenginebot",
    "kestrelstrike",
+   "killerstapler420bot",
    "kilochess16",
    "kingbobiv",
    "kirinchessbot",
+   "kittyenginev5",
    "knightpachts",
    "kulubot",
    "kybot",
+   "l1nc3",
    "lamprook",
    "lantern_version01",
    "latrunculi-bot",
@@ -8246,7 +8249,6 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
-   "mako_engine",
    "marsengine",
    "martuni",
    "mate-in-forty",
@@ -8258,7 +8260,6 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
-   "miccoengine",
    "michaamateurbot",
    "miguel676869",
    "milanbot",
@@ -8329,6 +8330,7 @@
    "potential_engine",
    "prokopakop",
    "prosperobot",
+   "proteinbender",
    "pruningbot",
    "pseudo-0",
    "pseudo-1",
@@ -8353,6 +8355,7 @@
    "resolutebot",
    "ribfish-bot",
    "rilke1999",
+   "robodoxadrez",
    "rodrisala-bot",
    "rookiemaia",
    "rookrusty",
@@ -8361,7 +8364,6 @@
    "rudim-bot",
    "ryu-ishigori",
    "sableengine",
-   "saleybot",
    "salmaandpeter",
    "sargon-1ply",
    "sargon-3ply",
@@ -8384,7 +8386,9 @@
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
+   "sleepycpu",
    "smartysprout",
+   "solidor59",
    "solobot",
    "springerbot",
    "squarefish-900",
@@ -8396,7 +8400,6 @@
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
-   "stonechessgo",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
@@ -8439,7 +8442,6 @@
    "turkjs",
    "turochamp-1ply",
    "turochamp-2ply",
-   "tutorialbotelmejor",
    "twitchplayschess67",
    "twosillypandas",
    "ultrabrick",
@@ -8461,10 +8463,10 @@
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
+   "vulpobot",
    "walleye_bot",
    "walpurti",
    "wannalearnbot",
-   "warriorbot",
    "wedge_engine",
    "weiawaga",
    "weledar-bot",
@@ -8473,6 +8475,7 @@
    "wrenqwen",
    "wustite",
    "xen-0",
+   "xtremeeas",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
