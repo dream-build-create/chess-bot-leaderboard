@@ -1292,7 +1292,7 @@
   },
   "chessebot": {
    "first_seen": "2026-12-19",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "ChesseBot"
   },
   "chessgeniusbot": {
@@ -1567,7 +1567,7 @@
   },
   "cordmass": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "cordmass"
   },
   "cosettebot": {
@@ -2277,7 +2277,7 @@
   },
   "excellbot": {
    "first_seen": "2026-12-16",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-20",
    "username": "ExcellBot"
   },
   "extrapawncom": {
@@ -5517,7 +5517,7 @@
   },
   "pulsepatzer": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "PulsePatzer"
   },
   "puzzlefox": {
@@ -5842,7 +5842,7 @@
   },
   "rookrusty": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "RookRusty"
   },
   "ropobot": {
@@ -6532,7 +6532,7 @@
   },
   "spiderbotchess": {
    "first_seen": "2026-12-08",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "SpiderBotChess"
   },
   "springerbot": {
@@ -7917,7 +7917,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-20T00:43:19Z",
+  "checked_at": "2026-12-20T01:43:13Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -7993,9 +7993,9 @@
    "cheng-4-nn",
    "chengine_rookery",
    "chess3bot",
-   "chess_set_manager",
    "chessbook-1",
    "chesschildren",
+   "chessebot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8018,6 +8018,7 @@
    "compact256",
    "confidencebuilder",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8065,6 +8066,7 @@
    "esperimental",
    "eubos",
    "evilsmooch",
+   "excellbot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -8103,16 +8105,12 @@
    "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
-   "hustler_1mb",
-   "hustler_2mb",
-   "hustler_5mb",
    "hyperopic",
    "icarus-bot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
    "instant500elo",
-   "io-bot",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -8122,7 +8120,6 @@
    "jjugle",
    "joan_clone",
    "joey_chessengine",
-   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -8169,17 +8166,6 @@
    "maello_bot",
    "mahixbot",
    "maia1",
-   "maia3-79m_1000",
-   "maia3-79m_1200",
-   "maia3-79m_1400",
-   "maia3-79m_1600",
-   "maia3-79m_1800",
-   "maia3-79m_2000",
-   "maia3-79m_2200",
-   "maia3-79m_2400",
-   "maia3-79m_2600",
-   "maia3-79m_600",
-   "maia3-79m_800",
    "maia5",
    "maia9",
    "maia960-1600",
@@ -8198,7 +8184,6 @@
    "melsh_bot",
    "milanbot",
    "mimirbot",
-   "minimax_chessy_lol",
    "minopponentmoves",
    "mithandros",
    "mochi_bot",
@@ -8239,7 +8224,6 @@
    "onechessbot",
    "onezenpanda",
    "openingsbot",
-   "otalzero",
    "ovaltable",
    "overfitted",
    "pacu_bot",
@@ -8261,7 +8245,6 @@
    "philidor-142m",
    "pichichusautomatico",
    "piebot",
-   "pierreai",
    "piglet_engine",
    "plumbot",
    "ponderbot",
@@ -8272,6 +8255,7 @@
    "pseudo-1",
    "psion-chess",
    "puisne",
+   "pulsepatzer",
    "pzchessbot",
    "quirkafleeg-pc",
    "quirkafleeg-zx128k",
@@ -8294,6 +8278,7 @@
    "robodoxadrez",
    "rodrisala-bot",
    "rookiemaia",
+   "rookrusty",
    "rosaliaxadrez",
    "rubyai",
    "rudim-bot",
@@ -8302,7 +8287,6 @@
    "ryu-ishigori",
    "s1hn",
    "sableengine",
-   "salmaandpeter",
    "sargon-1ply",
    "sargon-3ply",
    "satrancturnuvasibot",
@@ -8320,13 +8304,13 @@
    "silasly",
    "sim3million",
    "simple-bot",
-   "simple_chess_lab",
    "simpleeval",
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
    "smartysprout",
    "solobot",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8345,7 +8329,6 @@
    "styx_reckless",
    "subject_ayanokoji",
    "subnorbot",
-   "subnorchess",
    "sudo12345",
    "sunfish-engine",
    "sunfish-nnue-engine",
