@@ -1602,7 +1602,7 @@
   },
   "craftstockfish": {
    "first_seen": "2026-10-17",
-   "last_online": "2026-11-13",
+   "last_online": "2026-12-20",
    "username": "CraftStockfish"
   },
   "craftyuci": {
@@ -1964,6 +1964,11 @@
    "first_seen": "2026-10-18",
    "last_online": "2026-12-13",
    "username": "Dorky-Bot"
+  },
+  "dorukbot": {
+   "first_seen": "2026-12-20",
+   "last_online": "2026-12-20",
+   "username": "DorukBot"
   },
   "dragonrosedev": {
    "first_seen": "2026-10-02",
@@ -2342,7 +2347,7 @@
   },
   "fatihbot": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "Fatihbot"
   },
   "fattorini-bot": {
@@ -4382,7 +4387,7 @@
   },
   "miccoengine": {
    "first_seen": "2026-10-29",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "MiccoEngine"
   },
   "michaamateurbot": {
@@ -6350,6 +6355,11 @@
    "last_online": "2026-12-20",
    "username": "sketchmate-bot"
   },
+  "skybotinok": {
+   "first_seen": "2026-12-20",
+   "last_online": "2026-12-20",
+   "username": "SkyBotinok"
+  },
   "sl_tech-bot": {
    "first_seen": "2026-11-01",
    "last_online": "2026-11-02",
@@ -7957,7 +7967,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-20T12:50:22Z",
+  "checked_at": "2026-12-20T13:43:13Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8070,6 +8080,7 @@
    "confidencebuilder",
    "cookiebot711",
    "cordmass",
+   "craftstockfish",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8083,7 +8094,6 @@
    "dala-900",
    "darkdayonip",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -8101,6 +8111,7 @@
    "devilfishzerotwo",
    "diogenes-bot",
    "disrespect_fish",
+   "dorukbot",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
@@ -8121,6 +8132,7 @@
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
+   "fatihbot",
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
@@ -8162,6 +8174,7 @@
    "infarchess_bot",
    "instant500elo",
    "io-bot",
+   "ironfang",
    "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
@@ -8173,7 +8186,6 @@
    "jjugle",
    "joan_clone",
    "joey_chessengine",
-   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -8231,10 +8243,10 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "miccoengine",
    "michaamateurbot",
    "miguelv2_bot",
    "milanbot",
@@ -8283,7 +8295,6 @@
    "openingsbot",
    "ovaltable",
    "overfitted",
-   "oyasumuse",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -8302,10 +8313,10 @@
    "phalanx-xxv",
    "philidor-142m",
    "piebot",
+   "pierreai",
    "piglet_engine",
    "playmarius",
    "plumbot",
-   "pomeranian_bot",
    "ponderbot",
    "potential_engine",
    "prokopakop",
@@ -8321,7 +8332,6 @@
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
-   "r4033",
    "radianceengine",
    "rapidplayero",
    "raspfish",
@@ -8362,16 +8372,15 @@
    "shayanytbot",
    "shrevenbot",
    "silasly",
-   "silhouette_bot",
    "sim3million",
    "simple-bot",
    "simpleeval",
    "sketchmate-bot",
+   "skybotinok",
    "slate-engine",
    "sleepish",
    "smartysprout",
    "solobot",
-   "sparkfish-hce",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8399,7 +8408,6 @@
    "sxphia",
    "sybaibot",
    "sykorabot",
-   "tallikebotv2",
    "tandavbot",
    "taudambot",
    "tente-v2",
