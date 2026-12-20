@@ -392,7 +392,7 @@
   },
   "arthurai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-20",
    "username": "ArthurAI"
   },
   "artidigm_research": {
@@ -477,7 +477,7 @@
   },
   "azchess-1": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "Azchess-1"
   },
   "azzbot": {
@@ -1247,7 +1247,7 @@
   },
   "chessai4f": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-20",
    "username": "ChessAI4F"
   },
   "chessailab": {
@@ -3259,6 +3259,11 @@
    "first_seen": "2026-09-29",
    "last_online": "2026-10-17",
    "username": "JenniferX"
+  },
+  "jess-hyperbullet": {
+   "first_seen": "2026-12-20",
+   "last_online": "2026-12-20",
+   "username": "jess-hyperbullet"
   },
   "jester7777": {
    "first_seen": "2026-11-11",
@@ -6927,12 +6932,12 @@
   },
   "tente-v2": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "Tente-V2"
   },
   "tente8x": {
    "first_seen": "2026-10-27",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-20",
    "username": "Tente8x"
   },
   "terconari": {
@@ -7932,7 +7937,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-20T05:43:13Z",
+  "checked_at": "2026-12-20T06:43:14Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -7964,11 +7969,12 @@
    "arasanx",
    "arkchessbot",
    "arkiplayschess",
+   "arthurai",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
+   "azchess-1",
    "baby_eubos",
    "ballin-bot",
    "belzedarian",
@@ -8007,6 +8013,7 @@
    "chengine_rookery",
    "chess3bot",
    "chess_set_manager",
+   "chessai4f",
    "chessbook-1",
    "chesschildren",
    "chessebot",
@@ -8046,7 +8053,6 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -8088,7 +8094,6 @@
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
-   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
    "friedchess-bot",
@@ -8111,6 +8116,7 @@
    "grandmasters_1",
    "grindfish",
    "gryndor",
+   "guitarfish-engine",
    "halcyonbot",
    "homoludensbot",
    "honzovy-sachy",
@@ -8131,6 +8137,7 @@
    "jangine",
    "jass_b628",
    "jaxman_n",
+   "jess-hyperbullet",
    "jibbby",
    "jimmy_inc3710",
    "jjugle",
@@ -8142,6 +8149,7 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "kebnebot",
    "kern-0",
    "kestrelchess",
@@ -8193,11 +8201,9 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
-   "miguelv2_bot",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -8254,11 +8260,11 @@
    "peachfruit",
    "pelanca_v2",
    "peppermintpatty",
-   "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
    "piebot",
    "piglet_engine",
+   "plumbot",
    "ponderbot",
    "potential_engine",
    "prokopakop",
@@ -8321,6 +8327,7 @@
    "sleepish",
    "smartysprout",
    "solobot",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8349,6 +8356,8 @@
    "tallikebotv2",
    "tandavbot",
    "taudambot",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
