@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -152,7 +152,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -1172,7 +1172,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -4742,7 +4742,7 @@
   },
   "neetroc-bot": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "neetroc-bot"
   },
   "negabot": {
@@ -5147,7 +5147,7 @@
   },
   "oyasumuse": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "oyasumuse"
   },
   "pachetron": {
@@ -5657,7 +5657,7 @@
   },
   "r4033": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "R4033"
   },
   "rachl1": {
@@ -7667,7 +7667,7 @@
   },
   "warriorbot": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "WarriorBot"
   },
   "wasternew": {
@@ -8027,8 +8027,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-21T07:43:31Z",
+  "checked_at": "2026-12-21T08:43:13Z",
   "ids": [
+   "aaronsengine",
    "aconcaguabot",
    "aegis-chess-engine",
    "aetherbot",
@@ -8037,6 +8038,7 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "ajedrezchamberi",
    "alarm2001",
    "alehkine_cat",
    "alex9347_engine",
@@ -8062,7 +8064,6 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
@@ -8093,7 +8094,6 @@
    "buddyone-v4",
    "bullet-guitarfish",
    "bytefish",
-   "caissa-x",
    "calibanbot",
    "calvinbot9000",
    "cannotcheckmateme",
@@ -8102,12 +8102,12 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
    "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
    "chesschildren",
    "chessiverse_ethan",
@@ -8120,6 +8120,7 @@
    "chill4ce",
    "chiral_ebt",
    "chmod-bot",
+   "chromatiquebot",
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
@@ -8195,6 +8196,7 @@
    "gaiachessengine",
    "garbobot",
    "gazihamle",
+   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8318,6 +8320,7 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "neetroc-bot",
    "negabot",
    "neurosocute",
    "nexastrat",
@@ -8338,6 +8341,7 @@
    "ojdaw1",
    "onechessbot",
    "ovaltable",
+   "oyasumuse",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -8352,6 +8356,7 @@
    "peachfruit",
    "pelanca_v2",
    "peppermintpatty",
+   "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
    "piebot",
@@ -8374,6 +8379,7 @@
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
+   "r4033",
    "radianceengine",
    "raspfish",
    "ratsu-bot",
@@ -8381,7 +8387,6 @@
    "ravenengine",
    "ray-bot",
    "rdtchessbot",
-   "redboostersbot",
    "renegadeengine",
    "resolutebot",
    "ribfish-bot",
@@ -8390,7 +8395,6 @@
    "rookiemaia",
    "rosaliaxadrez",
    "rudim-bot",
-   "rustintherain",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
@@ -8422,6 +8426,7 @@
    "stardustengine",
    "stickshark99",
    "stoatbot",
+   "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
@@ -8470,7 +8475,6 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "ultrabrick",
-   "unicorn_attacker",
    "unimark",
    "usunfish",
    "usunfish-l0",
@@ -8492,6 +8496,7 @@
    "vortexaurafarm",
    "walpurti",
    "wannalearnbot",
+   "warriorbot",
    "weiawaga",
    "whiteblood-bot",
    "willi-bot",
