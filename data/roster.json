@@ -122,7 +122,7 @@
   },
   "ai-archer": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-21",
    "username": "AI-Archer"
   },
   "ai-con": {
@@ -4637,7 +4637,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "Musashi-thebot"
   },
   "musebotrafa": {
@@ -5987,7 +5987,7 @@
   },
   "rustintherain": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "RustInTheRain"
   },
   "rustynnue-bot": {
@@ -6992,12 +6992,12 @@
   },
   "tente-v2": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "Tente-V2"
   },
   "tente8x": {
    "first_seen": "2026-10-27",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "Tente8x"
   },
   "terconari": {
@@ -8022,13 +8022,14 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-21T05:43:14Z",
+  "checked_at": "2026-12-21T06:15:51Z",
   "ids": [
    "aconcaguabot",
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
    "aggressivestockfish",
+   "ai-archer",
    "ai-con",
    "ailedbot",
    "ailenbot",
@@ -8052,12 +8053,10 @@
    "arasanx",
    "arkchessbot",
    "arkiplayschess",
-   "arthurai",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "azchess-1",
    "baby_eubos",
    "ballin-bot",
@@ -8128,6 +8127,7 @@
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8188,6 +8188,7 @@
    "gaiachessengine",
    "garbobot",
    "gazihamle",
+   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8233,6 +8234,7 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "kebnebot",
    "kern-0",
    "kestrelchess",
@@ -8266,7 +8268,6 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "llmate",
    "lochinbot",
    "louischess48-6k",
@@ -8292,7 +8293,6 @@
    "mega-noob-bot",
    "melsh_bot",
    "michaamateurbot",
-   "miguel676869",
    "milanbot",
    "mimirbot",
    "minimax_chessy_lol",
@@ -8308,6 +8308,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8388,6 +8389,7 @@
    "rookrusty",
    "rosaliaxadrez",
    "rudim-bot",
+   "rustintherain",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
@@ -8414,7 +8416,6 @@
    "sleepish",
    "smartysprout",
    "solobot",
-   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8443,6 +8444,8 @@
    "tallikebotv2",
    "tandavbot",
    "taudambot",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
