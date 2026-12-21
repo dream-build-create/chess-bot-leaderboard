@@ -217,7 +217,7 @@
   },
   "alphaonebot": {
    "first_seen": "2026-12-06",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-21",
    "username": "AlphaOneBot"
   },
   "alynx_bot": {
@@ -1052,7 +1052,7 @@
   },
   "caissa-x": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-21",
    "username": "caissa-x"
   },
   "calciumengine": {
@@ -1392,7 +1392,7 @@
   },
   "chesstransformerbot": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "ChessTransformerBot"
   },
   "cheszter": {
@@ -1997,7 +1997,7 @@
   },
   "dravox": {
    "first_seen": "2026-10-24",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "dravox"
   },
   "drawfish-reborn": {
@@ -3252,7 +3252,7 @@
   },
   "jamchess_app": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "JamChess_App"
   },
   "jangine": {
@@ -4297,7 +4297,7 @@
   },
   "matemakingmachine": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "MateMakingMachine"
   },
   "matmoi": {
@@ -5772,7 +5772,7 @@
   },
   "redboostersbot": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "RedBoostersBot"
   },
   "reflexbert": {
@@ -7072,7 +7072,7 @@
   },
   "thesilentthundergod": {
    "first_seen": "2026-12-16",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "TheSilentThunderGod"
   },
   "thetagen6": {
@@ -8027,7 +8027,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-21T06:43:15Z",
+  "checked_at": "2026-12-21T07:43:31Z",
   "ids": [
    "aconcaguabot",
    "aegis-chess-engine",
@@ -8044,6 +8044,7 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "alphaonebot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -8052,7 +8053,6 @@
    "anti-bot",
    "antibotv3-7",
    "aoi-flow",
-   "apexchess-bot",
    "aposeij",
    "aqueval-chess",
    "arasanx",
@@ -8062,7 +8062,7 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azchess-1",
+   "azally",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
@@ -8075,6 +8075,7 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
+   "black-icebot",
    "bluemoonbot",
    "blujay-bot",
    "blundermind-01",
@@ -8092,6 +8093,7 @@
    "buddyone-v4",
    "bullet-guitarfish",
    "bytefish",
+   "caissa-x",
    "calibanbot",
    "calvinbot9000",
    "cannotcheckmateme",
@@ -8104,7 +8106,6 @@
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
-   "chess3bot",
    "chess_set_manager",
    "chessai4f",
    "chessbook-1",
@@ -8114,11 +8115,11 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
+   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
    "chmod-bot",
-   "chromatiquebot",
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
@@ -8163,6 +8164,7 @@
    "devilfishzerotwo",
    "diogenes-bot",
    "disrespect_fish",
+   "dravox",
    "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
@@ -8193,7 +8195,6 @@
    "gaiachessengine",
    "garbobot",
    "gazihamle",
-   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8224,6 +8225,7 @@
    "io-bot",
    "ironrook_bot",
    "iskelt-corax",
+   "jamchess_app",
    "jangine",
    "jass_b628",
    "jaxman_n",
@@ -8251,7 +8253,6 @@
    "koi_engine",
    "kulubot",
    "kybot",
-   "l1nc3",
    "lamprook",
    "lantern_version01",
    "latrunculi-bot",
@@ -8290,15 +8291,16 @@
    "mate-in-thirty",
    "mate-in-twenty",
    "mate1-bot",
+   "matemakingmachine",
    "matmoi",
    "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
    "michaamateurbot",
+   "miguel676869",
    "milanbot",
    "mimirbot",
-   "minimax_chessy_lol",
    "minopponentmoves",
    "mithandros",
    "mochi_bot",
@@ -8317,7 +8319,6 @@
    "ndr1sn",
    "nebubot",
    "negabot",
-   "neryba",
    "neurosocute",
    "nexastrat",
    "nibbleknight",
@@ -8351,10 +8352,8 @@
    "peachfruit",
    "pelanca_v2",
    "peppermintpatty",
-   "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
-   "pi0w",
    "piebot",
    "piglet_engine",
    "playmarius",
@@ -8370,7 +8369,6 @@
    "puisne",
    "pulsepatzer",
    "pzchessbot",
-   "queensgambot",
    "quirkafleeg-pc",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
@@ -8383,13 +8381,13 @@
    "ravenengine",
    "ray-bot",
    "rdtchessbot",
+   "redboostersbot",
    "renegadeengine",
    "resolutebot",
    "ribfish-bot",
    "rilke1999",
    "rodrisala-bot",
    "rookiemaia",
-   "rookrusty",
    "rosaliaxadrez",
    "rudim-bot",
    "rustintherain",
@@ -8424,7 +8422,6 @@
    "stardustengine",
    "stickshark99",
    "stoatbot",
-   "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
@@ -8452,7 +8449,7 @@
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
-   "throrbjorn",
+   "thesilentthundergod",
    "thunfisch-bot",
    "tilapiabot",
    "tobyalterego",
@@ -8473,6 +8470,7 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "ultrabrick",
+   "unicorn_attacker",
    "unimark",
    "usunfish",
    "usunfish-l0",
@@ -8492,7 +8490,6 @@
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
-   "vulpobot",
    "walpurti",
    "wannalearnbot",
    "weiawaga",
