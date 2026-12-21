@@ -740,6 +740,11 @@
    "last_online": "2026-12-21",
    "username": "Blundermind-M3"
   },
+  "bluntnblundermeister": {
+   "first_seen": "2026-12-21",
+   "last_online": "2026-12-21",
+   "username": "BluntNBlunderMeister"
+  },
   "bobby_pcolla": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-21",
@@ -817,7 +822,7 @@
   },
   "bot5551": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-14",
+   "last_online": "2026-12-21",
    "username": "Bot5551"
   },
   "bot64jaques": {
@@ -852,7 +857,7 @@
   },
   "bot_tes": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-09",
+   "last_online": "2026-12-21",
    "username": "Bot_Tes"
   },
   "botchessbot": {
@@ -1322,7 +1327,7 @@
   },
   "chessgeniusbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "ChessGeniusBot"
   },
   "chessiverse_ethan": {
@@ -2472,7 +2477,7 @@
   },
   "fischerrosenwald1956": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-21",
    "username": "FischerRosenwald1956"
   },
   "fishermans_puppet": {
@@ -5355,6 +5360,11 @@
    "last_online": "2026-12-21",
    "username": "philidor-142M"
   },
+  "philidra": {
+   "first_seen": "2026-12-21",
+   "last_online": "2026-12-21",
+   "username": "philidra"
+  },
   "philiengine": {
    "first_seen": "2026-12-04",
    "last_online": "2026-12-10",
@@ -6447,7 +6457,7 @@
   },
   "sleepycpu": {
    "first_seen": "2026-11-14",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-21",
    "username": "SleepyCPU"
   },
   "sleepypawnofficial": {
@@ -8052,7 +8062,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-21T16:09:07Z",
+  "checked_at": "2026-12-21T16:43:15Z",
   "ids": [
    "aaronsengine",
    "aconcaguabot",
@@ -8104,12 +8114,15 @@
    "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
+   "bluntnblundermeister",
    "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
    "book-bot",
    "boris-trapsky",
+   "bot5551",
    "bot_adario",
+   "bot_tes",
    "botkingteam33",
    "bottios",
    "boudiccazero",
@@ -8126,7 +8139,6 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
-   "ceraf",
    "chamberiajedrez",
    "charibot",
    "cheng-4",
@@ -8137,6 +8149,7 @@
    "chessbook-1",
    "chessbot2880",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8212,13 +8225,14 @@
    "esperengine",
    "esperimental",
    "eubos",
-   "evilsmooch",
+   "excellbot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
+   "fischerrosenwald1956",
    "fivedollarmcu",
    "flounderbot",
    "flower-queen",
@@ -8234,7 +8248,6 @@
    "gnu4u",
    "goldfish-engine",
    "goliaths3",
-   "goopis",
    "gortbot",
    "grail-bot",
    "grindfish",
@@ -8249,7 +8262,6 @@
    "hynobiuschess",
    "hyperopic",
    "icarus-bot",
-   "ilerdabot",
    "ilovecatgirl",
    "incipit_bot",
    "infarchess_bot",
@@ -8348,11 +8360,11 @@
    "mrtonnerre",
    "mudskipperbot",
    "musashi-thebot",
-   "museoccho",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "neetroc-bot",
    "negabot",
    "neryba",
    "neurosocute",
@@ -8391,6 +8403,7 @@
    "perl-gigachess",
    "phalanx-xxv",
    "philidor-142m",
+   "philidra",
    "piebot",
    "piglet_engine",
    "playmarius",
@@ -8432,6 +8445,7 @@
    "ryu-ishigori",
    "s1hn",
    "sableengine",
+   "sacrifice-engine",
    "saleybot",
    "sargon-1ply",
    "sargon-3ply",
@@ -8455,6 +8469,7 @@
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
+   "sleepycpu",
    "sluicing",
    "smartysprout",
    "sockfishengine",
@@ -8525,7 +8540,6 @@
    "usunfish-l1",
    "usunfish-l7",
    "uxugin-bot",
-   "valkyrieengine",
    "vanibot",
    "variantsbot",
    "vektr64",
