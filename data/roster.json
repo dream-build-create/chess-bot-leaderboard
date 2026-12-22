@@ -757,7 +757,7 @@
   },
   "bluntnblundermeister": {
    "first_seen": "2026-12-21",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "BluntNBlunderMeister"
   },
   "bobby_pcolla": {
@@ -3647,7 +3647,7 @@
   },
   "kittyenginev5": {
    "first_seen": "2026-10-20",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "KittyEngineV5"
   },
   "kiwi_cube": {
@@ -6307,7 +6307,7 @@
   },
   "selimbabapro-bot": {
    "first_seen": "2026-11-17",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-22",
    "username": "Selimbabapro-Bot"
   },
   "semisoja": {
@@ -6872,7 +6872,7 @@
   },
   "strategy_bot": {
    "first_seen": "2026-11-17",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-22",
    "username": "Strategy_Bot"
   },
   "streamervschat": {
@@ -7915,6 +7915,11 @@
    "last_online": "2026-11-08",
    "username": "wyxx210704_bot"
   },
+  "x-lyn-dx": {
+   "first_seen": "2026-12-22",
+   "last_online": "2026-12-22",
+   "username": "X-LYN-DX"
+  },
   "xen-0": {
    "first_seen": "2026-11-18",
    "last_online": "2026-12-22",
@@ -8127,7 +8132,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-22T13:43:28Z",
+  "checked_at": "2026-12-22T14:35:17Z",
   "ids": [
    "aaronsengine",
    "abirbot",
@@ -8156,16 +8161,17 @@
    "aposeij",
    "arasanx",
    "arkchessbot",
+   "arkiplayschess",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "azchess-1",
    "b0ldpilot",
    "b23lrs3qvp4m",
    "baby_eubos",
    "ballin-bot",
+   "barbabrancabot",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -8178,9 +8184,9 @@
    "black-icebot",
    "bluemoonbot",
    "blujay-bot",
-   "blundeel67",
    "blundermind-01",
    "blundermind-m3",
+   "bluntnblundermeister",
    "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
@@ -8210,6 +8216,7 @@
    "chessailab",
    "chessbook-1",
    "chesschildren",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8225,7 +8232,6 @@
    "chromatiquebot",
    "chronicgambler",
    "chuckmate_bot",
-   "chuk_of_riga",
    "cinder-bot",
    "ck-nnue",
    "claude_bot",
@@ -8235,6 +8241,7 @@
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8276,7 +8283,6 @@
    "edwardkillick",
    "elexunix_chess_bot",
    "elmichess",
-   "engine_404",
    "epimetheusbot",
    "erebusbot",
    "escacsgba_1",
@@ -8291,8 +8297,6 @@
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
-   "fischerbot1972",
-   "fischerrosenwald1956",
    "fivedollarmcu",
    "flounderbot",
    "flower-queen",
@@ -8303,7 +8307,6 @@
    "gaiachessengine",
    "garbobot",
    "gazihamle",
-   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8335,7 +8338,6 @@
    "incipit_bot",
    "infarchess_bot",
    "iris-engine",
-   "ironrook_bot",
    "iskelt-corax",
    "jangine",
    "jass_b628",
@@ -8352,7 +8354,6 @@
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
-   "karpsen",
    "kebnebot",
    "kern-0",
    "kestrelchess",
@@ -8361,7 +8362,7 @@
    "kilochess256",
    "kingbobiv",
    "kirinchessbot",
-   "knightrider1005bot",
+   "kittyenginev5",
    "koi_engine",
    "kulubot",
    "kybot",
@@ -8431,7 +8432,6 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "negabot",
    "neryba",
    "neurosocute",
    "nexastrat",
@@ -8480,7 +8480,6 @@
    "playagainstmybot",
    "playmarius",
    "plumbot",
-   "polvo_engine",
    "ponderbot",
    "potential_engine",
    "prokopakop",
@@ -8530,6 +8529,7 @@
    "schnecken_bot",
    "scipio-bot",
    "seitogakatsu",
+   "selimbabapro-bot",
    "shahmatbot",
    "shallowredbot",
    "sharprustic",
@@ -8559,11 +8559,11 @@
    "stockpapagei",
    "stonechessgo",
    "stormefish",
+   "strategy_bot",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
-   "stupiditybot",
    "styx-chess",
    "styx_reckless",
    "subject_ayanokoji",
@@ -8576,7 +8576,7 @@
    "sxphia",
    "sybaibot",
    "sykorabot",
-   "talonengine",
+   "tallikebotv2",
    "tandavbot",
    "taudambot",
    "tente-v2",
@@ -8629,18 +8629,20 @@
    "vortexaurafarm",
    "walpurti",
    "wannalearnbot",
-   "warriorbot",
+   "wedge_engine",
    "weiawaga",
    "willi-bot",
    "worstfish",
    "wustite",
+   "x-lyn-dx",
    "xen-0",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
    "zanak-bot",
    "zhugeliangbot",
-   "zion-bot"
+   "zion-bot",
+   "zoo_amrica"
   ]
  },
  "schema_version": 1
