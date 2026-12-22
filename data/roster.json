@@ -157,7 +157,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -502,7 +502,7 @@
   },
   "b23lrs3qvp4m": {
    "first_seen": "2026-12-21",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "b23lrs3qvp4m"
   },
   "baby_eubos": {
@@ -952,7 +952,7 @@
   },
   "boudiccazero": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "BoudiccaZero"
   },
   "bourbonbot": {
@@ -1192,7 +1192,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -2897,7 +2897,7 @@
   },
   "groot123456": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "Groot123456"
   },
   "groshboss": {
@@ -3432,7 +3432,7 @@
   },
   "jongsungkim": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "JongsungKim"
   },
   "josefschessenginebot": {
@@ -3504,6 +3504,11 @@
    "first_seen": "2026-11-06",
    "last_online": "2026-12-22",
    "username": "karl-engine-v1"
+  },
+  "karpsen": {
+   "first_seen": "2026-12-22",
+   "last_online": "2026-12-22",
+   "username": "Karpsen"
   },
   "kasdengine": {
    "first_seen": "2026-11-23",
@@ -4867,7 +4872,7 @@
   },
   "newengine2022": {
    "first_seen": "2026-10-06",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "newengine2022"
   },
   "newtsbot": {
@@ -6057,7 +6062,7 @@
   },
   "rustintherain": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "RustInTheRain"
   },
   "rustynnue-bot": {
@@ -6097,7 +6102,7 @@
   },
   "sacrifice-engine": {
    "first_seen": "2026-11-13",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "Sacrifice-Engine"
   },
   "safila": {
@@ -6369,6 +6374,11 @@
    "first_seen": "2026-12-15",
    "last_online": "2026-12-20",
    "username": "shimmie"
+  },
+  "shiny_engine": {
+   "first_seen": "2026-12-22",
+   "last_online": "2026-12-22",
+   "username": "shiny_engine"
   },
   "shrevenbot": {
    "first_seen": "2026-09-27",
@@ -6882,7 +6892,7 @@
   },
   "stupiditybot": {
    "first_seen": "2026-11-13",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-22",
    "username": "stupidityBOT"
   },
   "styx-chess": {
@@ -8097,7 +8107,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-22T08:43:14Z",
+  "checked_at": "2026-12-22T09:43:13Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8110,6 +8120,7 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "ajedrezchamberi",
    "alarm2001",
    "alehkine_cat",
    "alex9347_engine",
@@ -8134,6 +8145,7 @@
    "athena-chessbot",
    "axiom_bot",
    "azchess-1",
+   "b23lrs3qvp4m",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
@@ -8146,7 +8158,6 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
-   "black-bishop-kh",
    "bluemoonbot",
    "blujay-bot",
    "blundermind-01",
@@ -8160,6 +8171,7 @@
    "bot5551",
    "bot_adario",
    "bottios",
+   "boudiccazero",
    "bretemabot",
    "bubblebot2",
    "bytefish",
@@ -8170,6 +8182,7 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "cheng-4",
    "cheng-4-nn",
@@ -8215,7 +8228,6 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -8228,10 +8240,6 @@
    "devchessplayer-bot",
    "developedkingbot",
    "devilfish3030",
-   "devilfishalpha",
-   "devilfishbot",
-   "devilfishzero",
-   "devilfishzerotwo",
    "diogenes-bot",
    "disrespect_fish",
    "dravox",
@@ -8246,9 +8254,6 @@
    "epimetheusbot",
    "erebusbot",
    "escacsgba_1",
-   "espercat",
-   "esperengine",
-   "esperimental",
    "eubos",
    "evilsmooch",
    "fairytailregimebot",
@@ -8259,7 +8264,6 @@
    "fischer_bench",
    "fischerbot1972",
    "fischerrosenwald1956",
-   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
    "fpga-chess",
@@ -8276,10 +8280,12 @@
    "gnu4u",
    "goldfish-engine",
    "goliaths3",
+   "goopis",
    "gopandafish",
    "gortbot",
    "grail-bot",
    "grindfish",
+   "groot123456",
    "gryndor",
    "halcyonbot",
    "homoludensbot",
@@ -8305,6 +8311,7 @@
    "jjugle",
    "joan_clone",
    "joey_chessengine",
+   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -8312,6 +8319,7 @@
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
+   "karpsen",
    "kebnebot",
    "kern-0",
    "kestrelchess",
@@ -8321,7 +8329,6 @@
    "kilochess256",
    "kingbobiv",
    "kirinchessbot",
-   "knightrider1005bot",
    "koi_engine",
    "kulubot",
    "kybot",
@@ -8342,7 +8349,6 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "llmate",
    "lochinbot",
    "louischess48-6k",
@@ -8392,6 +8398,7 @@
    "negabot",
    "neryba",
    "neurosocute",
+   "newengine2022",
    "nexastrat",
    "nibbleknight",
    "nice_bot",
@@ -8461,6 +8468,7 @@
    "ravenengine",
    "ray-bot",
    "rdtchessbot",
+   "redboostersbot",
    "renegadeengine",
    "resolutebot",
    "rictuschess",
@@ -8471,9 +8479,11 @@
    "rookiemaia",
    "rosaliaxadrez",
    "rudim-bot",
+   "rustintherain",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
+   "sacrifice-engine",
    "sargon-1ply",
    "sargon-3ply",
    "satrancturnuvasibot",
@@ -8486,6 +8496,7 @@
    "shallowredbot",
    "sharprustic",
    "sharptools",
+   "shiny_engine",
    "shrevenbot",
    "silasly",
    "sim3million",
@@ -8511,6 +8522,7 @@
    "stroberibot",
    "stronggoliath",
    "stupidfishbotbydscs",
+   "stupiditybot",
    "styx-chess",
    "styx_reckless",
    "subject_ayanokoji",
@@ -8532,8 +8544,6 @@
    "the_chessmaster_3000",
    "thechessblazer",
    "thesilentthundergod",
-   "thetagen6",
-   "throrbjorn",
    "thunfisch-bot",
    "tilapiabot",
    "to299d",
@@ -8573,10 +8583,8 @@
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
-   "vulpobot",
    "walpurti",
    "warriorbot",
-   "wedge_engine",
    "weiawaga",
    "whiteblood-bot",
    "willi-bot",
