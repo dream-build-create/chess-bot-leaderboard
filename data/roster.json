@@ -1342,7 +1342,7 @@
   },
   "chessebot": {
    "first_seen": "2026-12-19",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "ChesseBot"
   },
   "chessgeniusbot": {
@@ -4450,6 +4450,11 @@
    "last_online": "2026-11-27",
    "username": "MChessPro_8_UCI"
   },
+  "mcpotatobot": {
+   "first_seen": "2026-12-22",
+   "last_online": "2026-12-22",
+   "username": "MCPotatoBot"
+  },
   "mcvoid-bot": {
    "first_seen": "2026-11-04",
    "last_online": "2026-11-27",
@@ -5467,7 +5472,7 @@
   },
   "pichichusautomatico": {
    "first_seen": "2026-12-16",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "pichichusautomatico"
   },
   "picosargon": {
@@ -8172,7 +8177,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-22T22:43:14Z",
+  "checked_at": "2026-12-22T23:31:18Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8221,7 +8226,6 @@
    "bhaaibot",
    "bitbitbot",
    "bluemoonbot",
-   "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
    "bluntnblundermeister",
@@ -8252,10 +8256,10 @@
    "charibot",
    "chengine_rookery",
    "chess3bot",
-   "chess_set_manager",
    "chessbook-1",
    "chessbot2880",
    "chessbotbuddy",
+   "chessebot",
    "chessiq_bot",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -8364,12 +8368,11 @@
    "hynobiuschess",
    "hyperopic",
    "icarus-bot",
-   "ihsan-bot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
    "instant500elo",
-   "ircaemnsu",
+   "io-bot",
    "iskelt-corax",
    "jangine",
    "jass_b628",
@@ -8405,13 +8408,13 @@
    "laura-bot",
    "learnfish",
    "leelaknightodds",
-   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
    "leelarogue",
    "leelarookodds",
    "leelonardo",
+   "legotechniccontrolpl",
    "lentuschess",
    "levymaia",
    "likeawizard-bot",
@@ -8437,6 +8440,7 @@
    "mate1-bot",
    "matmoi",
    "mcdonalds1955",
+   "mcpotatobot",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -8501,6 +8505,7 @@
    "perl-gigachess",
    "philidor-142m",
    "philidra",
+   "pichichusautomatico",
    "piebot",
    "piglet_engine",
    "playagainstmybot",
@@ -8537,7 +8542,9 @@
    "rookrusty",
    "rosaliaxadrez",
    "rudim-bot",
+   "rust-in-pieces",
    "ryu-ishigori",
+   "s1hn",
    "sableengine",
    "sargon-1ply",
    "sargon-3ply",
@@ -8608,7 +8615,6 @@
    "togaii",
    "tomasdfgh",
    "topasbot",
-   "traductus_chess_bot",
    "trainer-bot",
    "trenerhetman",
    "trident-bot",
@@ -8646,6 +8652,7 @@
    "wedge_engine",
    "weiawaga",
    "willi-bot",
+   "wizard_bot",
    "worstfish",
    "wustite",
    "xen-0",
