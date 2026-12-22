@@ -327,7 +327,7 @@
   },
   "apexchess-bot": {
    "first_seen": "2026-10-31",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "ApexChess-Bot"
   },
   "aposeij": {
@@ -2712,7 +2712,7 @@
   },
   "georgii_ai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "georgii_ai"
   },
   "geotsibot": {
@@ -3202,7 +3202,7 @@
   },
   "infarchess_bot": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "INFARCHESS_BOT"
   },
   "instant500elo": {
@@ -4467,7 +4467,7 @@
   },
   "miccoengine": {
    "first_seen": "2026-10-29",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "MiccoEngine"
   },
   "michaamateurbot": {
@@ -5970,6 +5970,11 @@
    "last_online": "2026-12-17",
    "username": "RookChessBot"
   },
+  "rookeryengine": {
+   "first_seen": "2026-12-22",
+   "last_online": "2026-12-22",
+   "username": "RookeryEngine"
+  },
   "rookiemaia": {
    "first_seen": "2026-11-23",
    "last_online": "2026-12-22",
@@ -6772,7 +6777,7 @@
   },
   "stockfish19-bot888": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "Stockfish19-BOT888"
   },
   "stockfish_bot2": {
@@ -7582,7 +7587,7 @@
   },
   "vezirbot": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "VezirBOT"
   },
   "vi-rock-chess": {
@@ -7727,7 +7732,7 @@
   },
   "warriorbot": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "WarriorBot"
   },
   "wasternew": {
@@ -7782,7 +7787,7 @@
   },
   "whiteblood-bot": {
    "first_seen": "2026-12-21",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "whiteblood-bot"
   },
   "wildorderbot": {
@@ -8087,7 +8092,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-22T02:43:15Z",
+  "checked_at": "2026-12-22T03:43:11Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8095,7 +8100,6 @@
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
-   "aggressivestockfish",
    "ai-con",
    "ailedbot",
    "ailenbot",
@@ -8114,12 +8118,11 @@
    "anti-bot",
    "antibotv3-7",
    "aoi-flow",
+   "apexchess-bot",
    "aposeij",
    "arasanx",
    "arkchessbot",
    "arkiplayschess",
-   "arsbot",
-   "arthurai",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
@@ -8128,7 +8131,6 @@
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
-   "batyarapro",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -8210,6 +8212,7 @@
    "dala-700",
    "dala-900",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -8260,6 +8263,7 @@
    "gaiachessengine",
    "garbobot",
    "gazihamle",
+   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8285,6 +8289,7 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "infarchess_bot",
    "io-bot",
    "iskelt-corax",
    "jamchess_app",
@@ -8332,6 +8337,7 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
+   "littleply",
    "llmate",
    "louischess48-6k",
    "lukebot",
@@ -8354,6 +8360,7 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "miccoengine",
    "michaamateurbot",
    "milanbot",
    "mimirbot",
@@ -8450,6 +8457,7 @@
    "rilke1999",
    "robodoxadrez",
    "rodrisala-bot",
+   "rookeryengine",
    "rookiemaia",
    "rookrusty",
    "rosaliaxadrez",
@@ -8484,11 +8492,10 @@
    "springerbot",
    "squarefish-900",
    "stardustengine",
-   "stargazerengine",
    "stickshark99",
    "stoatbot",
-   "stockcotsfish",
    "stockdory",
+   "stockfish19-bot888",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
@@ -8547,6 +8554,7 @@
    "vanibot",
    "variantsbot",
    "vektr64",
+   "vezirbot",
    "vic98lg",
    "vicentlittle",
    "vidbot",
@@ -8560,7 +8568,9 @@
    "walleye_bot",
    "walpurti",
    "wannalearnbot",
+   "warriorbot",
    "weiawaga",
+   "whiteblood-bot",
    "willi-bot",
    "worstfish",
    "wustite",
