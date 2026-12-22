@@ -492,7 +492,7 @@
   },
   "azchess-1": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "Azchess-1"
   },
   "azzbot": {
@@ -1407,7 +1407,7 @@
   },
   "chesstango_bot": {
    "first_seen": "2026-10-10",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-22",
    "username": "chesstango_bot"
   },
   "chesstitanspro": {
@@ -3242,7 +3242,7 @@
   },
   "ironrook_bot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "IronRook_Bot"
   },
   "ironrooks": {
@@ -5202,7 +5202,7 @@
   },
   "oyasumuse": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "oyasumuse"
   },
   "pachetron": {
@@ -6512,7 +6512,7 @@
   },
   "sluicing": {
    "first_seen": "2026-10-23",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "sluicing"
   },
   "slychessbot": {
@@ -7142,7 +7142,7 @@
   },
   "thetagen6": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-22",
    "username": "ThetaGen6"
   },
   "theunknown-bot": {
@@ -8092,7 +8092,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-22T03:43:11Z",
+  "checked_at": "2026-12-22T04:43:13Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8100,6 +8100,7 @@
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
+   "aggressivestockfish",
    "ai-con",
    "ailedbot",
    "ailenbot",
@@ -8118,19 +8119,18 @@
    "anti-bot",
    "antibotv3-7",
    "aoi-flow",
-   "apexchess-bot",
    "aposeij",
-   "arasanx",
    "arkchessbot",
    "arkiplayschess",
+   "arthurai",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
    "azally",
+   "azchess-1",
    "baby_eubos",
    "ballin-bot",
-   "barbabrancabot",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -8157,7 +8157,6 @@
    "bullet-guitarfish",
    "bytefish",
    "calibanbot",
-   "calvinbot9000",
    "cannotcheckmateme",
    "canopychess",
    "casanchess-nnue",
@@ -8170,7 +8169,6 @@
    "cheng-4-nn",
    "chengine_rookery",
    "chess3bot",
-   "chess_set_manager",
    "chessai4f",
    "chessailab",
    "chessbook-1",
@@ -8180,6 +8178,7 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
+   "chesstango_bot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -8187,10 +8186,8 @@
    "chromatiquebot",
    "chronicgambler",
    "chuckmate_bot",
-   "chuk_of_riga",
    "cinder-bot",
    "ck-nnue",
-   "classical-leela",
    "claude_bot",
    "cloudia-chess",
    "clrsrc_lc0",
@@ -8239,7 +8236,6 @@
    "edwardkillick",
    "elexunix_chess_bot",
    "elmichess",
-   "epimetheusbot",
    "erebusbot",
    "escacsgba_1",
    "espercat",
@@ -8291,6 +8287,7 @@
    "incipit_bot",
    "infarchess_bot",
    "io-bot",
+   "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -8306,7 +8303,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "kebnebot",
    "kern-0",
    "kestrelchess",
@@ -8337,8 +8333,8 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "llmate",
+   "lochinbot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8346,7 +8342,6 @@
    "lynx_bot",
    "maello_bot",
    "maia1",
-   "maia5",
    "maia9",
    "maia960-1600",
    "maia960-1900",
@@ -8404,6 +8399,7 @@
    "onechessbot",
    "ovaltable",
    "overfitted",
+   "oyasumuse",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -8486,9 +8482,9 @@
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
+   "sluicing",
    "smartysprout",
    "solobot",
-   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8523,6 +8519,7 @@
    "the_chessmaster_3000",
    "thechessblazer",
    "thesilentthundergod",
+   "thetagen6",
    "throrbjorn",
    "thunfisch-bot",
    "tilapiabot",
@@ -8565,7 +8562,6 @@
    "vortex_bot",
    "vortexaurafarm",
    "vulpobot",
-   "walleye_bot",
    "walpurti",
    "wannalearnbot",
    "warriorbot",
