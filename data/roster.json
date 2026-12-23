@@ -962,7 +962,7 @@
   },
   "boudiccazero": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "BoudiccaZero"
   },
   "bourbonbot": {
@@ -1677,7 +1677,7 @@
   },
   "crapbot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-23",
    "username": "crapBot"
   },
   "crazyfishbot": {
@@ -6792,7 +6792,7 @@
   },
   "sparkchessengine": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "SparkchessEngine"
   },
   "sparkfish-hce": {
@@ -6990,6 +6990,11 @@
    "last_online": "2026-12-23",
    "username": "StroberiBot"
   },
+  "strongestuncertainty": {
+   "first_seen": "2026-12-23",
+   "last_online": "2026-12-23",
+   "username": "StrongestUncertainty"
+  },
   "stronggoliath": {
    "first_seen": "2026-10-31",
    "last_online": "2026-12-23",
@@ -7125,6 +7130,11 @@
    "last_online": "2026-12-23",
    "username": "SykoraBot"
   },
+  "t1n1": {
+   "first_seen": "2026-12-23",
+   "last_online": "2026-12-23",
+   "username": "T1N1"
+  },
   "tadbot": {
    "first_seen": "2026-10-31",
    "last_online": "2026-11-07",
@@ -7164,6 +7174,11 @@
    "first_seen": "2026-11-28",
    "last_online": "2026-12-23",
    "username": "TandavBot"
+  },
+  "tarchessengine": {
+   "first_seen": "2026-12-23",
+   "last_online": "2026-12-23",
+   "username": "TarChessEngine"
   },
   "taubertdietaubejs": {
    "first_seen": "2026-10-14",
@@ -8247,7 +8262,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-23T16:43:15Z",
+  "checked_at": "2026-12-23T17:43:13Z",
   "ids": [
    "aaronsengine",
    "abirbot",
@@ -8281,8 +8296,9 @@
    "arkiplayschess",
    "artidigm_research",
    "athena-chessbot",
-   "autochessmaster",
    "axiom_bot",
+   "azally",
+   "azchess-1",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8308,8 +8324,8 @@
    "borkatower",
    "bot5551",
    "bot_adario",
-   "botkingteam33",
    "bottios",
+   "boudiccazero",
    "bretemabot",
    "bubblebot2",
    "bullet-guitarfish",
@@ -8330,7 +8346,6 @@
    "chessbook-1",
    "chessbotbuddy",
    "chessebot",
-   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8356,6 +8371,7 @@
    "cookiebot711",
    "cordmass",
    "craftyuci",
+   "crapbot",
    "croco_bot",
    "croco_little_bot",
    "crocodile_bot",
@@ -8366,8 +8382,8 @@
    "dala-2000",
    "dala-700",
    "dala-900",
-   "darkdayonip",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -8424,6 +8440,7 @@
    "gnu4u",
    "goldfish-engine",
    "goliaths3",
+   "goopis",
    "gortbot",
    "grail-bot",
    "grandmasters_1",
@@ -8516,7 +8533,6 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mcdonalds1955",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -8529,7 +8545,6 @@
    "mochi_bot",
    "moorwen",
    "morabandbot",
-   "mostlyhuman1900",
    "mr_sandbar",
    "mrbeaubeauthebot",
    "mrcoachbot",
@@ -8549,7 +8564,6 @@
    "nickdrohan",
    "nilatacbot",
    "nimbus-engine",
-   "nimbuspl",
    "niobium_chessengine",
    "nittedal",
    "noabot",
@@ -8582,9 +8596,9 @@
    "perl-gigachess",
    "philidor-142m",
    "philidra",
+   "pichichusautomatico",
    "piebot",
    "piglet_engine",
-   "pixiegaming",
    "playagainstmybot",
    "playmarius",
    "plumbot",
@@ -8603,7 +8617,6 @@
    "quirkafleeg-zxnext",
    "r0bspierre",
    "radianceengine",
-   "rapidplayero",
    "raspfish",
    "ratsu-bot",
    "raven030",
@@ -8627,7 +8640,6 @@
    "s1hn",
    "sableengine",
    "saleybot",
-   "salmaandpeter",
    "sargon-1ply",
    "sargon-3ply",
    "satrancturnuvasibot",
@@ -8652,6 +8664,7 @@
    "smarmasar",
    "smartysprout",
    "solobot",
+   "sparkchessengine",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8665,6 +8678,7 @@
    "stonechessgo",
    "streamervschat",
    "stroberibot",
+   "strongestuncertainty",
    "stronggoliath",
    "stupidfishbotbydscs",
    "styx-chess",
@@ -8680,8 +8694,10 @@
    "sxphia",
    "sybaibot",
    "sykorabot",
+   "t1n1",
    "tallikebotv2",
    "tandavbot",
+   "tarchessengine",
    "taudambot",
    "tente-v2",
    "tente8x",
@@ -8707,6 +8723,7 @@
    "turkjs",
    "turochamp-1ply",
    "turochamp-2ply",
+   "tutorialbotelmejor",
    "twitchplayschess67",
    "ultrabrick",
    "unimark",
@@ -8727,6 +8744,7 @@
    "vortex_bot",
    "vortexaurafarm",
    "vulpobot",
+   "walleye_bot",
    "walpurti",
    "wannalearnbot",
    "warriorbot",
@@ -8742,8 +8760,7 @@
    "z-o_aspenlabs",
    "zanak-bot",
    "zhugeliangbot",
-   "zion-bot",
-   "zoo_amrica"
+   "zion-bot"
   ]
  },
  "schema_version": 1
