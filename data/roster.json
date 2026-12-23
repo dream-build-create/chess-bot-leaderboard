@@ -2522,7 +2522,7 @@
   },
   "fischerrosenwald1956": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "FischerRosenwald1956"
   },
   "fishermans_puppet": {
@@ -2737,7 +2737,7 @@
   },
   "georgii_ai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "georgii_ai"
   },
   "geotsibot": {
@@ -4072,7 +4072,7 @@
   },
   "lochinbot": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "LochinBot"
   },
   "lol_cc_bot": {
@@ -5197,7 +5197,7 @@
   },
   "openingsbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-23",
    "username": "OpeningsBot"
   },
   "opycep": {
@@ -6995,6 +6995,11 @@
    "last_online": "2026-12-23",
    "username": "Sudo12345"
   },
+  "suerberk": {
+   "first_seen": "2026-12-23",
+   "last_online": "2026-12-23",
+   "username": "Suerberk"
+  },
   "sunfish-engine": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-23",
@@ -7817,7 +7822,7 @@
   },
   "warriorbot": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "WarriorBot"
   },
   "wasternew": {
@@ -8182,7 +8187,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-23T02:43:14Z",
+  "checked_at": "2026-12-23T03:43:12Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8220,6 +8225,8 @@
    "athena-chessbot",
    "autochessmaster",
    "axiom_bot",
+   "azally",
+   "azchess-1",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8263,7 +8270,6 @@
    "charibot",
    "chengine_rookery",
    "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
    "chessiq_bot",
@@ -8276,7 +8282,6 @@
    "chill4ce",
    "chiral_ebt",
    "chmod-bot",
-   "chromatiquebot",
    "chronicgambler",
    "chuckmate_bot",
    "chuk_of_riga",
@@ -8344,6 +8349,8 @@
    "fetacompli",
    "fischer_bench",
    "fischerbot1972",
+   "fischerrosenwald1956",
+   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
    "fpga-chess",
@@ -8352,6 +8359,7 @@
    "fschess-engine",
    "garbobot",
    "gazihamle",
+   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8367,14 +8375,12 @@
    "gryndor",
    "guitarfish-engine",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
    "humaia",
    "humaia-strong",
    "hynobiuschess",
    "hyperopic",
    "icarus-bot",
-   "ihsan-bot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
@@ -8429,6 +8435,7 @@
    "little-0",
    "littleply",
    "llmate",
+   "lochinbot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8440,6 +8447,7 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
+   "marsengine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -8464,7 +8472,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "museplayschess",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8490,6 +8497,8 @@
    "ojdaw1",
    "onechessbot",
    "onezenpanda",
+   "openingsbot",
+   "ovaltable",
    "overfitted",
    "pacu_bot",
    "pangubot",
@@ -8575,7 +8584,6 @@
    "springerbot",
    "squarefish-900",
    "stardustengine",
-   "stargazerengine",
    "stickshark99",
    "stoatbot",
    "stockcotsfish",
@@ -8593,6 +8601,7 @@
    "subnorbot",
    "subnorchess",
    "sudo12345",
+   "suerberk",
    "sunfish-engine",
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
@@ -8600,7 +8609,6 @@
    "sxphia",
    "sybaibot",
    "sykorabot",
-   "talbotbot",
    "tallikebotv2",
    "tandavbot",
    "taudambot",
@@ -8652,6 +8660,7 @@
    "walleye_bot",
    "walpurti",
    "wannalearnbot",
+   "warriorbot",
    "wedge_engine",
    "weiawaga",
    "willi-bot",
