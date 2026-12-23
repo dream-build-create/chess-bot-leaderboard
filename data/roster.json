@@ -717,7 +717,7 @@
   },
   "blobfish-bot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-10-15",
+   "last_online": "2026-12-23",
    "username": "Blobfish-Bot"
   },
   "blowfishlite": {
@@ -3262,7 +3262,7 @@
   },
   "intermediateplay2026": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-23",
    "username": "IntermediatePlay2026"
   },
   "io-bot": {
@@ -4427,7 +4427,7 @@
   },
   "matemakingmachine": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "MateMakingMachine"
   },
   "matmoi": {
@@ -6912,7 +6912,7 @@
   },
   "stockdory": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "StockDory"
   },
   "stockfail": {
@@ -7587,7 +7587,7 @@
   },
   "typhoonbot": {
    "first_seen": "2026-11-30",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-23",
    "username": "TyphoonBot"
   },
   "uiagbot": {
@@ -7757,7 +7757,7 @@
   },
   "vezirbot": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "VezirBOT"
   },
   "vi-rock-chess": {
@@ -8092,7 +8092,7 @@
   },
   "xtremeeas": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-23",
    "username": "XtremeEAS"
   },
   "xxx_another_xxx": {
@@ -8272,9 +8272,8 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-23T20:43:33Z",
+  "checked_at": "2026-12-23T21:43:14Z",
   "ids": [
-   "aaronsengine",
    "abcd_engine",
    "abirbot",
    "aconcaguabot",
@@ -8306,6 +8305,7 @@
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8318,6 +8318,7 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
+   "blobfish-bot",
    "bluemoonbot",
    "blujay-bot",
    "blundermind-01",
@@ -8432,6 +8433,7 @@
    "falconengine",
    "fathzer-jchess",
    "felipe_bot_53",
+   "ferritebot",
    "fetacompli",
    "fischer_bench",
    "flipperstheseal",
@@ -8452,11 +8454,10 @@
    "goopis",
    "gortbot",
    "grail-bot",
-   "grandmasters_1",
    "grindfish",
-   "groot123456",
    "gryndor",
    "guitarfish-engine",
+   "gurtandmittens",
    "halcyonbot",
    "hardrok",
    "homoludensbot",
@@ -8467,6 +8468,7 @@
    "imacg3-400mhz",
    "incipit_bot",
    "instant500elo",
+   "intermediateplay2026",
    "io-bot",
    "ircaemnsu",
    "iris-engine",
@@ -8474,7 +8476,6 @@
    "jangine",
    "jass_b628",
    "jaxman_n",
-   "jess-hyperbullet",
    "jibbby",
    "jjugle",
    "joan_clone",
@@ -8537,6 +8538,7 @@
    "mate-in-thirty",
    "mate-in-twenty",
    "mate1-bot",
+   "matemakingmachine",
    "matmoi",
    "maybyen",
    "mcdonalds1955",
@@ -8548,6 +8550,7 @@
    "milanbot",
    "mimirbot",
    "minopponentmoves",
+   "mithandros",
    "mochi_bot",
    "moorwen",
    "morabandbot",
@@ -8581,7 +8584,6 @@
    "ojdaw",
    "ojdaw1",
    "onechessbot",
-   "openingsbot",
    "ovaltable",
    "overfitted",
    "pacu_bot",
@@ -8600,7 +8602,6 @@
    "pelanca_v2",
    "peppermintpatty",
    "perl-gigachess",
-   "petrosicle",
    "philidor-142m",
    "philidra",
    "pichichusautomatico",
@@ -8617,7 +8618,6 @@
    "ptit-biscuit",
    "puisne",
    "pulsepatzer",
-   "pyromantal",
    "pythosv2",
    "pzchessbot",
    "quirkafleeg-pc",
@@ -8669,7 +8669,6 @@
    "sim3million",
    "simple-bot",
    "simplechessengine",
-   "simpleeval",
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
@@ -8677,6 +8676,7 @@
    "smartysprout",
    "solobot",
    "sparkfish-hce",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8684,6 +8684,7 @@
    "stickshark99",
    "stoatbot",
    "stockcotsfish",
+   "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
@@ -8731,8 +8732,8 @@
    "turkjs",
    "turochamp-1ply",
    "turochamp-2ply",
-   "tutorialbotelmejor",
    "twitchplayschess67",
+   "typhoonbot",
    "ultrabrick",
    "unimark",
    "ursus_bot",
@@ -8744,6 +8745,7 @@
    "vanibot",
    "variantsbot",
    "vektr64",
+   "vezirbot",
    "vic98lg",
    "vicentlittle",
    "vidbot",
@@ -8753,6 +8755,7 @@
    "vortex_bot",
    "vortexaurafarm",
    "vulpobot",
+   "walleye_bot",
    "walpurti",
    "wannalearnbot",
    "weiawaga",
@@ -8761,6 +8764,7 @@
    "worstfish",
    "wustite",
    "xen-0",
+   "xtremeeas",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
