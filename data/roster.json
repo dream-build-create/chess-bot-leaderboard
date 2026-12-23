@@ -162,7 +162,7 @@
   },
   "alarm2001": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "Alarm2001"
   },
   "alehkine_cat": {
@@ -407,7 +407,7 @@
   },
   "arthurai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "ArthurAI"
   },
   "artidigm_research": {
@@ -492,7 +492,7 @@
   },
   "azally": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "AZALLY"
   },
   "azchess-1": {
@@ -1427,7 +1427,7 @@
   },
   "chesstango_bot": {
    "first_seen": "2026-10-10",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "chesstango_bot"
   },
   "chesstitanspro": {
@@ -1647,7 +1647,7 @@
   },
   "cordmass": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "cordmass"
   },
   "cosettebot": {
@@ -3462,7 +3462,7 @@
   },
   "jongsungkim": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "JongsungKim"
   },
   "josefschessenginebot": {
@@ -4457,7 +4457,7 @@
   },
   "mcpotatobot": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "MCPotatoBot"
   },
   "mcvoid-bot": {
@@ -4767,7 +4767,7 @@
   },
   "museplayschess": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-23",
    "username": "MusePlaysChess"
   },
   "mutlubotbetaaccount": {
@@ -5137,7 +5137,7 @@
   },
   "officalshadowbot": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-23",
    "username": "OfficalShadowbot"
   },
   "ogd_bot": {
@@ -8182,7 +8182,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-23T00:43:12Z",
+  "checked_at": "2026-12-23T01:43:14Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8194,6 +8194,7 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "alarm2001",
    "alehkine_cat",
    "alexandrya",
    "aliceshiro",
@@ -8212,12 +8213,13 @@
    "arkchessbot",
    "arkiplayschess",
    "arsenic_bot",
+   "arthurai",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "autochessmaster",
    "axiom_bot",
-   "azchess-1",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8264,13 +8266,13 @@
    "chess_set_manager",
    "chessbook-1",
    "chessbotbuddy",
-   "chessebot",
    "chessiq_bot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
+   "chesstango_bot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -8289,6 +8291,7 @@
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8384,11 +8387,11 @@
    "jass_b628",
    "jaxman_n",
    "jepafish",
-   "jess-hyperbullet",
    "jibbby",
    "jjugle",
    "joan_clone",
    "joey_chessengine",
+   "jongsungkim",
    "joshsbot",
    "jpg-bot",
    "jurdbird",
@@ -8422,7 +8425,6 @@
    "leelonardo",
    "legotechniccontrolpl",
    "lentuschess",
-   "less_than_one",
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
@@ -8439,7 +8441,6 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
-   "marsengine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -8447,11 +8448,11 @@
    "mate1-bot",
    "matmoi",
    "mcdonalds1955",
+   "mcpotatobot",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
    "michaamateurbot",
-   "miguelv2_bot",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -8465,6 +8466,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "museplayschess",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8486,6 +8488,7 @@
    "octarine-bot",
    "oddsfuture",
    "odonata-bot",
+   "officalshadowbot",
    "ojdaw",
    "ojdaw1",
    "onechessbot",
@@ -8509,7 +8512,6 @@
    "perl-gigachess",
    "philidor-142m",
    "philidra",
-   "pichichusautomatico",
    "piebot",
    "piglet_engine",
    "playagainstmybot",
@@ -8570,7 +8572,6 @@
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
-   "sluicing",
    "smartysprout",
    "solobot",
    "spiderbotchess",
