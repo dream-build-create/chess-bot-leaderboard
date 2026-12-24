@@ -2552,7 +2552,7 @@
   },
   "fivedollarmcu": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "FiveDollarMCU"
   },
   "fivejoyouspandas": {
@@ -2902,7 +2902,7 @@
   },
   "grandmasters_1": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "Grandmasters_1"
   },
   "grandpafish": {
@@ -4102,7 +4102,7 @@
   },
   "lochinbot": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "LochinBot"
   },
   "lol_cc_bot": {
@@ -4487,7 +4487,7 @@
   },
   "mchess-engine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-10-08",
+   "last_online": "2026-12-24",
    "username": "mchess-engine"
   },
   "mchesspro_8_uci": {
@@ -6102,7 +6102,7 @@
   },
   "rookchessbot": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-24",
    "username": "RookChessBot"
   },
   "rookeryengine": {
@@ -6812,7 +6812,7 @@
   },
   "sparkchessengine": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "SparkchessEngine"
   },
   "sparkfish-hce": {
@@ -8067,7 +8067,7 @@
   },
   "xalphachess": {
    "first_seen": "2026-12-23",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "xAlphaChess"
   },
   "xen-0": {
@@ -8282,7 +8282,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-24T04:43:14Z",
+  "checked_at": "2026-12-24T05:43:15Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -8346,6 +8346,7 @@
    "bottios",
    "bretemabot",
    "bubblebot2",
+   "bullet-guitarfish",
    "bytefish",
    "calibanbot",
    "calvinbot9000",
@@ -8362,6 +8363,7 @@
    "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
+   "chessebot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8372,11 +8374,11 @@
    "chill4ce",
    "chiral_ebt",
    "chmod-bot",
-   "chromatiquebot",
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
    "ck-nnue",
+   "classical-leela",
    "claude_bot",
    "clockwork-1",
    "cloudia-chess",
@@ -8441,6 +8443,7 @@
    "fetacompli",
    "fischer_bench",
    "fischerrosenwald1956",
+   "fivedollarmcu",
    "flipperstheseal",
    "flounderbot",
    "flower-queen",
@@ -8454,17 +8457,17 @@
    "geotsibot",
    "germaz",
    "giffibot",
-   "gmb0t",
    "gnu4u",
    "goldfish-engine",
    "goliaths3",
    "goopis",
    "gortbot",
    "grail-bot",
+   "grandmasters_1",
    "grindfish",
    "gryndor",
+   "guitarfish-engine",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
    "humaia",
    "humaia-strong",
@@ -8517,13 +8520,14 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
+   "legotechniccontrolpl",
    "lentuschess",
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "llmate",
+   "lochinbot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8543,6 +8547,7 @@
    "mate1-bot",
    "matmoi",
    "mcdonalds1955",
+   "mchess-engine",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -8564,7 +8569,6 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "neryba",
    "neurosocute",
    "nexastrat",
    "nibbleknight",
@@ -8639,10 +8643,10 @@
    "resolutebot",
    "rilke1999",
    "rodrisala-bot",
+   "rookchessbot",
    "rookiemaia",
    "rosaliaxadrez",
    "rudim-bot",
-   "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "s1hn",
@@ -8671,6 +8675,7 @@
    "smarmasar",
    "smartysprout",
    "solobot",
+   "sparkchessengine",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -8682,6 +8687,7 @@
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
+   "stonechessgo",
    "streamervschat",
    "stroberibot",
    "strongestuncertainty",
@@ -8701,7 +8707,6 @@
    "t1n1",
    "tallikebotv2",
    "tandavbot",
-   "tarchessengine",
    "taudambot",
    "territorybot",
    "the_chessmaster_3000",
@@ -8754,6 +8759,7 @@
    "wizard_bot",
    "worstfish",
    "wustite",
+   "xalphachess",
    "xen-0",
    "yuligpro5",
    "yumei_1",
