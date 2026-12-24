@@ -1357,7 +1357,7 @@
   },
   "chessgeniusbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "ChessGeniusBot"
   },
   "chessiq_bot": {
@@ -3614,6 +3614,11 @@
    "first_seen": "2026-11-26",
    "last_online": "2026-12-24",
    "username": "kern-0"
+  },
+  "kestrelbyfahzan": {
+   "first_seen": "2026-12-24",
+   "last_online": "2026-12-24",
+   "username": "KestrelByFahzan"
   },
   "kestrelchess": {
    "first_seen": "2026-11-22",
@@ -7232,12 +7237,12 @@
   },
   "tente-v2": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "Tente-V2"
   },
   "tente8x": {
    "first_seen": "2026-10-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "Tente8x"
   },
   "terconari": {
@@ -7427,7 +7432,7 @@
   },
   "tonyengine": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-24",
    "username": "TonyEngine"
   },
   "topasbot": {
@@ -8282,7 +8287,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-24T05:43:15Z",
+  "checked_at": "2026-12-24T06:40:47Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -8315,8 +8320,6 @@
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
-   "azchess-1",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8360,10 +8363,9 @@
    "charibot",
    "chengine_rookery",
    "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
-   "chessebot",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8374,7 +8376,7 @@
    "chill4ce",
    "chiral_ebt",
    "chmod-bot",
-   "chronicgambler",
+   "chromatiquebot",
    "chuckmate_bot",
    "cinder-bot",
    "ck-nnue",
@@ -8454,6 +8456,7 @@
    "gaiachessengine",
    "garbobot",
    "gazihamle",
+   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8481,6 +8484,7 @@
    "io-bot",
    "ironrook_bot",
    "iskelt-corax",
+   "iwanttobeatwillbot",
    "jangine",
    "jass_b628",
    "jaxman_n",
@@ -8495,9 +8499,11 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "karpsen",
    "kebnebot",
    "kern-0",
+   "kestrelbyfahzan",
    "kestrelchess",
    "kestrelenginebot",
    "kestrelstrike",
@@ -8546,7 +8552,6 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mcdonalds1955",
    "mchess-engine",
    "mdbot",
    "mega-noob-bot",
@@ -8676,7 +8681,6 @@
    "smartysprout",
    "solobot",
    "sparkchessengine",
-   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8708,6 +8712,8 @@
    "tallikebotv2",
    "tandavbot",
    "taudambot",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
@@ -8718,6 +8724,7 @@
    "tobyalterego",
    "togaii",
    "tomasdfgh",
+   "tonyengine",
    "topasbot",
    "traductus_chess_bot",
    "trainer-bot",
