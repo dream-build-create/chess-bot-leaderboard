@@ -3322,7 +3322,7 @@
   },
   "isacrificeitall": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-24",
    "username": "ISacrificeItAll"
   },
   "iskelt-corax": {
@@ -4745,6 +4745,11 @@
    "last_online": "2026-12-24",
    "username": "Mr_Sandbar"
   },
+  "mrada6": {
+   "first_seen": "2026-12-24",
+   "last_online": "2026-12-24",
+   "username": "mrada6"
+  },
   "mraubot": {
    "first_seen": "2026-11-27",
    "last_online": "2026-12-03",
@@ -5237,7 +5242,7 @@
   },
   "omnisengine": {
    "first_seen": "2026-12-07",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-24",
    "username": "OmnisEngine"
   },
   "onechessbot": {
@@ -6197,7 +6202,7 @@
   },
   "rustintherain": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "RustInTheRain"
   },
   "rustynnue-bot": {
@@ -7345,6 +7350,11 @@
    "last_online": "2026-11-30",
    "username": "ThomEngine"
   },
+  "thousandatom": {
+   "first_seen": "2026-12-24",
+   "last_online": "2026-12-24",
+   "username": "thousandatom"
+  },
   "throrbjorn": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-23",
@@ -7779,6 +7789,11 @@
    "first_seen": "2026-11-23",
    "last_online": "2026-11-23",
    "username": "VeloCT_Ultimate"
+  },
+  "veragatanegrabot": {
+   "first_seen": "2026-12-24",
+   "last_online": "2026-12-24",
+   "username": "VeraGataNegraBot"
   },
   "vezirbot": {
    "first_seen": "2026-12-18",
@@ -8297,7 +8312,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-24T15:43:12Z",
+  "checked_at": "2026-12-24T16:43:15Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8324,6 +8339,7 @@
    "anti-anti",
    "anti-bot",
    "antibotv3-7",
+   "aoi-flow",
    "aposeij",
    "arasanx",
    "arkchessbot",
@@ -8331,12 +8347,10 @@
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "azchess-1",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
-   "barbabrancabot",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -8365,7 +8379,6 @@
    "bubblebot2",
    "buddyone-a1",
    "buddyone-v4",
-   "bullet-guitarfish",
    "bytefish",
    "caesarbot",
    "calibanbot",
@@ -8422,7 +8435,6 @@
    "darkelectronbot",
    "darkonbot",
    "darkonweakbot",
-   "darwin-chess-bot",
    "david8266",
    "davidsguterbot",
    "debzero",
@@ -8454,14 +8466,12 @@
    "esperimental",
    "eubos",
    "evilsmooch",
-   "excellbot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
    "felipe_bot_53",
    "fetacompli",
    "fischer_bench",
-   "fischerrosenwald1956",
    "fivedollarmcu",
    "flipperstheseal",
    "flounderbot",
@@ -8485,7 +8495,6 @@
    "grindfish",
    "groot123456",
    "gryndor",
-   "guitarfish-engine",
    "halcyonbot",
    "hardrok",
    "homoludensbot",
@@ -8501,8 +8510,8 @@
    "infarchess_bot",
    "insjv-as",
    "instant500elo",
-   "io-bot",
    "ircaemnsu",
+   "isacrificeitall",
    "iskelt-corax",
    "jangine",
    "jass_b628",
@@ -8553,8 +8562,6 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
-   "lochinbot",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8588,6 +8595,7 @@
    "moorwen",
    "morabandbot",
    "mr_sandbar",
+   "mrada6",
    "mrbeaubeauthebot",
    "mrcoachbot",
    "mrdeepseekgpt",
@@ -8600,7 +8608,6 @@
    "neurosocute",
    "newengine2022",
    "nexastrat",
-   "next_uzbek",
    "nibbleknight",
    "nice_bot",
    "nichteliasbot",
@@ -8618,6 +8625,7 @@
    "officalshadowbot",
    "ojdaw",
    "ojdaw1",
+   "omnisengine",
    "onechessbot",
    "openingsbot",
    "ovaltable",
@@ -8675,6 +8683,7 @@
    "rosaliaxadrez",
    "rudim-bot",
    "rust-in-pieces-nnue",
+   "rustintherain",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
@@ -8709,6 +8718,7 @@
    "springerbot",
    "squarefish-900",
    "stardustengine",
+   "stargazerengine",
    "stickshark99",
    "stoatbot",
    "stockcotsfish",
@@ -8740,6 +8750,7 @@
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
+   "thousandatom",
    "thunfisch-bot",
    "tigrament",
    "tilapiabot",
@@ -8775,6 +8786,7 @@
    "vanibot",
    "variantsbot",
    "vektr64",
+   "veragatanegrabot",
    "vic98lg",
    "vicentlittle",
    "vidbot",
