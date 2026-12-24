@@ -102,7 +102,7 @@
   },
   "agilebot": {
    "first_seen": "2026-12-16",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-24",
    "username": "AgileBot"
   },
   "agm_bartosz_rudecki": {
@@ -1789,6 +1789,11 @@
    "first_seen": "2026-11-06",
    "last_online": "2026-11-06",
    "username": "dan90113"
+  },
+  "danerdbot": {
+   "first_seen": "2026-12-24",
+   "last_online": "2026-12-24",
+   "username": "DanerdBot"
   },
   "dark_tempo": {
    "first_seen": "2026-12-09",
@@ -3822,7 +3827,7 @@
   },
   "kulubot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "kulubot"
   },
   "kuniboy4chik": {
@@ -4457,7 +4462,7 @@
   },
   "matemakingmachine": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "MateMakingMachine"
   },
   "matmoi": {
@@ -6182,7 +6187,7 @@
   },
   "rubyai": {
    "first_seen": "2026-11-07",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-24",
    "username": "RubyAI"
   },
   "rudim-bot": {
@@ -8055,6 +8060,11 @@
    "last_online": "2026-12-18",
    "username": "WizFishV1"
   },
+  "wkmk11": {
+   "first_seen": "2026-12-24",
+   "last_online": "2026-12-24",
+   "username": "WkMk11"
+  },
   "wolfuhfuhbot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-10-31",
@@ -8337,7 +8347,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-24T19:43:12Z",
+  "checked_at": "2026-12-24T20:43:14Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8346,6 +8356,7 @@
    "aetherbot",
    "aethertal_bot",
    "aggressivestockfish",
+   "agilebot",
    "ai-con",
    "ailedbot",
    "ailenbot",
@@ -8372,7 +8383,6 @@
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8399,13 +8409,13 @@
    "borkatower",
    "bot5551",
    "bot_adario",
+   "botkingteam33",
    "bottios",
    "bretemabot",
    "bubblebot2",
    "buddyone-a1",
    "buddyone-v4",
    "bytefish",
-   "cactus_bot",
    "caesarbot",
    "calibanbot",
    "cannotcheckmateme",
@@ -8419,6 +8429,7 @@
    "chamberiajedrez",
    "charibot",
    "chengine_rookery",
+   "chess_set_manager",
    "chessbook-1",
    "chessbotbuddy",
    "chessgeniusbot",
@@ -8446,7 +8457,6 @@
    "cookiebot711",
    "cordmass",
    "craftyuci",
-   "criftal",
    "croco_bot",
    "croco_little_bot",
    "crocodile_bot",
@@ -8457,7 +8467,10 @@
    "dala-2000",
    "dala-700",
    "dala-900",
+   "danerdbot",
+   "darkdayonip",
    "darkelectronbot",
+   "darkonbot",
    "darkonweakbot",
    "david8266",
    "davidsguterbot",
@@ -8503,6 +8516,7 @@
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
+   "gaiachessengine",
    "gambitonlybot",
    "garbobot",
    "gazihamle",
@@ -8536,8 +8550,6 @@
    "io-bot",
    "ircaemnsu",
    "iris-engine",
-   "ironfang",
-   "isacrificeitall",
    "iskelt-corax",
    "jangine",
    "jass_b628",
@@ -8568,6 +8580,7 @@
    "koi_engine",
    "kolmato",
    "kopyto_dev",
+   "kulubot",
    "kybot",
    "lamprook",
    "lantern_version01",
@@ -8594,6 +8607,7 @@
    "lunaenginechess",
    "lynx_bot",
    "maello_bot",
+   "mahixbot",
    "maia1",
    "maia5",
    "maia9",
@@ -8604,6 +8618,7 @@
    "mate-in-thirty",
    "mate-in-twenty",
    "mate1-bot",
+   "matemakingmachine",
    "matmoi",
    "mayflyengine",
    "mcdonalds1955",
@@ -8679,7 +8694,6 @@
    "philidor-142m",
    "philidra",
    "pi0w",
-   "pichichusautomatico",
    "piebot",
    "piglet_engine",
    "playagainstmybot",
@@ -8701,6 +8715,7 @@
    "quirkafleeg-zxnext",
    "r0bspierre",
    "radianceengine",
+   "rapidplayero",
    "raspfish",
    "ratsu-bot",
    "raven030",
@@ -8713,8 +8728,10 @@
    "robodoxadrez",
    "rodrisala-bot",
    "rookiemaia",
+   "rookrusty",
    "rosaliaxadrez",
    "rubus",
+   "rubyai",
    "rudim-bot",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
@@ -8730,12 +8747,12 @@
    "shallowredbot",
    "sharprustic",
    "sharptools",
+   "shayanytbot",
    "shimmie",
    "shrevenbot",
    "silasly",
    "silitho",
    "sim3million",
-   "simple-bot",
    "simpleeval",
    "sketchmate-bot",
    "slate-engine",
@@ -8813,7 +8830,6 @@
    "vanibot",
    "variantsbot",
    "vektr64",
-   "veragatanegrabot",
    "vezirbot",
    "vic98lg",
    "vicentlittle",
@@ -8825,9 +8841,11 @@
    "vortexaurafarm",
    "walleye_bot",
    "walpurti",
+   "wedge_engine",
    "weiawaga",
    "willi-bot",
    "wizard_bot",
+   "wkmk11",
    "worstfish",
    "wustite",
    "xalphachess",
@@ -8837,7 +8855,8 @@
    "z-o_aspenlabs",
    "zanak-bot",
    "zhugeliangbot",
-   "zion-bot"
+   "zion-bot",
+   "zoo_amrica"
   ]
  },
  "schema_version": 1
