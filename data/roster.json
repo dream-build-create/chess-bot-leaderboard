@@ -1007,12 +1007,12 @@
   },
   "buddyone-a1": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-24",
    "username": "BuddyOne-A1"
   },
   "buddyone-v4": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-21",
+   "last_online": "2026-12-24",
    "username": "BuddyOne-V4"
   },
   "bufffishnet": {
@@ -1432,7 +1432,7 @@
   },
   "chesstango_bot": {
    "first_seen": "2026-10-10",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "chesstango_bot"
   },
   "chesstitanspro": {
@@ -2537,7 +2537,7 @@
   },
   "fischerrosenwald1956": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "FischerRosenwald1956"
   },
   "fishermans_puppet": {
@@ -2692,7 +2692,7 @@
   },
   "gaiachessengine": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "GaiaChessEngine"
   },
   "galaxy-stellar-bot": {
@@ -2757,7 +2757,7 @@
   },
   "georgii_ai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "georgii_ai"
   },
   "geotsibot": {
@@ -2967,7 +2967,7 @@
   },
   "gurtandmittens": {
    "first_seen": "2026-12-23",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "gurtandmittens"
   },
   "gyatsobot": {
@@ -3207,7 +3207,7 @@
   },
   "ihsan-bot": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "Ihsan-BOT"
   },
   "ilcorvochess": {
@@ -4707,7 +4707,7 @@
   },
   "mostlyhuman1900": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "MostlyHuman1900"
   },
   "moteur441": {
@@ -4772,7 +4772,7 @@
   },
   "munzurbot2": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "MunzurBOT2"
   },
   "muonbot": {
@@ -7702,7 +7702,7 @@
   },
   "v7p3r_bot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-10-08",
+   "last_online": "2026-12-24",
    "username": "v7p3r_bot"
   },
   "vadbot": {
@@ -8282,7 +8282,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-24T02:43:14Z",
+  "checked_at": "2026-12-24T03:43:14Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -8315,6 +8315,7 @@
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "azchess-1",
    "b0ldpilot",
    "baby_eubos",
@@ -8328,7 +8329,6 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
-   "black-icebot",
    "blobfish-bot",
    "bluemoonbot",
    "blujay-bot",
@@ -8345,6 +8345,8 @@
    "bottios",
    "bretemabot",
    "bubblebot2",
+   "buddyone-a1",
+   "buddyone-v4",
    "bytefish",
    "calibanbot",
    "calvinbot9000",
@@ -8359,12 +8361,12 @@
    "chengine_rookery",
    "chessbook-1",
    "chessbotbuddy",
-   "chessebot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
+   "chesstango_bot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -8438,6 +8440,7 @@
    "ferritebot",
    "fetacompli",
    "fischer_bench",
+   "fischerrosenwald1956",
    "flipperstheseal",
    "flounderbot",
    "flower-queen",
@@ -8445,8 +8448,10 @@
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
+   "gaiachessengine",
    "garbobot",
    "gazihamle",
+   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8459,6 +8464,7 @@
    "grail-bot",
    "grindfish",
    "gryndor",
+   "gurtandmittens",
    "halcyonbot",
    "hardrok",
    "homoludensbot",
@@ -8467,10 +8473,12 @@
    "hynobiuschess",
    "hyperopic",
    "icarus-bot",
+   "ihsan-bot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
    "instant500elo",
+   "io-bot",
    "iskelt-corax",
    "iwanttobeatwillbot",
    "jangine",
@@ -8550,12 +8558,14 @@
    "mochi_bot",
    "moorwen",
    "morabandbot",
+   "mostlyhuman1900",
    "mr_sandbar",
    "mrbeaubeauthebot",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8671,7 +8681,6 @@
    "springerbot",
    "squarefish-900",
    "stardustengine",
-   "stargazerengine",
    "stickshark99",
    "stoatbot",
    "stockcotsfish",
@@ -8729,8 +8738,8 @@
    "usunfish-l0",
    "usunfish-l1",
    "usunfish-l7",
-   "utrons11",
    "uxugin-bot",
+   "v7p3r_bot",
    "vanibot",
    "variantsbot",
    "vektr64",
@@ -8744,7 +8753,6 @@
    "vortex_bot",
    "vortexaurafarm",
    "vulpobot",
-   "walleye_bot",
    "walpurti",
    "wannalearnbot",
    "weiawaga",
