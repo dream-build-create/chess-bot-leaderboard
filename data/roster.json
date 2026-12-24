@@ -2912,7 +2912,7 @@
   },
   "grapechessengine": {
    "first_seen": "2026-10-25",
-   "last_online": "2026-11-07",
+   "last_online": "2026-12-24",
    "username": "GrapeChessEngine"
   },
   "graphene-64": {
@@ -3732,7 +3732,7 @@
   },
   "klak_engine": {
    "first_seen": "2026-11-14",
-   "last_online": "2026-12-13",
+   "last_online": "2026-12-24",
    "username": "Klak_Engine"
   },
   "kleobot87": {
@@ -4592,7 +4592,7 @@
   },
   "miguelv2_bot": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "MiguelV2_BOT"
   },
   "mikec666": {
@@ -6517,7 +6517,7 @@
   },
   "shiny_engine": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "shiny_engine"
   },
   "shrevenbot": {
@@ -7547,7 +7547,7 @@
   },
   "ttc-bot_2": {
    "first_seen": "2026-12-01",
-   "last_online": "2026-12-01",
+   "last_online": "2026-12-24",
    "username": "TTC-BOT_2"
   },
   "tucuengine": {
@@ -8292,7 +8292,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-24T11:43:14Z",
+  "checked_at": "2026-12-24T12:43:16Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8303,7 +8303,6 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
-   "ailenbot",
    "ajedrezchamberi",
    "alarm2001",
    "alehkine_cat",
@@ -8327,7 +8326,6 @@
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "azchess-1",
    "b0ldpilot",
    "b23lrs3qvp4m",
@@ -8372,11 +8370,12 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
-   "ceraf",
    "chamberiajedrez",
    "charibot",
    "chengine_rookery",
+   "chess_set_manager",
    "chessbook-1",
+   "chessbotbuddy",
    "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -8462,7 +8461,6 @@
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
-   "gaiachessengine",
    "garbobot",
    "gazihamle",
    "georgii_ai",
@@ -8475,7 +8473,7 @@
    "goopis",
    "gortbot",
    "grail-bot",
-   "grandmasters_1",
+   "grapechessengine",
    "grindfish",
    "groot123456",
    "gryndor",
@@ -8500,7 +8498,6 @@
    "jangine",
    "jass_b628",
    "jaxman_n",
-   "jess-hyperbullet",
    "jibbby",
    "jjugle",
    "joan_clone",
@@ -8523,6 +8520,7 @@
    "kilochess256",
    "kingbobiv",
    "kirinchessbot",
+   "klak_engine",
    "koi_engine",
    "kolmato",
    "kopyto_dev",
@@ -8560,13 +8558,11 @@
    "maia960-1600",
    "maia960-1900",
    "martuni",
-   "masterlegnad1111",
    "mate-in-forty",
    "mate-in-thirty",
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "mayflyengine",
    "mcdonalds1955",
    "mchess-engine",
    "mdbot",
@@ -8574,6 +8570,7 @@
    "melsh_bot",
    "miccoengine",
    "michaamateurbot",
+   "miguelv2_bot",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -8653,7 +8650,6 @@
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
-   "r4033",
    "radianceengine",
    "raspfish",
    "ratsu-bot",
@@ -8687,6 +8683,7 @@
    "shallowredbot",
    "sharprustic",
    "sharptools",
+   "shiny_engine",
    "shrevenbot",
    "silasly",
    "silitho",
@@ -8697,8 +8694,10 @@
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
+   "sluicing",
    "smartysprout",
    "solobot",
+   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -8712,7 +8711,6 @@
    "stockpapagei",
    "streamervschat",
    "stroberibot",
-   "strongestuncertainty",
    "stronggoliath",
    "stupidfishbotbydscs",
    "styx_reckless",
@@ -8752,6 +8750,7 @@
    "trident-bot",
    "trinculobot",
    "troutbot",
+   "ttc-bot_2",
    "turk_gambit",
    "turkjs",
    "turochamp-1ply",
@@ -8785,7 +8784,6 @@
    "wizard_bot",
    "worstfish",
    "wustite",
-   "x-lyn-dx",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
