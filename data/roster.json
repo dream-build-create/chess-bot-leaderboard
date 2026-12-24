@@ -492,7 +492,7 @@
   },
   "azally": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "AZALLY"
   },
   "azchess-1": {
@@ -1555,6 +1555,11 @@
    "last_online": "2026-12-07",
    "username": "clever-girl2"
   },
+  "clockwork-1": {
+   "first_seen": "2026-12-24",
+   "last_online": "2026-12-24",
+   "username": "Clockwork-1"
+  },
   "clockworkengine": {
    "first_seen": "2026-11-02",
    "last_online": "2026-12-14",
@@ -2012,7 +2017,7 @@
   },
   "diogenes-bot": {
    "first_seen": "2026-10-26",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-24",
    "username": "diogenes-bot"
   },
   "disrespect_fish": {
@@ -4907,7 +4912,7 @@
   },
   "neryba": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-24",
    "username": "neryba"
   },
   "nerymizuki": {
@@ -8272,7 +8277,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-24T00:43:18Z",
+  "checked_at": "2026-12-24T01:43:14Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -8305,6 +8310,7 @@
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8348,7 +8354,6 @@
    "charibot",
    "chengine_rookery",
    "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
    "chessebot",
@@ -8368,6 +8373,7 @@
    "ck-nnue",
    "classical-leela",
    "claude_bot",
+   "clockwork-1",
    "cloudia-chess",
    "clrsrc_lc0",
    "coda_bot",
@@ -8404,6 +8410,7 @@
    "devilfishbot",
    "devilfishzero",
    "devilfishzerotwo",
+   "diogenes-bot",
    "disrespect_fish",
    "dravox",
    "drawfish-reborn",
@@ -8436,7 +8443,6 @@
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
-   "gambitonlybot",
    "garbobot",
    "gazihamle",
    "geotsibot",
@@ -8512,7 +8518,6 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "llmate",
    "louischess48-6k",
    "lukebot",
@@ -8555,8 +8560,8 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "neryba",
    "neurosocute",
-   "newengine2022",
    "nexastrat",
    "nibbleknight",
    "nice_bot",
@@ -8599,7 +8604,6 @@
    "piebot",
    "piglet_engine",
    "playagainstmybot",
-   "playmarius",
    "plumbot",
    "pluslefts_bot",
    "polvo_engine",
@@ -8626,13 +8630,11 @@
    "ray-bot",
    "rdtchessbot",
    "redbeantree",
-   "redboostersbot",
    "renegadeengine",
    "resolutebot",
    "rilke1999",
    "rodrisala-bot",
    "rookiemaia",
-   "rookrusty",
    "rosaliaxadrez",
    "rudim-bot",
    "rust-in-pieces",
@@ -8719,7 +8721,6 @@
    "turochamp-1ply",
    "turochamp-2ply",
    "twitchplayschess67",
-   "typhoonbot",
    "ultrabrick",
    "unimark",
    "ursus_bot",
