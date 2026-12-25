@@ -1252,7 +1252,7 @@
   },
   "checkmatex1": {
    "first_seen": "2026-12-24",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "CheckmateX1"
   },
   "cheesestar": {
@@ -2832,7 +2832,7 @@
   },
   "gmb0t": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "gmb0t"
   },
   "gnu4u": {
@@ -3322,7 +3322,7 @@
   },
   "iris-engine": {
    "first_seen": "2026-12-21",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "Iris-Engine"
   },
   "ironbishop_bot": {
@@ -4142,7 +4142,7 @@
   },
   "llmate": {
    "first_seen": "2026-10-03",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "LLMate"
   },
   "lochinbot": {
@@ -6897,7 +6897,7 @@
   },
   "sparkfish-hce": {
    "first_seen": "2026-11-19",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "SparkFish-HCE"
   },
   "spartacusbot": {
@@ -7039,6 +7039,11 @@
    "first_seen": "2026-11-20",
    "last_online": "2026-12-25",
    "username": "StockFishV19"
+  },
+  "stockghost_bot": {
+   "first_seen": "2026-12-25",
+   "last_online": "2026-12-25",
+   "username": "StockGHOST_BOT"
   },
   "stocknafishpa": {
    "first_seen": "2026-11-28",
@@ -8167,7 +8172,7 @@
   },
   "x-lyn-dx": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "X-LYN-DX"
   },
   "xalphachess": {
@@ -8387,7 +8392,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-25T11:43:15Z",
+  "checked_at": "2026-12-25T12:43:14Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8453,7 +8458,6 @@
    "bottios",
    "bretemabot",
    "bubblebot2",
-   "bullet-guitarfish",
    "caesarbot",
    "calibanbot",
    "calvinbot9000",
@@ -8466,7 +8470,10 @@
    "catriever",
    "chamberiajedrez",
    "charibot",
+   "checkmatex1",
    "chengine_rookery",
+   "chess_set_manager",
+   "chessai4f",
    "chessbook-1",
    "chessgeniusbot",
    "chessiverse_ethan",
@@ -8558,6 +8565,7 @@
    "geotsibot",
    "germaz",
    "giffibot",
+   "gmb0t",
    "gnu4u",
    "goldfish-engine",
    "goliaths3",
@@ -8568,7 +8576,6 @@
    "grindfish",
    "groot123456",
    "gryndor",
-   "guitarfish-engine",
    "halcyonbot",
    "homoludensbot",
    "humaia",
@@ -8584,6 +8591,7 @@
    "insjv-as",
    "instant500elo",
    "io-bot",
+   "iris-engine",
    "ironrook_bot",
    "iskelt-corax",
    "jangine",
@@ -8638,10 +8646,10 @@
    "lilitbot",
    "little-0",
    "littleply",
+   "llmate",
    "lochinbot",
    "louischess48-6k",
    "lukebot",
-   "luminexbot",
    "lunaenginechess",
    "lynx_bot",
    "maello_bot",
@@ -8659,7 +8667,6 @@
    "mate1-bot",
    "matemakingmachine",
    "matmoi",
-   "mayflyengine",
    "mchess-engine",
    "mdbot",
    "mega-noob-bot",
@@ -8673,7 +8680,6 @@
    "moorwen",
    "morabandbot",
    "mr_sandbar",
-   "mrada6",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
@@ -8682,7 +8688,6 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "neryba",
    "neurosocute",
    "nexastrat",
    "next_uzbek",
@@ -8737,6 +8742,7 @@
    "potential_engine",
    "prokopakop",
    "prosperobot",
+   "psion-chess",
    "ptit-biscuit",
    "puisne",
    "pulsepatzer",
@@ -8792,6 +8798,7 @@
    "sluicing",
    "smartysprout",
    "solobot",
+   "sparkfish-hce",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -8803,10 +8810,12 @@
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockfishv19",
+   "stockghost_bot",
    "stockpapagei",
    "stonechessgo",
    "streamervschat",
    "stroberibot",
+   "strongestuncertainty",
    "stronggoliath",
    "stupidfishbotbydscs",
    "styx-chess",
@@ -8879,6 +8888,7 @@
    "wizard_bot",
    "worstfish",
    "wustite",
+   "x-lyn-dx",
    "xen-0",
    "yuligpro5",
    "yumei_1",
