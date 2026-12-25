@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -1852,7 +1852,7 @@
   },
   "darwin-chess-bot": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "darwin-chess-bot"
   },
   "dassi-ai": {
@@ -2592,7 +2592,7 @@
   },
   "flipperstheseal": {
    "first_seen": "2026-12-23",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "FlippersTheSeal"
   },
   "flompiebot": {
@@ -3732,7 +3732,7 @@
   },
   "kittyenginev5": {
    "first_seen": "2026-10-20",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-25",
    "username": "KittyEngineV5"
   },
   "kiwi_cube": {
@@ -6097,7 +6097,7 @@
   },
   "robodoxadrez": {
    "first_seen": "2026-11-01",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "RoboDoXadrez"
   },
   "robotjfischer": {
@@ -6622,7 +6622,7 @@
   },
   "simple-bot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "simple-bot"
   },
   "simple_chess_lab": {
@@ -7527,7 +7527,7 @@
   },
   "torres3mcu": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "torreS3MCU"
   },
   "traductus_chess_bot": {
@@ -7847,7 +7847,7 @@
   },
   "veragatanegrabot": {
    "first_seen": "2026-12-24",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "VeraGataNegraBot"
   },
   "vezirbot": {
@@ -8372,8 +8372,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-25T07:43:12Z",
+  "checked_at": "2026-12-25T08:43:12Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aegis-chess-engine",
@@ -8397,15 +8398,14 @@
    "anti-bot",
    "antibotv3-7",
    "aoi-flow",
-   "apexchess-bot",
    "aposeij",
    "arasanx",
    "arkchessbot",
    "arkiplayschess",
+   "artidigm_research",
    "ascendedbot",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "azchess-1",
    "b0ldpilot",
    "b23lrs3qvp4m",
@@ -8438,7 +8438,6 @@
    "bretemabot",
    "bubblebot2",
    "bullet-guitarfish",
-   "bytefish",
    "caesarbot",
    "calibanbot",
    "calvinbot9000",
@@ -8452,13 +8451,11 @@
    "charibot",
    "chengine_rookery",
    "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
-   "chessmind123vip",
    "chessmindbot",
    "chesstransformerbot",
    "cheszter",
@@ -8492,6 +8489,7 @@
    "darkelectronbot",
    "darkonbot",
    "darkonweakbot",
+   "darwin-chess-bot",
    "david8266",
    "davidsguterbot",
    "debzero",
@@ -8530,6 +8528,7 @@
    "fetacompli",
    "fischer_bench",
    "fivedollarmcu",
+   "flipperstheseal",
    "flounderbot",
    "flower-queen",
    "fpga-chess",
@@ -8570,6 +8569,7 @@
    "isacrificeitall",
    "iskelt-corax",
    "jangine",
+   "jass_b628",
    "jaxman_n",
    "jibbby",
    "jjugle",
@@ -8580,7 +8580,6 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
-   "jychessbot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
@@ -8594,6 +8593,7 @@
    "kilochess256",
    "kingbobiv",
    "kirinchessbot",
+   "kittyenginev5",
    "klak_engine",
    "koi_engine",
    "kolmato",
@@ -8619,6 +8619,7 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
+   "littleply",
    "lochinbot",
    "louischess48-6k",
    "lukebot",
@@ -8665,6 +8666,7 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "neryba",
    "neurosocute",
    "nexastrat",
    "next_uzbek",
@@ -8723,6 +8725,7 @@
    "puisne",
    "pulsepatzer",
    "pzchessbot",
+   "quirkafleeg-pc",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -8737,6 +8740,7 @@
    "renegadeengine",
    "resolutebot",
    "rilke1999",
+   "robodoxadrez",
    "rodrisala-bot",
    "rookchessbot",
    "rookiemaia",
@@ -8765,6 +8769,7 @@
    "silasly",
    "silitho",
    "sim3million",
+   "simple-bot",
    "simpleeval",
    "sketchmate-bot",
    "slate-engine",
@@ -8819,6 +8824,7 @@
    "tomasdfgh",
    "tonyengine",
    "topasbot",
+   "torres3mcu",
    "traductus_chess_bot",
    "trainer-bot",
    "trenerhetman",
@@ -8842,6 +8848,7 @@
    "vanibot",
    "variantsbot",
    "vektr64",
+   "veragatanegrabot",
    "vezirbot",
    "vic98lg",
    "vicentlittle",
