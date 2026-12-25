@@ -707,7 +707,7 @@
   },
   "black-icebot": {
    "first_seen": "2026-10-16",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "BLACK-ICEbot"
   },
   "blackeventhorizon": {
@@ -999,6 +999,11 @@
    "first_seen": "2026-12-09",
    "last_online": "2026-12-12",
    "username": "Brilliannt"
+  },
+  "brs-nano": {
+   "first_seen": "2026-12-25",
+   "last_online": "2026-12-25",
+   "username": "BRS-Nano"
   },
   "brybrybot": {
    "first_seen": "2026-10-13",
@@ -5147,7 +5152,7 @@
   },
   "nimbuspl": {
    "first_seen": "2026-12-03",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "NimbusPL"
   },
   "niobium_chessengine": {
@@ -8267,7 +8272,7 @@
   },
   "xtremeeas": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-25",
    "username": "XtremeEAS"
   },
   "xxx_another_xxx": {
@@ -8447,9 +8452,8 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-25T20:43:15Z",
+  "checked_at": "2026-12-25T21:43:14Z",
   "ids": [
-   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "aegis-chess-engine",
@@ -8478,11 +8482,11 @@
    "arkchessbot",
    "arkiplayschess",
    "arniememorialbot",
-   "arsenic_bot",
    "artidigm_research",
    "ascendedbot",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8495,7 +8499,9 @@
    "bertbot",
    "bfiedler-bot",
    "bhaaibot",
+   "bitarena",
    "bitbitbot",
+   "black-icebot",
    "blobfish-bot",
    "bluemoonbot",
    "blujay-bot",
@@ -8513,6 +8519,7 @@
    "botkingteam33",
    "bottios",
    "bretemabot",
+   "brs-nano",
    "bubblebot2",
    "caesarbot",
    "calibanbot",
@@ -8533,7 +8540,6 @@
    "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
-   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8633,7 +8639,6 @@
    "grail-bot",
    "grapechessengine",
    "grindfish",
-   "groot123456",
    "gryndor",
    "halcyonbot",
    "hardrok",
@@ -8647,7 +8652,7 @@
    "imacg3-400mhz",
    "incipit_bot",
    "instant500elo",
-   "intermediateplay2026",
+   "io-bot",
    "ircaemnsu",
    "isacrificeitall",
    "iskelt-corax",
@@ -8663,7 +8668,6 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
-   "jychessbot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
@@ -8702,7 +8706,6 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "llmate",
    "louischess48-6k",
    "lukebot",
@@ -8752,13 +8755,13 @@
    "neurosocute",
    "newengine2022",
    "nexastrat",
-   "next_uzbek",
    "nibbleknight",
    "nice_bot",
    "nichteliasbot",
    "nickdrohan",
    "nilatacbot",
    "nimbus-engine",
+   "nimbuspl",
    "niobium_chessengine",
    "nittedal",
    "noabot",
@@ -8835,7 +8838,6 @@
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "sableengine",
-   "saleybot",
    "sargon-1ply",
    "sargon-2ply",
    "sargon-3ply",
@@ -8941,7 +8943,6 @@
    "vidbot",
    "viet-ai",
    "vietnamesecoffee",
-   "vnamebotv1",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
@@ -8954,6 +8955,7 @@
    "worstfish",
    "wustite",
    "xen-0",
+   "xtremeeas",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
