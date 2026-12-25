@@ -512,7 +512,7 @@
   },
   "b23lrs3qvp4m": {
    "first_seen": "2026-12-21",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "b23lrs3qvp4m"
   },
   "baby_eubos": {
@@ -1202,7 +1202,7 @@
   },
   "ceraf": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "CERAF"
   },
   "cforge_aegis": {
@@ -2777,7 +2777,7 @@
   },
   "georgii_ai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "georgii_ai"
   },
   "geotsibot": {
@@ -3322,7 +3322,7 @@
   },
   "ironfang": {
    "first_seen": "2026-10-24",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "Ironfang"
   },
   "ironrook_bot": {
@@ -4427,7 +4427,7 @@
   },
   "marsengine": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-25",
    "username": "MarsEngine"
   },
   "martuni": {
@@ -5572,7 +5572,7 @@
   },
   "pichichusautomatico": {
    "first_seen": "2026-12-16",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "pichichusautomatico"
   },
   "picosargon": {
@@ -6152,7 +6152,7 @@
   },
   "rookchessbot": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "RookChessBot"
   },
   "rookeryengine": {
@@ -6572,7 +6572,7 @@
   },
   "sigmanano": {
    "first_seen": "2026-12-10",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-25",
    "username": "SigmaNano"
   },
   "silasly": {
@@ -7032,7 +7032,7 @@
   },
   "stonechessgo": {
    "first_seen": "2026-12-07",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "StoneChessGo"
   },
   "stormbot": {
@@ -7527,7 +7527,7 @@
   },
   "traductus_chess_bot": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "Traductus_Chess_Bot"
   },
   "trainer-bot": {
@@ -8152,7 +8152,7 @@
   },
   "xalphachess": {
    "first_seen": "2026-12-23",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "xAlphaChess"
   },
   "xen-0": {
@@ -8367,7 +8367,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-25T04:43:14Z",
+  "checked_at": "2026-12-25T05:43:13Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -8403,6 +8403,7 @@
    "azally",
    "azchess-1",
    "b0ldpilot",
+   "b23lrs3qvp4m",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
@@ -8443,18 +8444,16 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "ceraf",
    "charibot",
    "chengine_rookery",
    "chess_set_manager",
    "chessbook-1",
-   "chessbotbuddy",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
-   "chessmind123vip",
    "chessmindbot",
-   "chessnet-10m",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -8520,10 +8519,8 @@
    "falconengine",
    "fathzer-jchess",
    "felipe_bot_53",
-   "ferritebot",
    "fetacompli",
    "fischer_bench",
-   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
    "fpga-chess",
@@ -8532,6 +8529,7 @@
    "fschess-engine",
    "garbobot",
    "gazihamle",
+   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -8546,7 +8544,6 @@
    "gryndor",
    "guitarfish-engine",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
    "humaia",
    "humaia-strong",
@@ -8560,6 +8557,7 @@
    "insjv-as",
    "instant500elo",
    "io-bot",
+   "ironfang",
    "ironrook_bot",
    "isacrificeitall",
    "iskelt-corax",
@@ -8605,12 +8603,14 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
+   "legotechniccontrolpl",
    "lentuschess",
    "less_than_one",
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
    "little-0",
+   "littleply",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8623,6 +8623,7 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
+   "marsengine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -8630,6 +8631,7 @@
    "mate1-bot",
    "matmoi",
    "mayflyengine",
+   "mcdonalds1955",
    "mchess-engine",
    "mdbot",
    "mega-noob-bot",
@@ -8654,7 +8656,6 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "neryba",
    "neurosocute",
    "nexastrat",
    "next_uzbek",
@@ -8698,6 +8699,7 @@
    "philidra",
    "philiengine",
    "pi0w",
+   "pichichusautomatico",
    "piebot",
    "piglet_engine",
    "playagainstmybot",
@@ -8724,17 +8726,16 @@
    "ravenengine",
    "ray-bot",
    "rdtchessbot",
-   "redboostersbot",
    "renegadeengine",
    "resolutebot",
    "rilke1999",
    "rodrisala-bot",
+   "rookchessbot",
    "rookiemaia",
    "rookrusty",
    "rosaliaxadrez",
    "rubyai",
    "rudim-bot",
-   "rust-in-pieces",
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "s1hn",
@@ -8751,11 +8752,11 @@
    "sharprustic",
    "sharptools",
    "shrevenbot",
+   "sigmanano",
    "silasly",
    "silitho",
    "sim3million",
    "simpleeval",
-   "simulfish",
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
@@ -8773,6 +8774,7 @@
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
+   "stonechessgo",
    "streamervschat",
    "stroberibot",
    "strongestuncertainty",
@@ -8804,9 +8806,9 @@
    "tobyalterego",
    "togaii",
    "tomasdfgh",
-   "tongtongtongsahur",
    "tonyengine",
    "topasbot",
+   "traductus_chess_bot",
    "trainer-bot",
    "trenerhetman",
    "trident-bot",
@@ -8838,13 +8840,13 @@
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
-   "walleye_bot",
    "walpurti",
    "weiawaga",
    "willi-bot",
    "wizard_bot",
    "worstfish",
    "wustite",
+   "xalphachess",
    "xen-0",
    "yuligpro5",
    "yumei_1",
