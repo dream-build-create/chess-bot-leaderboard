@@ -327,7 +327,7 @@
   },
   "apexchess-bot": {
    "first_seen": "2026-10-31",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-25",
    "username": "ApexChess-Bot"
   },
   "aposeij": {
@@ -537,7 +537,7 @@
   },
   "barbabrancabot": {
    "first_seen": "2026-12-09",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "BarbaBrancaBot"
   },
   "battlebornthe1st": {
@@ -1402,7 +1402,7 @@
   },
   "chessmind123vip": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-25",
    "username": "ChessMind123Vip"
   },
   "chessmind_bot": {
@@ -1419,6 +1419,11 @@
    "first_seen": "2026-11-23",
    "last_online": "2026-12-04",
    "username": "chessmode-go"
+  },
+  "chessnet-10m": {
+   "first_seen": "2026-12-25",
+   "last_online": "2026-12-25",
+   "username": "ChessNet-10M"
   },
   "chessneuralnetwork": {
    "first_seen": "2026-12-05",
@@ -3322,7 +3327,7 @@
   },
   "ironrook_bot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "IronRook_Bot"
   },
   "ironrooks": {
@@ -6002,7 +6007,7 @@
   },
   "redboostersbot": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-25",
    "username": "RedBoostersBot"
   },
   "reflexbert": {
@@ -6634,6 +6639,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-12-25",
    "username": "simpleEval"
+  },
+  "simulfish": {
+   "first_seen": "2026-12-25",
+   "last_online": "2026-12-25",
+   "username": "SimulFish"
   },
   "siromnius": {
    "first_seen": "2026-12-11",
@@ -8357,7 +8367,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-25T03:43:14Z",
+  "checked_at": "2026-12-25T04:43:14Z",
   "ids": [
    "abcd_engine",
    "aconcaguabot",
@@ -8382,11 +8392,11 @@
    "anti-bot",
    "antibotv3-7",
    "aoi-flow",
+   "apexchess-bot",
    "aposeij",
    "arasanx",
    "arkchessbot",
    "arkiplayschess",
-   "arsenic_bot",
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
@@ -8395,6 +8405,7 @@
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
+   "barbabrancabot",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -8434,13 +8445,16 @@
    "catriever",
    "charibot",
    "chengine_rookery",
+   "chess_set_manager",
    "chessbook-1",
    "chessbotbuddy",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
+   "chessmind123vip",
    "chessmindbot",
+   "chessnet-10m",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -8449,7 +8463,6 @@
    "cinder-bot",
    "ck-nnue",
    "classical-leela",
-   "claude_bot",
    "clockwork-1",
    "cloudia-chess",
    "clrsrc_lc0",
@@ -8517,7 +8530,6 @@
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
-   "gambitonlybot",
    "garbobot",
    "gazihamle",
    "geotsibot",
@@ -8548,6 +8560,7 @@
    "insjv-as",
    "instant500elo",
    "io-bot",
+   "ironrook_bot",
    "isacrificeitall",
    "iskelt-corax",
    "jangine",
@@ -8564,7 +8577,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "karpsen",
    "kebnebot",
    "kern-0",
@@ -8593,14 +8605,12 @@
    "leelarogue",
    "leelarookodds",
    "leelonardo",
-   "legotechniccontrolpl",
    "lentuschess",
    "less_than_one",
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8620,7 +8630,6 @@
    "mate1-bot",
    "matmoi",
    "mayflyengine",
-   "mcdonalds1955",
    "mchess-engine",
    "mdbot",
    "mega-noob-bot",
@@ -8715,6 +8724,7 @@
    "ravenengine",
    "ray-bot",
    "rdtchessbot",
+   "redboostersbot",
    "renegadeengine",
    "resolutebot",
    "rilke1999",
@@ -8736,7 +8746,6 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
-   "seeal",
    "seitogakatsu",
    "shallowredbot",
    "sharprustic",
@@ -8746,6 +8755,7 @@
    "silitho",
    "sim3million",
    "simpleeval",
+   "simulfish",
    "sketchmate-bot",
    "slate-engine",
    "sleepish",
@@ -8794,6 +8804,7 @@
    "tobyalterego",
    "togaii",
    "tomasdfgh",
+   "tongtongtongsahur",
    "tonyengine",
    "topasbot",
    "trainer-bot",
@@ -8830,10 +8841,8 @@
    "walleye_bot",
    "walpurti",
    "weiawaga",
-   "whiteblood-bot",
    "willi-bot",
    "wizard_bot",
-   "wkmk11",
    "worstfish",
    "wustite",
    "xen-0",
