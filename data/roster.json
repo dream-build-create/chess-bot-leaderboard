@@ -1292,12 +1292,12 @@
   },
   "cheng-4": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "Cheng-4"
   },
   "cheng-4-nn": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "Cheng-4-NN"
   },
   "chengine_rookery": {
@@ -1377,7 +1377,7 @@
   },
   "chesschildren": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "ChessChildren"
   },
   "chesscorpus-org": {
@@ -3157,12 +3157,12 @@
   },
   "honzovy-sachy": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "honzovy-sachy"
   },
   "honzovy-sachy-2": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "honzovy-sachy-2"
   },
   "hordecasualbot": {
@@ -4842,7 +4842,7 @@
   },
   "motor-0": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "Motor-0"
   },
   "mphobot": {
@@ -5642,7 +5642,7 @@
   },
   "phalanx-xxv": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "Phalanx-XXV"
   },
   "philidor-142m": {
@@ -5892,12 +5892,12 @@
   },
   "pseudo-0": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "Pseudo-0"
   },
   "pseudo-1": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "Pseudo-1"
   },
   "psion-chess": {
@@ -8047,7 +8047,7 @@
   },
   "virutor": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "Virutor"
   },
   "viviblitzfr": {
@@ -8532,7 +8532,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-26T22:23:47Z",
+  "checked_at": "2026-12-26T22:43:12Z",
   "ids": [
    "abirbot",
    "aconcaguabot",
@@ -8560,6 +8560,7 @@
    "aposeij",
    "arasanx",
    "arkchessbot",
+   "arkiplayschess",
    "arniememorialbot",
    "artidigm_research",
    "athena-chessbot",
@@ -8581,17 +8582,15 @@
    "black-icebot",
    "blobfish-bot",
    "bluemoonbot",
+   "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
    "boberchessbot",
-   "bongaclang",
    "book-bot",
    "boris-trapsky",
-   "bot1221",
    "bot5551",
    "bot_adario",
-   "botkingteam33",
    "bottios",
    "boudiccazero",
    "bretemabot",
@@ -8609,11 +8608,14 @@
    "catriever",
    "chamberiajedrez",
    "charibot",
+   "cheng-4",
+   "cheng-4-nn",
    "chengine_rookery",
    "chess_set_manager",
    "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
+   "chesschildren",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8647,7 +8649,6 @@
    "dala-700",
    "dala-900",
    "danerdbot",
-   "darkdayonip",
    "darkelectronbot",
    "darkonbot",
    "darkonweakbot",
@@ -8717,6 +8718,8 @@
    "halcyonbot",
    "hardrok",
    "homoludensbot",
+   "honzovy-sachy",
+   "honzovy-sachy-2",
    "humaia",
    "humaia-strong",
    "humanbotrook",
@@ -8765,7 +8768,6 @@
    "kybot",
    "lamprook",
    "lantern_version01",
-   "laoch-vi",
    "latrunculi-bot",
    "laura-bot",
    "learnfish",
@@ -8787,7 +8789,6 @@
    "little-0",
    "littleply",
    "llmate",
-   "lloydengine",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8833,6 +8834,7 @@
    "moorwen",
    "morabandbot",
    "mostlyhuman1900",
+   "motor-0",
    "mr_sandbar",
    "mrcoachbot",
    "mrdeepseekgpt",
@@ -8867,7 +8869,6 @@
    "onechessbot",
    "openingsbot",
    "ovaltable",
-   "oyasumuse",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -8883,6 +8884,7 @@
    "pelanca_v2",
    "peppermintpatty",
    "perl-gigachess",
+   "phalanx-xxv",
    "philidor-142m",
    "philidra",
    "pi0w",
@@ -8895,6 +8897,8 @@
    "potential_engine",
    "prokopakop",
    "pruningbot",
+   "pseudo-0",
+   "pseudo-1",
    "psion-chess",
    "ptit-biscuit",
    "puisne",
@@ -8941,7 +8945,6 @@
    "seitogakatsu",
    "sharprustic",
    "sharptools",
-   "shayanytbot",
    "shimmie",
    "shrevenbot",
    "silasly",
@@ -8953,7 +8956,6 @@
    "sketchmate-bot",
    "slate-engine",
    "smartysprout",
-   "solidor59",
    "solobot",
    "spiderbotchess",
    "springerbot",
@@ -8968,7 +8970,6 @@
    "stockfishroulettebot",
    "stockpapagei",
    "stonechessgo",
-   "stormefish",
    "streamervschat",
    "stroberibot",
    "stupidfishbotbydscs",
@@ -9007,7 +9008,6 @@
    "turkjs",
    "turochamp-1ply",
    "turochamp-2ply",
-   "tutorialbotelmejor",
    "twitchplayschess67",
    "ultrabrick",
    "unimark",
@@ -9027,6 +9027,7 @@
    "vidbot",
    "viet-ai",
    "vietnamesecoffee",
+   "virutor",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
@@ -9044,8 +9045,7 @@
    "z-o_aspenlabs",
    "zanak-bot",
    "zhugeliangbot",
-   "zion-bot",
-   "zoo_amrica"
+   "zion-bot"
   ]
  },
  "schema_version": 1
