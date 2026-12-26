@@ -162,7 +162,7 @@
   },
   "alarm2001": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-26",
    "username": "Alarm2001"
   },
   "alehkine_cat": {
@@ -1027,7 +1027,7 @@
   },
   "buddyone-v4": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-26",
    "username": "BuddyOne-V4"
   },
   "bufffishnet": {
@@ -2644,6 +2644,11 @@
    "first_seen": "2026-11-11",
    "last_online": "2026-12-02",
    "username": "FlowerLilac"
+  },
+  "fluffy_kitsune": {
+   "first_seen": "2026-12-26",
+   "last_online": "2026-12-26",
+   "username": "Fluffy_Kitsune"
   },
   "flybrainchess": {
    "first_seen": "2026-09-27",
@@ -4897,7 +4902,7 @@
   },
   "museplayschess": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-26",
    "username": "MusePlaysChess"
   },
   "mutlubotbetaaccount": {
@@ -5922,7 +5927,7 @@
   },
   "queensgambot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-26",
    "username": "QueensGamBOT"
   },
   "quirkafleeg-pc": {
@@ -5957,7 +5962,7 @@
   },
   "r4033": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-26",
    "username": "R4033"
   },
   "rachiep": {
@@ -6167,7 +6172,7 @@
   },
   "robodoxadrez": {
    "first_seen": "2026-11-01",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-26",
    "username": "RoboDoXadrez"
   },
   "robotjfischer": {
@@ -6597,7 +6602,7 @@
   },
   "shamatabot": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-26",
    "username": "ShamataBot"
   },
   "shark-engine": {
@@ -8467,7 +8472,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-26T01:43:22Z",
+  "checked_at": "2026-12-26T02:43:13Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8479,6 +8484,7 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "alarm2001",
    "alexandrya",
    "aliceshiro",
    "alieknek",
@@ -8500,7 +8506,6 @@
    "ascendedbot",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "azchess-1",
    "b0ldpilot",
    "baby_eubos",
@@ -8533,6 +8538,7 @@
    "bretemabot",
    "brs-nano",
    "bubblebot2",
+   "buddyone-v4",
    "caesarbot",
    "calibanbot",
    "calvinbot9000",
@@ -8547,7 +8553,6 @@
    "checkmatev2",
    "checkmatex1",
    "chengine_rookery",
-   "chess_set_manager",
    "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
@@ -8630,6 +8635,7 @@
    "flipperstheseal",
    "flounderbot",
    "flower-queen",
+   "fluffy_kitsune",
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
@@ -8718,7 +8724,6 @@
    "likeawizard-bot",
    "lilitbot",
    "little-0",
-   "littleply",
    "llmate",
    "louischess48-6k",
    "lukebot",
@@ -8749,7 +8754,6 @@
    "mate-in-thirty",
    "mate-in-twenty",
    "mate1-bot",
-   "matemakingmachine",
    "matmoi",
    "mayflyengine",
    "mcdonalds1955",
@@ -8771,6 +8775,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "museplayschess",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8778,6 +8783,7 @@
    "neryba",
    "neurosocute",
    "nexastrat",
+   "nhm-bot",
    "nibbleknight",
    "nice_bot",
    "nichteliasbot",
@@ -8815,7 +8821,6 @@
    "perl-gigachess",
    "philidor-142m",
    "philidra",
-   "philiengine",
    "pi0w",
    "piebot",
    "piglet_engine",
@@ -8830,11 +8835,13 @@
    "puisne",
    "pulsepatzer",
    "pzchessbot",
+   "queensgambot",
    "quirkafleeg-pc",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
+   "r4033",
    "rachiep",
    "radianceengine",
    "raspfish",
@@ -8846,6 +8853,7 @@
    "renegadeengine",
    "resolutebot",
    "rilke1999",
+   "robodoxadrez",
    "rodrisala-bot",
    "rookiemaia",
    "rookrusty",
@@ -8868,9 +8876,11 @@
    "scipio-bot",
    "seitogakatsu",
    "shallowredbot",
+   "shamatabot",
    "sharprustic",
    "sharptools",
    "shrevenbot",
+   "sigmanano",
    "silasly",
    "silitho",
    "sim3million",
@@ -8898,7 +8908,6 @@
    "stonechessgo",
    "streamervschat",
    "stroberibot",
-   "strongestuncertainty",
    "stronggoliath",
    "stupidfishbotbydscs",
    "styx_reckless",
