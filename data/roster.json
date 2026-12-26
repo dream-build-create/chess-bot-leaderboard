@@ -2702,7 +2702,7 @@
   },
   "fpga-chess": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-26",
    "username": "fpga-chess"
   },
   "fpga_bot": {
@@ -2837,7 +2837,7 @@
   },
   "ghidorah_x": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-26",
    "username": "Ghidorah_X"
   },
   "gianglmao": {
@@ -3009,6 +3009,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-11-08",
    "username": "GroshBoss"
+  },
+  "groundfish": {
+   "first_seen": "2026-12-26",
+   "last_online": "2026-12-26",
+   "username": "GroundFish"
   },
   "gryndor": {
    "first_seen": "2026-10-11",
@@ -3272,7 +3277,7 @@
   },
   "ihsan-bot": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-26",
    "username": "Ihsan-BOT"
   },
   "ilcorvochess": {
@@ -3807,7 +3812,7 @@
   },
   "kleobot87": {
    "first_seen": "2026-12-09",
-   "last_online": "2026-12-15",
+   "last_online": "2026-12-26",
    "username": "kleobot87"
   },
   "klevai": {
@@ -5782,7 +5787,7 @@
   },
   "power_stone": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-26",
    "username": "Power_Stone"
   },
   "practice_me": {
@@ -6342,7 +6347,7 @@
   },
   "rustintherain": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-26",
    "username": "RustInTheRain"
   },
   "rustynnue-bot": {
@@ -8497,7 +8502,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-26T13:43:13Z",
+  "checked_at": "2026-12-26T14:43:11Z",
   "ids": [
    "aaronsengine",
    "abirbot",
@@ -8529,7 +8534,6 @@
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8543,6 +8547,7 @@
    "bhaaibot",
    "bitarena",
    "bitbitbot",
+   "black-icebot",
    "blobfish-bot",
    "bluemoonbot",
    "blujay-bot",
@@ -8560,7 +8565,6 @@
    "bretemabot",
    "brs-nano",
    "bubblebot2",
-   "buddyone-v4",
    "caesarbot",
    "calibanbot",
    "calvinbot9000",
@@ -8600,7 +8604,6 @@
    "clrsrc_lc0",
    "colinbot",
    "confidencebuilder",
-   "consolechessdev",
    "cookiebot711",
    "craftyuci",
    "croco_bot",
@@ -8628,8 +8631,10 @@
    "demen100ns-bot",
    "devchessplayer-bot",
    "devilfish3030",
+   "devilfishalpha",
    "devilfishbot",
    "devilfishzero",
+   "devilfishzerotwo",
    "diogenes-bot",
    "disrespect_fish",
    "dravox",
@@ -8657,6 +8662,7 @@
    "flipperstheseal",
    "flounderbot",
    "flower-queen",
+   "fpga-chess",
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
@@ -8665,6 +8671,7 @@
    "gazihamle",
    "geotsibot",
    "germaz",
+   "ghidorah_x",
    "giffibot",
    "gnu4u",
    "goldfish-engine",
@@ -8674,8 +8681,10 @@
    "grail-bot",
    "grapechessengine",
    "grindfish",
+   "groundfish",
    "gryndor",
    "halcyonbot",
+   "hardrok",
    "homoludensbot",
    "hordecasualbot",
    "humaia",
@@ -8685,8 +8694,8 @@
    "hustler_5mb",
    "hynobiuschess",
    "hyperopic",
-   "hypersion",
    "icarus-bot",
+   "ihsan-bot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
@@ -8694,7 +8703,6 @@
    "io-bot",
    "ircaemnsu",
    "iris-engine",
-   "ironrook_bot",
    "isacrificeitall",
    "iskelt-corax",
    "jangine",
@@ -8721,6 +8729,7 @@
    "kingbobiv",
    "kirinchessbot",
    "klak_engine",
+   "kleobot87",
    "koi_engine",
    "kolmato",
    "kopyto_dev",
@@ -8755,7 +8764,6 @@
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
-   "macbotitsmagic",
    "maello_bot",
    "mahixbot",
    "maia1",
@@ -8786,6 +8794,7 @@
    "mega-noob-bot",
    "melsh_bot",
    "michaamateurbot",
+   "miguelv2_bot",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -8799,7 +8808,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8807,8 +8815,6 @@
    "neurosocute",
    "newengine2022",
    "nexastrat",
-   "next_uzbek",
-   "nhm-bot",
    "nibbleknight",
    "nice_bot",
    "nichteliasbot",
@@ -8855,6 +8861,7 @@
    "plumbot",
    "ponderbot",
    "potential_engine",
+   "power_stone",
    "prokopakop",
    "prosperobot",
    "psion-chess",
@@ -8888,10 +8895,10 @@
    "rudim-bot",
    "rule-bot",
    "rust-in-pieces-nnue",
+   "rustintherain",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
-   "saherator",
    "saleybot",
    "sargon-1ply",
    "sargon-2ply",
@@ -8915,7 +8922,6 @@
    "simplechessengine",
    "simpleeval",
    "slate-engine",
-   "sleepish",
    "smartysprout",
    "solobot",
    "spiderbotchess",
@@ -8961,7 +8967,6 @@
    "togaii",
    "tomasdfgh",
    "topasbot",
-   "torombot",
    "traductus_chess_bot",
    "trainer-bot",
    "trenerhetman",
