@@ -27,7 +27,7 @@
   },
   "abcd_engine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "abcd_engine"
   },
   "abdcebot": {
@@ -407,7 +407,7 @@
   },
   "arsbot": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-27",
    "username": "ArsBot"
   },
   "arsenic_bot": {
@@ -2362,7 +2362,7 @@
   },
   "epimetheusbot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-27",
    "username": "EpimetheusBot"
   },
   "epo_5_chess_engine": {
@@ -3122,7 +3122,7 @@
   },
   "hefeijiuyou": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "HefeiJiuyou"
   },
   "hefeisanyou": {
@@ -5667,7 +5667,7 @@
   },
   "philiengine": {
    "first_seen": "2026-12-04",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "PhiliEngine"
   },
   "phoenix3-1": {
@@ -6012,7 +6012,7 @@
   },
   "r4033": {
    "first_seen": "2026-11-27",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "R4033"
   },
   "rachiep": {
@@ -7970,6 +7970,11 @@
    "last_online": "2026-12-27",
    "username": "vanibot"
   },
+  "vap0rz": {
+   "first_seen": "2026-12-27",
+   "last_online": "2026-12-27",
+   "username": "Vap0rz"
+  },
   "variantsbot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-27",
@@ -8542,8 +8547,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-27T01:43:11Z",
+  "checked_at": "2026-12-27T02:43:12Z",
   "ids": [
+   "abcd_engine",
    "abirbot",
    "aconcaguabot",
    "aegis-chess-engine",
@@ -8555,7 +8561,6 @@
    "ailenbot",
    "alarm2001",
    "alexandrya",
-   "algoritibot",
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
@@ -8570,13 +8575,12 @@
    "aposeij",
    "arasanx",
    "arkchessbot",
-   "arkiplayschess",
    "arniememorialbot",
+   "arsbot",
    "artidigm_research",
    "athena-chessbot",
    "autodidaxis",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8670,6 +8674,7 @@
    "demen100ns-bot",
    "devchessplayer-bot",
    "devilfish3030",
+   "devilfishalpha",
    "devilfishbot",
    "devilfishzero",
    "devilfishzerotwo",
@@ -8684,6 +8689,7 @@
    "edwardkillick",
    "elexunix_chess_bot",
    "elmichess",
+   "epimetheusbot",
    "erebusbot",
    "escacsgba_1",
    "espercat",
@@ -8721,8 +8727,10 @@
    "grapechessengine",
    "grindfish",
    "gryndor",
+   "gurtandmittens",
    "halcyonbot",
    "hardrok",
+   "hefeijiuyou",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -8754,7 +8762,6 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
-   "jychessbot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
@@ -8763,7 +8770,6 @@
    "kern-0",
    "kestrelchess",
    "kestrelstrike",
-   "ketmonchess",
    "kilochess16",
    "kilochess256",
    "kingbobiv",
@@ -8847,7 +8853,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8866,7 +8871,6 @@
    "nx_horse",
    "o-rei-cx",
    "octarine-bot",
-   "oddsfuture",
    "odonata-bot",
    "officalshadowbot",
    "ojdaw",
@@ -8892,6 +8896,7 @@
    "phalanx-xxv",
    "philidor-142m",
    "philidra",
+   "philiengine",
    "pi0w",
    "piebot",
    "piglet_engine",
@@ -8915,6 +8920,7 @@
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
+   "r4033",
    "rachiep",
    "radianceengine",
    "raspfish",
@@ -9005,7 +9011,6 @@
    "tobyalterego",
    "togaii",
    "tomasdfgh",
-   "tongtongtongsahur",
    "topasbot",
    "traductus_chess_bot",
    "trainer-bot",
@@ -9028,9 +9033,9 @@
    "uxugin-bot",
    "v7p3r_bot",
    "vanibot",
+   "vap0rz",
    "variantsbot",
    "vektr64",
-   "veragatanegrabot",
    "vezirbot",
    "vic98lg",
    "vicentlittle",
