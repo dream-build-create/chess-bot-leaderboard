@@ -325,6 +325,11 @@
    "last_online": "2026-12-27",
    "username": "AOI-Flow"
   },
+  "ap_engine": {
+   "first_seen": "2026-12-27",
+   "last_online": "2026-12-27",
+   "username": "ap_engine"
+  },
   "apexbot": {
    "first_seen": "2026-10-25",
    "last_online": "2026-11-14",
@@ -6832,7 +6837,7 @@
   },
   "skybotinok": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "SkyBotinok"
   },
   "sl_tech-bot": {
@@ -8577,7 +8582,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-27T13:43:13Z",
+  "checked_at": "2026-12-27T13:56:20Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8602,6 +8607,7 @@
    "anti-bot",
    "antibotv3-7",
    "aoi-flow",
+   "ap_engine",
    "aposeij",
    "arasanx",
    "arkchessbot",
@@ -8645,7 +8651,6 @@
    "brs-nano",
    "bubblebot2",
    "caesarbot",
-   "cakrawala_x",
    "calibanbot",
    "calvinbot9000",
    "cannotcheckmateme",
@@ -8693,6 +8698,9 @@
    "copiapoa_bot",
    "craftyuci",
    "crapbot",
+   "croco_bot",
+   "croco_little_bot",
+   "crocodile_bot",
    "cschessmsx",
    "dala-1100",
    "dala-1300",
@@ -8702,7 +8710,6 @@
    "dala-900",
    "danerdbot",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -8759,7 +8766,6 @@
    "grapechessengine",
    "grindfish",
    "gryndor",
-   "grzechu86",
    "halcyonbot",
    "homoludensbot",
    "honzovy-sachy",
@@ -8778,6 +8784,7 @@
    "infarchess_bot",
    "insjv-as",
    "instant500elo",
+   "io-bot",
    "ircaemnsu",
    "ironrook_bot",
    "iskelt-corax",
@@ -8817,7 +8824,6 @@
    "learnfish",
    "leelaalien",
    "leelaknightodds",
-   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -8834,7 +8840,6 @@
    "little-0",
    "littlepatricia",
    "llmate",
-   "lloydengine",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8974,7 +8979,6 @@
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "sableengine",
-   "salmaandpeter",
    "sargon-1ply",
    "sargon-2ply",
    "sargon-3ply",
@@ -8996,6 +9000,7 @@
    "simple-bot",
    "simplechessengine",
    "simpleeval",
+   "skybotinok",
    "slate-engine",
    "smartysprout",
    "solobot",
