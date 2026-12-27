@@ -507,7 +507,7 @@
   },
   "azally": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "AZALLY"
   },
   "azchess-1": {
@@ -712,7 +712,7 @@
   },
   "black-icebot": {
    "first_seen": "2026-10-16",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "BLACK-ICEbot"
   },
   "blackeventhorizon": {
@@ -724,6 +724,11 @@
    "first_seen": "2026-11-15",
    "last_online": "2026-11-20",
    "username": "BLACKTEMPO_BOT"
+  },
+  "bleedtheking": {
+   "first_seen": "2026-12-27",
+   "last_online": "2026-12-27",
+   "username": "BleedTheKing"
   },
   "blindpewce": {
    "first_seen": "2026-09-30",
@@ -4687,7 +4692,7 @@
   },
   "miccoengine": {
    "first_seen": "2026-10-29",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-27",
    "username": "MiccoEngine"
   },
   "michaamateurbot": {
@@ -4907,7 +4912,7 @@
   },
   "munzurbot2": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "MunzurBOT2"
   },
   "muonbot": {
@@ -8007,7 +8012,7 @@
   },
   "vezirbot": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-27",
    "username": "VezirBOT"
   },
   "vi-rock-chess": {
@@ -8537,7 +8542,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-27T00:43:13Z",
+  "checked_at": "2026-12-27T01:43:11Z",
   "ids": [
    "abirbot",
    "aconcaguabot",
@@ -8571,6 +8576,7 @@
    "athena-chessbot",
    "autodidaxis",
    "axiom_bot",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8583,6 +8589,8 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
+   "black-icebot",
+   "bleedtheking",
    "blobfish-bot",
    "bluemoonbot",
    "blujay-bot",
@@ -8613,7 +8621,6 @@
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
-   "chess_set_manager",
    "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
@@ -8663,7 +8670,6 @@
    "demen100ns-bot",
    "devchessplayer-bot",
    "devilfish3030",
-   "devilfishalpha",
    "devilfishbot",
    "devilfishzero",
    "devilfishzerotwo",
@@ -8714,9 +8720,7 @@
    "grail-bot",
    "grapechessengine",
    "grindfish",
-   "groot123456",
    "gryndor",
-   "gurtandmittens",
    "halcyonbot",
    "hardrok",
    "homoludensbot",
@@ -8825,6 +8829,7 @@
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
+   "miccoengine",
    "michaamateurbot",
    "miguelv2_bot",
    "milanbot",
@@ -8842,6 +8847,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -9001,7 +9007,6 @@
    "tomasdfgh",
    "tongtongtongsahur",
    "topasbot",
-   "torres3mcu",
    "traductus_chess_bot",
    "trainer-bot",
    "trenerhetman",
@@ -9014,7 +9019,6 @@
    "turochamp-2ply",
    "twitchplayschess67",
    "ultrabrick",
-   "unicorn_attacker",
    "unimark",
    "ursus_bot",
    "usunfish",
@@ -9027,6 +9031,7 @@
    "variantsbot",
    "vektr64",
    "veragatanegrabot",
+   "vezirbot",
    "vic98lg",
    "vicentlittle",
    "vidbot",
