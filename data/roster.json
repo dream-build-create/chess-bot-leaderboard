@@ -437,7 +437,7 @@
   },
   "ashnostromo": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-23",
+   "last_online": "2026-12-27",
    "username": "AshNostromo"
   },
   "ask-aatk-bot": {
@@ -1522,7 +1522,7 @@
   },
   "chromatiquebot": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-27",
    "username": "ChromatiqueBot"
   },
   "chronicgambler": {
@@ -3052,7 +3052,7 @@
   },
   "grzechu86": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-02",
+   "last_online": "2026-12-27",
    "username": "Grzechu86"
   },
   "guitarfish-engine": {
@@ -3387,7 +3387,7 @@
   },
   "ircaemnsu": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "ircaemnsu"
   },
   "iris-engine": {
@@ -4057,7 +4057,7 @@
   },
   "leelamultiposs": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-27",
    "username": "LeelaMultiPoss"
   },
   "leelapieceodds": {
@@ -6477,7 +6477,7 @@
   },
   "salmaandpeter": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-27",
    "username": "SalmaandPeter"
   },
   "saltettorrfisk": {
@@ -7032,7 +7032,7 @@
   },
   "space_bot": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-27",
    "username": "Space_BOT"
   },
   "sparkchessengine": {
@@ -8577,7 +8577,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-27T12:43:14Z",
+  "checked_at": "2026-12-27T13:43:13Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8602,12 +8602,12 @@
    "anti-bot",
    "antibotv3-7",
    "aoi-flow",
-   "apexchess-bot",
    "aposeij",
    "arasanx",
    "arkchessbot",
    "arniememorialbot",
    "artidigm_research",
+   "ashnostromo",
    "athena-chessbot",
    "autodidaxis",
    "axiom_bot",
@@ -8645,6 +8645,7 @@
    "brs-nano",
    "bubblebot2",
    "caesarbot",
+   "cakrawala_x",
    "calibanbot",
    "calvinbot9000",
    "cannotcheckmateme",
@@ -8672,11 +8673,11 @@
    "chessiverse_raak",
    "chessmindbot",
    "chessnet-10m",
-   "chesstango_bot",
    "chesstransformerbot",
    "cheszter",
    "chiral_ebt",
    "chmod-bot",
+   "chromatiquebot",
    "chronicgambler",
    "chuckmate_bot",
    "chuk_of_riga",
@@ -8692,9 +8693,6 @@
    "copiapoa_bot",
    "craftyuci",
    "crapbot",
-   "croco_bot",
-   "croco_little_bot",
-   "crocodile_bot",
    "cschessmsx",
    "dala-1100",
    "dala-1300",
@@ -8703,7 +8701,6 @@
    "dala-700",
    "dala-900",
    "danerdbot",
-   "darkdayonip",
    "darkelectronbot",
    "darkonbot",
    "darkonweakbot",
@@ -8762,6 +8759,7 @@
    "grapechessengine",
    "grindfish",
    "gryndor",
+   "grzechu86",
    "halcyonbot",
    "homoludensbot",
    "honzovy-sachy",
@@ -8780,7 +8778,7 @@
    "infarchess_bot",
    "insjv-as",
    "instant500elo",
-   "io-bot",
+   "ircaemnsu",
    "ironrook_bot",
    "iskelt-corax",
    "jangine",
@@ -8819,6 +8817,7 @@
    "learnfish",
    "leelaalien",
    "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -8867,6 +8866,7 @@
    "matmoi",
    "maybyen",
    "mayflyengine",
+   "mcdonalds1955",
    "mchess-engine",
    "mdbot",
    "mega-noob-bot",
@@ -8888,7 +8888,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8932,7 +8931,6 @@
    "phalanx-xxv",
    "philidor-142m",
    "philidra",
-   "philiengine",
    "pi0w",
    "piebot",
    "piglet_engine",
@@ -8976,6 +8974,7 @@
    "rust-in-pieces-nnue",
    "ryu-ishigori",
    "sableengine",
+   "salmaandpeter",
    "sargon-1ply",
    "sargon-2ply",
    "sargon-3ply",
@@ -9000,6 +8999,7 @@
    "slate-engine",
    "smartysprout",
    "solobot",
+   "space_bot",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -9037,7 +9037,6 @@
    "the_chessmaster_3000",
    "thechessblazer",
    "thunfisch-bot",
-   "tichonps5",
    "tilapiabot",
    "tinyairun",
    "to299d",
@@ -9090,6 +9089,7 @@
    "z-o_aspenlabs",
    "zanak-bot",
    "zhugeliangbot",
+   "zion-bot",
    "zoo_amrica"
   ]
  },
