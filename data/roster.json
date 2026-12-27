@@ -1457,7 +1457,7 @@
   },
   "chessnet-10m": {
    "first_seen": "2026-12-25",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "ChessNet-10M"
   },
   "chessneuralnetwork": {
@@ -1477,7 +1477,7 @@
   },
   "chesstango_bot": {
    "first_seen": "2026-10-10",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "chesstango_bot"
   },
   "chesstitanspro": {
@@ -1582,7 +1582,7 @@
   },
   "claudyengine": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-27",
    "username": "ClaudyEngine"
   },
   "clementyne1": {
@@ -3392,7 +3392,7 @@
   },
   "ironrook_bot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "IronRook_Bot"
   },
   "ironrooks": {
@@ -4622,7 +4622,7 @@
   },
   "mcpotatobot": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-27",
    "username": "MCPotatoBot"
   },
   "mcvoid-bot": {
@@ -7140,6 +7140,11 @@
    "last_online": "2026-11-02",
    "username": "StockFail"
   },
+  "stockfish-lite": {
+   "first_seen": "2026-12-27",
+   "last_online": "2026-12-27",
+   "username": "Stockfish-lite"
+  },
   "stockfish19-bot888": {
    "first_seen": "2026-11-28",
    "last_online": "2026-12-22",
@@ -7252,7 +7257,7 @@
   },
   "stupiditybot": {
    "first_seen": "2026-11-13",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "stupidityBOT"
   },
   "styx-chess": {
@@ -8547,7 +8552,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-27T03:43:14Z",
+  "checked_at": "2026-12-27T04:43:14Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8627,6 +8632,7 @@
    "cheng-4",
    "cheng-4-nn",
    "chengine_rookery",
+   "chess_set_manager",
    "chessbook-1",
    "chessbotbuddy",
    "chesschildren",
@@ -8635,6 +8641,8 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
+   "chessnet-10m",
+   "chesstango_bot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -8644,6 +8652,7 @@
    "cinder-bot",
    "ck-nnue",
    "classical-leela",
+   "claudyengine",
    "cloudia-chess",
    "clrsrc_lc0",
    "colinbot",
@@ -8703,16 +8712,13 @@
    "felipe_bot_53",
    "fetacompli",
    "fischerzeroengine",
-   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
-   "fluffy_kitsune",
    "fpga-chess",
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
-   "gambitonlybot",
    "garbobot",
    "gazihamle",
    "geotsibot",
@@ -8748,6 +8754,7 @@
    "insjv-as",
    "instant500elo",
    "io-bot",
+   "ironrook_bot",
    "iskelt-corax",
    "jangine",
    "jass_b628",
@@ -8763,7 +8770,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "karpsen",
    "kebnebot",
    "kern-0",
@@ -8792,6 +8798,7 @@
    "leelarookodds",
    "leelatroll",
    "leelonardo",
+   "legotechniccontrolpl",
    "lentuschess",
    "less_than_one",
    "levymaia",
@@ -8831,6 +8838,7 @@
    "matmoi",
    "mcdonalds1955",
    "mchess-engine",
+   "mcpotatobot",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -8852,6 +8860,7 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8913,7 +8922,6 @@
    "ptit-biscuit",
    "puisne",
    "pulsepatzer",
-   "pypassant",
    "pzchessbot",
    "queensgambot",
    "quirkafleeg-zx128k",
@@ -8921,7 +8929,6 @@
    "quirkafleeg-zxnext",
    "r0bspierre",
    "r4033",
-   "rachiep",
    "radianceengine",
    "raspfish",
    "rastahippo",
@@ -8929,7 +8936,6 @@
    "raven030",
    "ravenengine",
    "rdtchessbot",
-   "redboostersbot",
    "renegadeengine",
    "resolutebot",
    "rilke1999",
@@ -8979,6 +8985,7 @@
    "stoatbot",
    "stockcotsfish",
    "stockdory",
+   "stockfish-lite",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
@@ -8986,6 +8993,7 @@
    "streamervschat",
    "stroberibot",
    "stupidfishbotbydscs",
+   "stupiditybot",
    "styx_reckless",
    "subject_ayanokoji",
    "subnorbot",
@@ -9032,12 +9040,9 @@
    "uxugin-bot",
    "v7p3r_bot",
    "vanibot",
-   "vap0rz",
    "variantsbot",
    "vektr64",
-   "veragatanegrabot",
    "vezirbot",
-   "vic98lg",
    "vicentlittle",
    "vidbot",
    "viet-ai",
