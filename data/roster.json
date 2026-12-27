@@ -3127,7 +3127,7 @@
   },
   "hefeisanyou": {
    "first_seen": "2026-11-15",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "HefeiSanyou"
   },
   "hipogula": {
@@ -3342,7 +3342,7 @@
   },
   "infarchess_bot": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "INFARCHESS_BOT"
   },
   "insjv-as": {
@@ -3507,7 +3507,7 @@
   },
   "jess-hyperbullet": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-24",
+   "last_online": "2026-12-27",
    "username": "jess-hyperbullet"
   },
   "jester7777": {
@@ -5877,7 +5877,7 @@
   },
   "prometheus_truce": {
    "first_seen": "2026-10-05",
-   "last_online": "2026-12-19",
+   "last_online": "2026-12-27",
    "username": "PROMETHEUS_TRUCE"
   },
   "prosperobot": {
@@ -7462,12 +7462,12 @@
   },
   "tente-v2": {
    "first_seen": "2026-11-09",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "Tente-V2"
   },
   "tente8x": {
    "first_seen": "2026-10-27",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "Tente8x"
   },
   "terconari": {
@@ -8337,7 +8337,7 @@
   },
   "xalphachess": {
    "first_seen": "2026-12-23",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-27",
    "username": "xAlphaChess"
   },
   "xen-0": {
@@ -8530,6 +8530,11 @@
    "last_online": "2026-12-26",
    "username": "Zoo_amrica"
   },
+  "zugzwang_ru": {
+   "first_seen": "2026-12-27",
+   "last_online": "2026-12-27",
+   "username": "Zugzwang_ru"
+  },
   "zuhammet": {
    "first_seen": "2026-10-28",
    "last_online": "2026-12-13",
@@ -8552,7 +8557,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-27T05:43:13Z",
+  "checked_at": "2026-12-27T06:30:21Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8582,13 +8587,11 @@
    "arasanx",
    "arkchessbot",
    "arniememorialbot",
-   "arsbot",
    "arsenic_bot",
    "artidigm_research",
    "athena-chessbot",
    "autodidaxis",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8686,7 +8689,6 @@
    "devilfishalpha",
    "devilfishbot",
    "devilfishzero",
-   "devilfishzerotwo",
    "diogenes-bot",
    "disrespect_fish",
    "dravox",
@@ -8694,7 +8696,6 @@
    "drewschessmachine",
    "duchessai",
    "duckchessengine",
-   "easternknightbot",
    "edwardkillick",
    "elexunix_chess_bot",
    "elmichess",
@@ -8733,8 +8734,10 @@
    "grapechessengine",
    "grindfish",
    "gryndor",
+   "gurtandmittens",
    "halcyonbot",
    "hefeijiuyou",
+   "hefeisanyou",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -8750,6 +8753,7 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "infarchess_bot",
    "insjv-as",
    "instant500elo",
    "io-bot",
@@ -8758,6 +8762,7 @@
    "jangine",
    "jass_b628",
    "jaxman_n",
+   "jess-hyperbullet",
    "jibbby",
    "jjugle",
    "joan_clone",
@@ -8783,7 +8788,6 @@
    "kolmato",
    "kopyto_dev",
    "kybot",
-   "l1nc3",
    "lamprook",
    "lantern_version01",
    "laoch-vi",
@@ -8914,6 +8918,7 @@
    "ponderbot",
    "potential_engine",
    "prokopakop",
+   "prometheus_truce",
    "pruningbot",
    "pseudo-0",
    "pseudo-1",
@@ -8923,7 +8928,6 @@
    "pulsepatzer",
    "pzchessbot",
    "queensgambot",
-   "quirkafleeg-pc",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -8966,7 +8970,6 @@
    "seitogakatsu",
    "sharprustic",
    "sharptools",
-   "shimmie",
    "shrevenbot",
    "silasly",
    "silitho",
@@ -9007,6 +9010,8 @@
    "t1n1",
    "tandavbot",
    "taudambot",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "thechessblazer",
@@ -9043,7 +9048,6 @@
    "vektr64",
    "veragatanegrabot",
    "vezirbot",
-   "vic98lg",
    "vicentlittle",
    "vidbot",
    "viet-ai",
@@ -9052,7 +9056,6 @@
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
-   "walleye_bot",
    "walpurti",
    "wannalearnbot",
    "weiawaga",
@@ -9060,12 +9063,14 @@
    "wizard_bot",
    "worstfish",
    "wustite",
+   "xalphachess",
    "xen-0",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
    "zanak-bot",
-   "zhugeliangbot"
+   "zhugeliangbot",
+   "zugzwang_ru"
   ]
  },
  "schema_version": 1
