@@ -1747,7 +1747,7 @@
   },
   "copiapoa_bot": {
    "first_seen": "2026-12-21",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "Copiapoa_BOT"
   },
   "copycat-bot": {
@@ -3232,7 +3232,7 @@
   },
   "hordecasualbot": {
    "first_seen": "2026-12-19",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "HordeCasualBot"
   },
   "hornetbot": {
@@ -3367,7 +3367,7 @@
   },
   "ilerdabot": {
    "first_seen": "2026-11-10",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "IlerdaBot"
   },
   "illuminachessengine": {
@@ -4105,6 +4105,11 @@
    "last_online": "2026-12-16",
    "username": "LeelaChessTest"
   },
+  "leelafullsend": {
+   "first_seen": "2026-12-28",
+   "last_online": "2026-12-28",
+   "username": "LeelaFullSend"
+  },
   "leelajester": {
    "first_seen": "2026-09-28",
    "last_online": "2026-12-19",
@@ -4554,6 +4559,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-09-29",
    "username": "MaiaTrap"
+  },
+  "makaluengine": {
+   "first_seen": "2026-12-28",
+   "last_online": "2026-12-28",
+   "username": "MakaluEngine"
   },
   "makechessbetter": {
    "first_seen": "2026-09-28",
@@ -5187,7 +5197,7 @@
   },
   "newengine2022": {
    "first_seen": "2026-10-06",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "newengine2022"
   },
   "newtsbot": {
@@ -5307,7 +5317,7 @@
   },
   "nmai252withnnue": {
    "first_seen": "2026-12-25",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "nmai252withnnue"
   },
   "nnueandthevoices": {
@@ -5659,6 +5669,11 @@
    "first_seen": "2026-09-27",
    "last_online": "2026-12-16",
    "username": "pawny_bot"
+  },
+  "paytrizz": {
+   "first_seen": "2026-12-28",
+   "last_online": "2026-12-28",
+   "username": "Paytrizz"
   },
   "pcma1_0_0": {
    "first_seen": "2026-12-08",
@@ -7712,7 +7727,7 @@
   },
   "tinyairun": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "tinyairun"
   },
   "tinynnue-bot": {
@@ -8667,7 +8682,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-28T10:43:14Z",
+  "checked_at": "2026-12-28T12:43:13Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8679,8 +8694,8 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
-   "alarm2001",
    "alexandrya",
+   "algoritibot",
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
@@ -8698,12 +8713,8 @@
    "artidigm_research",
    "ashasevidence",
    "ashnostromo",
-   "astenehbot",
    "athena-chessbot",
-   "autodidaxis",
    "axiom-engine",
-   "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8737,7 +8748,6 @@
    "buddyone-v4",
    "cadabrabot",
    "caesarbot",
-   "cakrawala_x",
    "calvinbot9000",
    "cannotcheckmateme",
    "canopychess",
@@ -8754,7 +8764,6 @@
    "chessai4f",
    "chessbook-1",
    "chesschildren",
-   "chessdirbek",
    "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
@@ -8774,8 +8783,9 @@
    "clrsrc_lc0",
    "colinbot",
    "confidencebuilder",
-   "connieputer",
    "cookiebot711",
+   "copiapoa_bot",
+   "cordmass",
    "craftyuci",
    "crapbot",
    "croco_bot",
@@ -8823,7 +8833,6 @@
    "esperengine",
    "esperimental",
    "eubos",
-   "evilmittensbot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -8831,6 +8840,7 @@
    "felipe_bot_53",
    "fetacompli",
    "fischerzeroengine",
+   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
    "friedchess-bot",
@@ -8847,7 +8857,6 @@
    "goopis",
    "gortbot",
    "grail-bot",
-   "grapechessengine",
    "grindfish",
    "gryndor",
    "hackerchessbot",
@@ -8855,15 +8864,16 @@
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
+   "hordecasualbot",
    "humaia",
    "humaia-strong",
-   "humantrainedbot",
    "hustler_1mb",
    "hustler_2mb",
    "hustler_5mb",
    "hynobiuschess",
    "hyperopic",
    "icarus-bot",
+   "ilerdabot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
@@ -8905,6 +8915,7 @@
    "laura-bot",
    "learnfish",
    "leelaalien",
+   "leelafullsend",
    "leelaknightodds",
    "leelapieceodds",
    "leelaqueenforknight",
@@ -8913,7 +8924,6 @@
    "leelarookodds",
    "leelatroll",
    "leelonardo",
-   "legotechniccontrolpl",
    "lentuschess",
    "levymaia",
    "likeawizard-bot",
@@ -8921,6 +8931,7 @@
    "lilitbot",
    "little-0",
    "littlepatricia",
+   "lloydengine",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8944,6 +8955,7 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
+   "makaluengine",
    "marsengine",
    "martuni",
    "mate-in-forty",
@@ -8951,11 +8963,8 @@
    "mate-in-twenty",
    "mate1-bot",
    "matmoi",
-   "maybyen",
    "mayflyengine",
-   "mcdonalds1955",
    "mchess-engine",
-   "mcpotatobot",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -8970,6 +8979,7 @@
    "morabandbot",
    "motor-0",
    "mr_sandbar",
+   "mrbeaubeauthebot",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
@@ -8980,13 +8990,16 @@
    "nebubot",
    "negativedepth",
    "neurosocute",
+   "newengine2022",
    "nexastrat",
    "nibbleknight",
    "nice_bot",
    "nichteliasbot",
    "nickdrohan",
+   "nightmarerockstar",
    "nilatacbot",
    "nimbus-engine",
+   "nmai252withnnue",
    "nnueisaura",
    "noabot",
    "notropis",
@@ -9000,7 +9013,6 @@
    "onechessbot",
    "openingsbot",
    "ovaltable",
-   "oyasumuse",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -9011,6 +9023,7 @@
    "pawn_git",
    "pawnopenings",
    "pawnrobot",
+   "paytrizz",
    "peacemaker-0_0",
    "peachfruit",
    "peckmatebot",
@@ -9034,6 +9047,7 @@
    "ptit-biscuit",
    "puisne",
    "pulsepatzer",
+   "pypassant",
    "pzchessbot",
    "queensgambot",
    "quirkafleeg-pc",
@@ -9042,6 +9056,7 @@
    "quirkafleeg-zxnext",
    "r0bspierre",
    "r4033",
+   "rachiep",
    "radianceengine",
    "raspfish",
    "rastahippo",
@@ -9063,7 +9078,6 @@
    "ryu-ishigori",
    "s1hn",
    "sableengine",
-   "saleybot",
    "sargon-1ply",
    "sargon-2ply",
    "sargon-3ply",
@@ -9128,6 +9142,7 @@
    "throrbjorn",
    "thunfisch-bot",
    "tilapiabot",
+   "tinyairun",
    "to299d",
    "togaii",
    "tomasdfgh",
