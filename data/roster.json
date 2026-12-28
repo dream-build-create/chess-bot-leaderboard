@@ -1052,7 +1052,7 @@
   },
   "buddyone-v4": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-28",
    "username": "BuddyOne-V4"
   },
   "bufffishnet": {
@@ -1467,7 +1467,7 @@
   },
   "chessmind123vip": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-28",
    "username": "ChessMind123Vip"
   },
   "chessmind_bot": {
@@ -3102,7 +3102,7 @@
   },
   "hackerchessbot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-11-24",
+   "last_online": "2026-12-28",
    "username": "HackerChessBot"
   },
   "halcyonbot": {
@@ -3952,7 +3952,7 @@
   },
   "kruguer_engine": {
    "first_seen": "2026-10-18",
-   "last_online": "2026-12-11",
+   "last_online": "2026-12-28",
    "username": "Kruguer_Engine"
   },
   "kulubot": {
@@ -7347,7 +7347,7 @@
   },
   "subnorchess": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-28",
    "username": "subnorchess"
   },
   "succulent-bot": {
@@ -8632,7 +8632,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-28T02:43:14Z",
+  "checked_at": "2026-12-28T03:43:29Z",
   "ids": [
    "abirbot",
    "aconcaguabot",
@@ -8660,6 +8660,7 @@
    "aposeij",
    "arasanx",
    "arkchessbot",
+   "arkiplayschess",
    "arniememorialbot",
    "artidigm_research",
    "ashasevidence",
@@ -8667,11 +8668,11 @@
    "athena-chessbot",
    "autodidaxis",
    "axiom_bot",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
-   "batyarapro",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -8681,7 +8682,6 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
-   "black-icebot",
    "blobfish-bot",
    "bluemoonbot",
    "blujay-bot",
@@ -8699,9 +8699,9 @@
    "bretemabot",
    "brs-nano",
    "bubblebot2",
+   "buddyone-v4",
    "cadabrabot",
    "caesarbot",
-   "cakrawala_x",
    "calibanbot",
    "calvinbot9000",
    "cannotcheckmateme",
@@ -8720,6 +8720,7 @@
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
+   "chessmind123vip",
    "chessmindbot",
    "chesstango_bot",
    "cheszter",
@@ -8788,7 +8789,6 @@
    "fatihbot",
    "felipe_bot_53",
    "fetacompli",
-   "firebrand1-0",
    "fischerzeroengine",
    "fivedollarmcu",
    "flounderbot",
@@ -8814,6 +8814,7 @@
    "grindfish",
    "gryndor",
    "gurtandmittens",
+   "hackerchessbot",
    "halcyonbot",
    "hardrok",
    "homoludensbot",
@@ -8850,17 +8851,17 @@
    "karpsen",
    "kebnebot",
    "kern-0",
-   "kestrel_bot",
    "kestrelchess",
    "kestrelenginebot",
    "kestrelstrike",
    "kilochess16",
    "kilochess256",
-   "kingbobiv",
    "kirinchessbot",
+   "kittyenginev5",
    "klak_engine",
    "koi_engine",
    "kopyto_dev",
+   "kruguer_engine",
    "kybot",
    "l1nc3",
    "lamprook",
@@ -8887,7 +8888,6 @@
    "little-0",
    "littlepatricia",
    "llmate",
-   "lloydengine",
    "louischess48-6k",
    "lukebot",
    "luminexbot",
@@ -8921,6 +8921,7 @@
    "maybyen",
    "mayflyengine",
    "mcdonalds1955",
+   "mchess-engine",
    "mcpotatobot",
    "mdbot",
    "mega-noob-bot",
@@ -9002,6 +9003,7 @@
    "pypassant",
    "pzchessbot",
    "queensgambot",
+   "quirkafleeg-pc",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -9060,10 +9062,8 @@
    "springerbot",
    "squarefish-900",
    "stardustengine",
-   "stargazerengine",
    "stickshark99",
    "stoatbot",
-   "stockcotsfish",
    "stockdory",
    "stockfish-lite",
    "stockfishlowdepth",
@@ -9076,6 +9076,7 @@
    "stupidfishbotbydscs",
    "styx_reckless",
    "subject_ayanokoji",
+   "subnorchess",
    "sudo12345",
    "sunfish-engine",
    "sunfish-nnue-engine",
@@ -9121,7 +9122,6 @@
    "vap0rz",
    "variantsbot",
    "vektr64",
-   "veragatanegrabot",
    "vic98lg",
    "vicentlittle",
    "vidbot",
