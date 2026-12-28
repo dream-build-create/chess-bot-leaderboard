@@ -122,7 +122,7 @@
   },
   "ai-archer": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "AI-Archer"
   },
   "ai-con": {
@@ -1424,6 +1424,11 @@
    "first_seen": "2026-12-21",
    "last_online": "2026-12-22",
    "username": "chesscorpus-org"
+  },
+  "chessdirbek": {
+   "first_seen": "2026-12-28",
+   "last_online": "2026-12-28",
+   "username": "chessdirbek"
   },
   "chessebot": {
    "first_seen": "2026-12-19",
@@ -3552,7 +3557,7 @@
   },
   "jess-hyperbullet": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "jess-hyperbullet"
   },
   "jester7777": {
@@ -5097,7 +5102,7 @@
   },
   "neetroc-bot": {
    "first_seen": "2026-11-26",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-28",
    "username": "neetroc-bot"
   },
   "negabot": {
@@ -6737,7 +6742,7 @@
   },
   "shamatabot": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-28",
    "username": "ShamataBot"
   },
   "shark-engine": {
@@ -8647,7 +8652,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-28T07:21:10Z",
+  "checked_at": "2026-12-28T07:43:22Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8656,6 +8661,7 @@
    "aetherbot",
    "aethertal_bot",
    "aggressivestockfish",
+   "ai-archer",
    "ai-con",
    "ailedbot",
    "ailenbot",
@@ -8683,6 +8689,7 @@
    "autodidaxis",
    "axiom-engine",
    "axiom_bot",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8699,7 +8706,6 @@
    "bitbitbot",
    "blobfish-bot",
    "bluemoonbot",
-   "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -8718,7 +8724,6 @@
    "cadabrabot",
    "caesarbot",
    "cakrawala_x",
-   "calibanbot",
    "calvinbot9000",
    "cannotcheckmateme",
    "canopychess",
@@ -8733,6 +8738,8 @@
    "chess_set_manager",
    "chessbook-1",
    "chesschildren",
+   "chessdirbek",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8752,6 +8759,7 @@
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8765,7 +8773,6 @@
    "dala-900",
    "danerdbot",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -8784,7 +8791,6 @@
    "diogenes-bot",
    "disrespect_fish",
    "dravox",
-   "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
    "duckchessengine",
@@ -8827,6 +8833,7 @@
    "grapechessengine",
    "grindfish",
    "gryndor",
+   "gurtandmittens",
    "hackerchessbot",
    "halcyonbot",
    "homoludensbot",
@@ -8851,6 +8858,7 @@
    "jangine",
    "jass_b628",
    "jaxman_n",
+   "jess-hyperbullet",
    "jjugle",
    "joan_clone",
    "joey_chessengine",
@@ -8952,11 +8960,11 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "neetroc-bot",
    "negativedepth",
    "neurosocute",
    "nexastrat",
@@ -8996,7 +9004,6 @@
    "peppermintpatty",
    "perl-gigachess",
    "phalanx-xxv",
-   "philidor-142m",
    "philidra",
    "pi0w",
    "piebot",
@@ -9037,7 +9044,6 @@
    "rookiemaia",
    "rookrusty",
    "rosaliaxadrez",
-   "rubyai",
    "rudim-bot",
    "rule-bot",
    "rust-in-pieces-nnue",
@@ -9056,6 +9062,7 @@
    "seirawan-system-bot",
    "seitogakatsu",
    "shahmatbot",
+   "shamatabot",
    "sharkfishinfo",
    "sharprustic",
    "sharptools",
@@ -9116,7 +9123,6 @@
    "trainer-bot",
    "trenerhetman",
    "trident-bot",
-   "trinculobot",
    "troutbot",
    "turk_gambit",
    "turkjs",
@@ -9153,7 +9159,6 @@
    "wizard_bot",
    "worstfish",
    "wustite",
-   "xalphachess",
    "xen-0",
    "yuligpro5",
    "yumei_1",
