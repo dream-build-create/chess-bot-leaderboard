@@ -500,6 +500,11 @@
    "last_online": "2026-12-28",
    "username": "Autodidaxis"
   },
+  "axiom-engine": {
+   "first_seen": "2026-12-28",
+   "last_online": "2026-12-28",
+   "username": "axiom-engine"
+  },
   "axiom_bot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-12-28",
@@ -2482,7 +2487,7 @@
   },
   "evilmittensbot": {
    "first_seen": "2026-12-26",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "EvilMittensBot"
   },
   "evilsmooch": {
@@ -5287,7 +5292,7 @@
   },
   "nnueisaura": {
    "first_seen": "2026-11-22",
-   "last_online": "2026-12-18",
+   "last_online": "2026-12-28",
    "username": "NnueIsAura"
   },
   "nnuepointerengine": {
@@ -7727,7 +7732,7 @@
   },
   "tongtongtongsahur": {
    "first_seen": "2026-12-24",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "tongtongtongsahur"
   },
   "tonyengine": {
@@ -7752,7 +7757,7 @@
   },
   "torres3mcu": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "torreS3MCU"
   },
   "traductus_chess_bot": {
@@ -8632,7 +8637,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-28T03:43:29Z",
+  "checked_at": "2026-12-28T04:43:14Z",
   "ids": [
    "abirbot",
    "aconcaguabot",
@@ -8667,12 +8672,14 @@
    "ashnostromo",
    "athena-chessbot",
    "autodidaxis",
+   "axiom-engine",
    "axiom_bot",
    "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
+   "batyarapro",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -8686,7 +8693,6 @@
    "bluemoonbot",
    "blujay-bot",
    "blundermind-01",
-   "blundermind-m3",
    "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
@@ -8695,7 +8701,6 @@
    "bot5551",
    "bot_adario",
    "bottios",
-   "boudiccazero",
    "bretemabot",
    "brs-nano",
    "bubblebot2",
@@ -8714,13 +8719,13 @@
    "charibot",
    "cheng-4",
    "cheng-4-nn",
+   "chess_set_manager",
    "chessbook-1",
    "chesschildren",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
-   "chessmind123vip",
    "chessmindbot",
    "chesstango_bot",
    "cheszter",
@@ -8783,12 +8788,14 @@
    "esperengine",
    "esperimental",
    "eubos",
+   "evilmittensbot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
    "fatihbot",
    "felipe_bot_53",
    "fetacompli",
+   "firebrand1-0",
    "fischerzeroengine",
    "fivedollarmcu",
    "flounderbot",
@@ -8847,7 +8854,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "karpsen",
    "kebnebot",
    "kern-0",
@@ -8861,9 +8867,7 @@
    "klak_engine",
    "koi_engine",
    "kopyto_dev",
-   "kruguer_engine",
    "kybot",
-   "l1nc3",
    "lamprook",
    "lantern_version01",
    "latrunculi-bot",
@@ -8879,7 +8883,6 @@
    "leelarookodds",
    "leelatroll",
    "leelonardo",
-   "legotechniccontrolpl",
    "lentuschess",
    "less_than_one",
    "levymaia",
@@ -8922,7 +8925,6 @@
    "mayflyengine",
    "mcdonalds1955",
    "mchess-engine",
-   "mcpotatobot",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -8955,6 +8957,7 @@
    "nickdrohan",
    "nilatacbot",
    "nimbus-engine",
+   "nnueisaura",
    "noabot",
    "notropis",
    "nx_horse",
@@ -8984,7 +8987,6 @@
    "peppermintpatty",
    "perl-gigachess",
    "phalanx-xxv",
-   "philidor-142m",
    "philidra",
    "pi0w",
    "piebot",
@@ -9097,7 +9099,9 @@
    "to299d",
    "togaii",
    "tomasdfgh",
+   "tongtongtongsahur",
    "topasbot",
+   "torres3mcu",
    "traductus_chess_bot",
    "trainer-bot",
    "trenerhetman",
@@ -9122,6 +9126,7 @@
    "vap0rz",
    "variantsbot",
    "vektr64",
+   "veragatanegrabot",
    "vic98lg",
    "vicentlittle",
    "vidbot",
