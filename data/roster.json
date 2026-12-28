@@ -162,7 +162,7 @@
   },
   "alarm2001": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "Alarm2001"
   },
   "alehkine_cat": {
@@ -437,7 +437,7 @@
   },
   "ashasevidence": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-11-20",
+   "last_online": "2026-12-28",
    "username": "ashasevidence"
   },
   "ashnostromo": {
@@ -557,7 +557,7 @@
   },
   "barbabrancabot": {
    "first_seen": "2026-12-09",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "BarbaBrancaBot"
   },
   "battlebornthe1st": {
@@ -2622,7 +2622,7 @@
   },
   "firebrand1-0": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "Firebrand1-0"
   },
   "fischer_bench": {
@@ -3227,12 +3227,12 @@
   },
   "humaia": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "Humaia"
   },
   "humaia-strong": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "Humaia-Strong"
   },
   "humanbotrook": {
@@ -3402,7 +3402,7 @@
   },
   "io-bot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "io-bot"
   },
   "iran_f72": {
@@ -6032,7 +6032,7 @@
   },
   "queensgambot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "QueensGamBOT"
   },
   "quirkafleeg-pc": {
@@ -8632,7 +8632,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-28T01:43:14Z",
+  "checked_at": "2026-12-28T02:43:14Z",
   "ids": [
    "abirbot",
    "aconcaguabot",
@@ -8643,6 +8643,7 @@
    "ai-con",
    "ailedbot",
    "ailenbot",
+   "alarm2001",
    "alexandrya",
    "algoritibot",
    "aliceshiro",
@@ -8659,17 +8660,17 @@
    "aposeij",
    "arasanx",
    "arkchessbot",
-   "arkiplayschess",
    "arniememorialbot",
    "artidigm_research",
+   "ashasevidence",
    "ashnostromo",
    "athena-chessbot",
    "autodidaxis",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
+   "barbabrancabot",
    "batyarapro",
    "belzedarian",
    "ben-bot",
@@ -8787,6 +8788,7 @@
    "fatihbot",
    "felipe_bot_53",
    "fetacompli",
+   "firebrand1-0",
    "fischerzeroengine",
    "fivedollarmcu",
    "flounderbot",
@@ -8817,6 +8819,8 @@
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
+   "humaia",
+   "humaia-strong",
    "hustler_1mb",
    "hustler_2mb",
    "hustler_5mb",
@@ -8828,6 +8832,7 @@
    "incipit_bot",
    "insjv-as",
    "instant500elo",
+   "io-bot",
    "iskelt-corax",
    "jangine",
    "jass_b628",
@@ -8853,7 +8858,6 @@
    "kilochess256",
    "kingbobiv",
    "kirinchessbot",
-   "kittyenginev5",
    "klak_engine",
    "koi_engine",
    "kopyto_dev",
@@ -8917,7 +8921,6 @@
    "maybyen",
    "mayflyengine",
    "mcdonalds1955",
-   "mchess-engine",
    "mcpotatobot",
    "mdbot",
    "mega-noob-bot",
@@ -8938,7 +8941,6 @@
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
-   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -8950,7 +8952,6 @@
    "nice_bot",
    "nichteliasbot",
    "nickdrohan",
-   "nightmarerockstar",
    "nilatacbot",
    "nimbus-engine",
    "noabot",
@@ -8985,7 +8986,6 @@
    "philidor-142m",
    "philidra",
    "pi0w",
-   "pichichusautomatico",
    "piebot",
    "piglet_engine",
    "playagainstmybot",
@@ -9001,10 +9001,10 @@
    "pulsepatzer",
    "pypassant",
    "pzchessbot",
+   "queensgambot",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
-   "qweenstorm",
    "r0bspierre",
    "r4033",
    "rachiep",
