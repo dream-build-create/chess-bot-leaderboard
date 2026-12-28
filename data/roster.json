@@ -7,7 +7,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -912,7 +912,7 @@
   },
   "bot_sword_devil": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "Bot_sword_devil"
   },
   "bot_tes": {
@@ -5532,7 +5532,7 @@
   },
   "oyasumuse": {
    "first_seen": "2026-12-20",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-28",
    "username": "oyasumuse"
   },
   "pachetron": {
@@ -6532,7 +6532,7 @@
   },
   "saleybot": {
    "first_seen": "2026-12-14",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "SaleyBot"
   },
   "salmaandpeter": {
@@ -7282,7 +7282,7 @@
   },
   "stormefish": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "Stormefish"
   },
   "straightbot": {
@@ -7972,7 +7972,7 @@
   },
   "uochess": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "uochess"
   },
   "uraniumbot": {
@@ -8427,7 +8427,7 @@
   },
   "x-lyn-dx": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-28",
    "username": "X-LYN-DX"
   },
   "xalphachess": {
@@ -8652,8 +8652,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-28T07:43:22Z",
+  "checked_at": "2026-12-28T08:43:13Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "abirbot",
    "aconcaguabot",
@@ -8661,7 +8662,6 @@
    "aetherbot",
    "aethertal_bot",
    "aggressivestockfish",
-   "ai-archer",
    "ai-con",
    "ailedbot",
    "ailenbot",
@@ -8680,7 +8680,6 @@
    "aoi-flow",
    "aposeij",
    "arkchessbot",
-   "arkiplayschess",
    "arniememorialbot",
    "artidigm_research",
    "ashasevidence",
@@ -8689,7 +8688,6 @@
    "autodidaxis",
    "axiom-engine",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8706,6 +8704,7 @@
    "bitbitbot",
    "blobfish-bot",
    "bluemoonbot",
+   "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -8716,6 +8715,7 @@
    "borkatower",
    "bot5551",
    "bot_adario",
+   "bot_sword_devil",
    "bottios",
    "bretemabot",
    "brs-nano",
@@ -8759,7 +8759,6 @@
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
-   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8791,6 +8790,7 @@
    "diogenes-bot",
    "disrespect_fish",
    "dravox",
+   "drawfish-reborn",
    "drewschessmachine",
    "duchessai",
    "duckchessengine",
@@ -8853,12 +8853,10 @@
    "infarchess_bot",
    "insjv-as",
    "instant500elo",
-   "io-bot",
    "iskelt-corax",
    "jangine",
    "jass_b628",
    "jaxman_n",
-   "jess-hyperbullet",
    "jjugle",
    "joan_clone",
    "joey_chessengine",
@@ -8870,7 +8868,6 @@
    "kahunabot",
    "karl-engine-v1",
    "karpsen",
-   "kebnebot",
    "kern-0",
    "kernelnova",
    "kestrelchess",
@@ -8879,7 +8876,6 @@
    "kilochess256",
    "kirinchessbot",
    "kittyenginev5",
-   "klak_engine",
    "koi_engine",
    "kopyto_dev",
    "kybot",
@@ -8964,7 +8960,6 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "neetroc-bot",
    "negativedepth",
    "neurosocute",
    "nexastrat",
@@ -8987,6 +8982,7 @@
    "onechessbot",
    "openingsbot",
    "ovaltable",
+   "oyasumuse",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -9050,6 +9046,7 @@
    "ryu-ishigori",
    "s1hn",
    "sableengine",
+   "saleybot",
    "sargon-1ply",
    "sargon-2ply",
    "sargon-3ply",
@@ -9088,6 +9085,7 @@
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
+   "stormefish",
    "streamervschat",
    "stroberibot",
    "strongestuncertainty",
@@ -9131,6 +9129,7 @@
    "twitchplayschess67",
    "ultrabrick",
    "unimark",
+   "uochess",
    "ursus_bot",
    "usunfish",
    "usunfish-l0",
@@ -9159,6 +9158,7 @@
    "wizard_bot",
    "worstfish",
    "wustite",
+   "x-lyn-dx",
    "xen-0",
    "yuligpro5",
    "yumei_1",
