@@ -1522,7 +1522,7 @@
   },
   "chessnet-10m": {
    "first_seen": "2026-12-25",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-29",
    "username": "ChessNet-10M"
   },
   "chessneuralnetwork": {
@@ -3487,7 +3487,7 @@
   },
   "ironfang": {
    "first_seen": "2026-10-24",
-   "last_online": "2026-12-25",
+   "last_online": "2026-12-29",
    "username": "Ironfang"
   },
   "ironrook_bot": {
@@ -6857,7 +6857,7 @@
   },
   "shimmie": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-29",
    "username": "shimmie"
   },
   "shiny_engine": {
@@ -8747,7 +8747,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-29T14:43:15Z",
+  "checked_at": "2026-12-29T15:43:15Z",
   "ids": [
    "aaa_bot",
    "aaronsengine",
@@ -8779,13 +8779,13 @@
    "arkchessbot",
    "arniememorialbot",
    "artidigm_research",
-   "ashasevidence",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
+   "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
-   "barbabrancabot",
    "batyarapro",
    "belzedarian",
    "ben-bot",
@@ -8841,6 +8841,7 @@
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
+   "chessnet-10m",
    "chesstransformerbot",
    "cheszter",
    "chiral_ebt",
@@ -8868,6 +8869,7 @@
    "dala-700",
    "dala-900",
    "danerdbot",
+   "darkdayonip",
    "darkelectronbot",
    "darkonbot",
    "darkonweakbot",
@@ -8951,6 +8953,7 @@
    "io-bot",
    "ircaemnsu",
    "iris-engine",
+   "ironfang",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -9033,7 +9036,6 @@
    "mate1-bot",
    "matmoi",
    "mayflyengine",
-   "mcdonalds1955",
    "mchess-engine",
    "mdbot",
    "mega-noob-bot",
@@ -9058,7 +9060,6 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "negativedepth",
    "neryba",
    "neurosocute",
    "newengine2022",
@@ -9099,6 +9100,7 @@
    "peppermintpatty",
    "perl-gigachess",
    "phalanx-xxv",
+   "philidor-142m",
    "philidra",
    "pi0w",
    "picosargon",
@@ -9159,6 +9161,7 @@
    "seitogakatsu",
    "sharprustic",
    "sharptools",
+   "shimmie",
    "shrevenbot",
    "silasly",
    "silitho",
@@ -9207,18 +9210,15 @@
    "thechessblazer",
    "thunfisch-bot",
    "tilapiabot",
-   "tinyairun",
    "to299d",
    "togaii",
    "tomasdfgh",
    "tomokonn",
    "topasbot",
-   "traductus_chess_bot",
    "trainer-bot",
    "trenerhetman",
    "trident-bot",
    "troutbot",
-   "tsundre",
    "turk_gambit",
    "turkastle",
    "turkjs",
@@ -9245,7 +9245,6 @@
    "viet-ai",
    "vietnamesecoffee",
    "virutor",
-   "vnamebotv1",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
@@ -9260,7 +9259,8 @@
    "z-o_aspenlabs",
    "zanak-bot",
    "zhugeliangbot",
-   "zion-bot"
+   "zion-bot",
+   "zoo_amrica"
   ]
  },
  "schema_version": 1
