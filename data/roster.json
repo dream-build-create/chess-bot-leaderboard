@@ -162,7 +162,7 @@
   },
   "ajedrezchamberi": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-29",
    "username": "AjedrezChamberi"
   },
   "alarm2001": {
@@ -549,6 +549,11 @@
    "first_seen": "2026-12-21",
    "last_online": "2026-12-25",
    "username": "b23lrs3qvp4m"
+  },
+  "b4kv": {
+   "first_seen": "2026-12-29",
+   "last_online": "2026-12-29",
+   "username": "B4Kv"
   },
   "baby_eubos": {
    "first_seen": "2026-09-27",
@@ -947,7 +952,7 @@
   },
   "botgravity": {
    "first_seen": "2026-12-09",
-   "last_online": "2026-12-17",
+   "last_online": "2026-12-29",
    "username": "Botgravity"
   },
   "bothev": {
@@ -1292,7 +1297,7 @@
   },
   "chamberiajedrez": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-29",
    "username": "ChamberiAjedrez"
   },
   "chaotong_engine": {
@@ -4147,7 +4152,7 @@
   },
   "leelamultiposs": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "LeelaMultiPoss"
   },
   "leelapieceodds": {
@@ -5167,7 +5172,7 @@
   },
   "negativedepth": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "NegativeDepth"
   },
   "nerachess": {
@@ -7772,7 +7777,7 @@
   },
   "tinyairun": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "tinyairun"
   },
   "tinynnue-bot": {
@@ -8737,7 +8742,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-29T10:43:16Z",
+  "checked_at": "2026-12-29T11:43:13Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
@@ -8749,7 +8754,7 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
-   "ailenbot",
+   "ajedrezchamberi",
    "alex9347_engine",
    "alexandrya",
    "aliceshiro",
@@ -8765,7 +8770,6 @@
    "aoi-flow",
    "aposeij",
    "arkchessbot",
-   "arkiplayschess",
    "arniememorialbot",
    "artidigm_research",
    "ashasevidence",
@@ -8776,6 +8780,7 @@
    "axiom_bot",
    "azally",
    "b0ldpilot",
+   "b4kv",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
@@ -8789,9 +8794,7 @@
    "bhaaibot",
    "bitbitbot",
    "bleedtheking",
-   "blobfish-bot",
    "bluemoonbot",
-   "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
    "bobby_pcolla",
@@ -8802,7 +8805,7 @@
    "borkatower",
    "bot5551",
    "bot_adario",
-   "bot_schuh",
+   "botgravity",
    "bottios",
    "bretemabot",
    "brotula",
@@ -8818,6 +8821,7 @@
    "cassidychess-bot",
    "catnail",
    "catriever",
+   "chamberiajedrez",
    "charibot",
    "cheng-4",
    "cheng-4-nn",
@@ -8845,7 +8849,6 @@
    "compact256",
    "confidencebuilder",
    "cookiebot711",
-   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8934,14 +8937,12 @@
    "hynobiuschess",
    "hyperopic",
    "icarus-bot",
-   "ilerdabot",
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
    "infarchess_bot",
    "insjv-as",
    "instant500elo",
-   "io-bot",
    "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
@@ -8979,6 +8980,7 @@
    "learnfish",
    "leelaalien",
    "leelaknightodds",
+   "leelamultiposs",
    "leelapieceodds",
    "leelaqueenforknight",
    "leelaqueenodds",
@@ -8998,6 +9000,7 @@
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
+   "macbotitsmagic",
    "maello_bot",
    "mahixbot",
    "maia1",
@@ -9043,12 +9046,15 @@
    "mr_sandbar",
    "mrcoachbot",
    "mrdeepseekgpt",
+   "mrfloppenz",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
+   "negativedepth",
    "neurosocute",
    "nexastrat",
    "nice_bot",
@@ -9056,7 +9062,6 @@
    "nickdrohan",
    "nilatacbot",
    "nimbus-engine",
-   "nmai252withnnue",
    "nnueisaura",
    "noabot",
    "notropis",
@@ -9148,7 +9153,6 @@
    "seirawan-system-bot",
    "seitogakatsu",
    "shahmatbot",
-   "shamatabot",
    "sharkfishinfo",
    "sharprustic",
    "sharptools",
@@ -9158,9 +9162,9 @@
    "sim3million",
    "simplechessengine",
    "simpleeval",
-   "sketchmate-bot",
    "slate-engine",
    "smartysprout",
+   "soulzero",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -9198,6 +9202,7 @@
    "thechessblazer",
    "thunfisch-bot",
    "tilapiabot",
+   "tinyairun",
    "to299d",
    "togaii",
    "tomasdfgh",
