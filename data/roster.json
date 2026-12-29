@@ -1542,7 +1542,7 @@
   },
   "chesstransformerbot": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "ChessTransformerBot"
   },
   "cheszter": {
@@ -1727,7 +1727,7 @@
   },
   "connieputer": {
    "first_seen": "2026-12-28",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "connieputer"
   },
   "consolechessdev": {
@@ -3707,7 +3707,7 @@
   },
   "jychessbot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "JYChessBot"
   },
   "kagisane": {
@@ -3822,7 +3822,7 @@
   },
   "kestrelenginebot": {
    "first_seen": "2026-12-12",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "KestrelEngineBot"
   },
   "kestrelstrike": {
@@ -5512,7 +5512,7 @@
   },
   "openingsbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "OpeningsBot"
   },
   "opycep": {
@@ -6402,7 +6402,7 @@
   },
   "rook-nf": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-29",
    "username": "rook-nf"
   },
   "rookb1-bot": {
@@ -7812,7 +7812,7 @@
   },
   "tongtongtongsahur": {
    "first_seen": "2026-12-24",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "tongtongtongsahur"
   },
   "tonyengine": {
@@ -8722,7 +8722,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-29T06:43:12Z",
+  "checked_at": "2026-12-29T07:38:45Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8735,6 +8735,7 @@
    "ailedbot",
    "alarm2001",
    "alexandrya",
+   "algoritibot",
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
@@ -8749,6 +8750,7 @@
    "apexchess-bot",
    "aposeij",
    "arkchessbot",
+   "arkiplayschess",
    "arniememorialbot",
    "artidigm_research",
    "ashnostromo",
@@ -8760,7 +8762,6 @@
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
-   "batyarapro",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -8770,7 +8771,6 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
-   "bleedtheking",
    "blobfish-bot",
    "bluemoonbot",
    "blujay-bot",
@@ -8805,12 +8805,12 @@
    "chessbook-1",
    "chesschildren",
    "chessdirbek",
-   "chessebot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
    "chessmindbot",
+   "chesstransformerbot",
    "cheszter",
    "chill4ce",
    "chiral_ebt",
@@ -8825,7 +8825,9 @@
    "colinbot",
    "compact256",
    "confidencebuilder",
+   "connieputer",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -8880,7 +8882,6 @@
    "felipe_bot_53",
    "fetacompli",
    "fischerbot1972",
-   "fischerzeroengine",
    "fivedollarmcu",
    "flounderbot",
    "flower-queen",
@@ -8931,7 +8932,6 @@
    "iskelt-corax",
    "jamchess_app",
    "jangine",
-   "jass_b628",
    "jaxman_n",
    "jibbby",
    "jjugle",
@@ -8942,12 +8942,14 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
+   "jychessbot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
    "karpsen",
    "kern-0",
    "kestrelchess",
+   "kestrelenginebot",
    "kestrelstrike",
    "kilochess16",
    "kilochess256",
@@ -8972,7 +8974,6 @@
    "leelarookodds",
    "leelatroll",
    "leelonardo",
-   "legotechniccontrolpl",
    "lentuschess",
    "levymaia",
    "likeawizard-bot",
@@ -9032,7 +9033,6 @@
    "nanozeroorg",
    "ndr1sn",
    "nebubot",
-   "neryba",
    "neurosocute",
    "nexastrat",
    "nice_bot",
@@ -9052,6 +9052,7 @@
    "ojdaw",
    "ojdaw1",
    "onechessbot",
+   "openingsbot",
    "ovaltable",
    "pacu_bot",
    "pangubot",
@@ -9111,10 +9112,10 @@
    "rodent-iv",
    "rodent-v",
    "rodrisala-bot",
+   "rook-nf",
    "rookiemaia",
    "rookrusty",
    "rosaliaxadrez",
-   "rubyai",
    "rudim-bot",
    "rule-bot",
    "rust-in-pieces-nnue",
@@ -9140,14 +9141,12 @@
    "silasly",
    "silitho",
    "sim3million",
-   "simple-bot",
    "simplechessengine",
    "simpleeval",
+   "sketchmate-bot",
    "slate-engine",
    "slon-sbpl",
    "smartysprout",
-   "solobot",
-   "soulzero",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -9189,6 +9188,7 @@
    "togaii",
    "tomasdfgh",
    "tomokonn",
+   "tongtongtongsahur",
    "topasbot",
    "traductus_chess_bot",
    "trainer-bot",
