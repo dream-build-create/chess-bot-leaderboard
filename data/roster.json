@@ -12,7 +12,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -147,7 +147,7 @@
   },
   "ailenbot": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "AilenBOT"
   },
   "aivean": {
@@ -182,7 +182,7 @@
   },
   "alex9347_engine": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-22",
+   "last_online": "2026-12-29",
    "username": "alex9347_engine"
   },
   "alexandrya": {
@@ -915,6 +915,11 @@
    "last_online": "2026-11-08",
    "username": "bot_Hik7ur06"
   },
+  "bot_schuh": {
+   "first_seen": "2026-12-29",
+   "last_online": "2026-12-29",
+   "username": "Bot_Schuh"
+  },
   "bot_stockfish13": {
    "first_seen": "2026-09-27",
    "last_online": "2026-10-09",
@@ -1387,7 +1392,7 @@
   },
   "chessai4f": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "ChessAI4F"
   },
   "chessailab": {
@@ -5000,6 +5005,11 @@
    "last_online": "2026-12-29",
    "username": "MrDeepSeekGPT"
   },
+  "mrfloppenz": {
+   "first_seen": "2026-12-29",
+   "last_online": "2026-12-29",
+   "username": "MrFloppenz"
+  },
   "mrkibibyte": {
    "first_seen": "2026-11-28",
    "last_online": "2026-11-29",
@@ -5017,7 +5027,7 @@
   },
   "munzurbot2": {
    "first_seen": "2026-10-30",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "MunzurBOT2"
   },
   "muonbot": {
@@ -6207,7 +6217,7 @@
   },
   "ratkingbot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-10-31",
+   "last_online": "2026-12-29",
    "username": "RatKingBot"
   },
   "ratsu-bot": {
@@ -8042,7 +8052,7 @@
   },
   "uochess": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "uochess"
   },
   "uraniumbot": {
@@ -8497,7 +8507,7 @@
   },
   "x-lyn-dx": {
    "first_seen": "2026-12-22",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "X-LYN-DX"
   },
   "xalphachess": {
@@ -8722,8 +8732,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-29T07:43:13Z",
+  "checked_at": "2026-12-29T08:43:13Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "abirbot",
    "aconcaguabot",
@@ -8733,9 +8744,10 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "ailenbot",
    "alarm2001",
+   "alex9347_engine",
    "alexandrya",
-   "algoritibot",
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
@@ -8750,7 +8762,6 @@
    "apexchess-bot",
    "aposeij",
    "arkchessbot",
-   "arkiplayschess",
    "arniememorialbot",
    "artidigm_research",
    "ashnostromo",
@@ -8758,12 +8769,10 @@
    "athena-chessbot",
    "axiom-engine",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
    "barbabrancabot",
-   "belzedarian",
    "ben-bot",
    "bernstein-2ply",
    "bernstein-4ply",
@@ -8786,6 +8795,7 @@
    "borkatower",
    "bot5551",
    "bot_adario",
+   "bot_schuh",
    "bottios",
    "bretemabot",
    "brotula",
@@ -8804,6 +8814,7 @@
    "charibot",
    "cheng-4",
    "cheng-4-nn",
+   "chessai4f",
    "chessbook-1",
    "chesschildren",
    "chessdirbek",
@@ -8827,7 +8838,6 @@
    "colinbot",
    "compact256",
    "confidencebuilder",
-   "connieputer",
    "cookiebot711",
    "cordmass",
    "craftyuci",
@@ -8890,7 +8900,6 @@
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
-   "gambit2560",
    "garbobot",
    "gazihamle",
    "geotsibot",
@@ -9011,6 +9020,7 @@
    "mate1-bot",
    "matmoi",
    "mayflyengine",
+   "mchess-engine",
    "mdbot",
    "mega-noob-bot",
    "melsh_bot",
@@ -9026,10 +9036,11 @@
    "mostlyhuman1900",
    "motor-0",
    "mr_sandbar",
-   "mrcoachbot",
    "mrdeepseekgpt",
+   "mrfloppenz",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -9102,15 +9113,15 @@
    "radianceengine",
    "raspfish",
    "rastahippo",
+   "ratkingbot",
    "ratsu-bot",
+   "raven030",
    "ravenengine",
    "rdtchessbot",
    "renegadeengine",
    "resolutebot",
    "rilke1999",
    "robodoxadrez",
-   "rodent-iv",
-   "rodent-v",
    "rodrisala-bot",
    "rook-nf",
    "rookiemaia",
@@ -9145,9 +9156,7 @@
    "simpleeval",
    "sketchmate-bot",
    "slate-engine",
-   "slon-sbpl",
    "smartysprout",
-   "soulzero",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -9202,6 +9211,7 @@
    "twitchplayschess67",
    "ultrabrick",
    "unimark",
+   "uochess",
    "ursus_bot",
    "usunfish",
    "usunfish-l0",
@@ -9224,12 +9234,12 @@
    "vortex_bot",
    "vortexaurafarm",
    "walpurti",
-   "wannalearnbot",
    "weiawaga",
    "willi-bot",
    "wizard_bot",
    "worstfish",
    "wustite",
+   "x-lyn-dx",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
