@@ -417,7 +417,7 @@
   },
   "arsbot": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-29",
    "username": "ArsBot"
   },
   "arsenic_bot": {
@@ -442,7 +442,7 @@
   },
   "ashasevidence": {
    "first_seen": "2026-10-08",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "ashasevidence"
   },
   "ashnostromo": {
@@ -467,7 +467,7 @@
   },
   "astenehbot": {
    "first_seen": "2026-12-28",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "astenehbot"
   },
   "atari-video-chess": {
@@ -512,7 +512,7 @@
   },
   "axiom-engine": {
    "first_seen": "2026-12-28",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "axiom-engine"
   },
   "axiom_bot": {
@@ -747,7 +747,7 @@
   },
   "bleedtheking": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-29",
    "username": "BleedTheKing"
   },
   "blindpewce": {
@@ -6097,7 +6097,7 @@
   },
   "queensgambot": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-29",
    "username": "QueensGamBOT"
   },
   "quirkafleeg-pc": {
@@ -7140,6 +7140,11 @@
    "last_online": "2026-11-10",
    "username": "soulgar"
   },
+  "soulzero": {
+   "first_seen": "2026-12-29",
+   "last_online": "2026-12-29",
+   "username": "SoulZero"
+  },
   "southbot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-10-27",
@@ -8137,7 +8142,7 @@
   },
   "varient-chess-bot1": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-27",
+   "last_online": "2026-12-29",
    "username": "varient-chess-bot1"
   },
   "varunswaika-engine": {
@@ -8712,7 +8717,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-29T01:43:27Z",
+  "checked_at": "2026-12-29T02:43:13Z",
   "ids": [
    "abirbot",
    "aconcaguabot",
@@ -8738,11 +8743,14 @@
    "aposeij",
    "arkchessbot",
    "arniememorialbot",
+   "arsbot",
    "artidigm_research",
+   "ashasevidence",
    "ashnostromo",
+   "astenehbot",
    "athena-chessbot",
+   "axiom-engine",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8757,11 +8765,13 @@
    "bhaaibot",
    "bitbitbot",
    "black-icebot",
+   "bleedtheking",
    "blobfish-bot",
    "bluemoonbot",
    "blujay-bot",
    "blundermind-01",
    "blundermind-m3",
+   "bobby_pcolla",
    "boberchessbot",
    "bongaclang",
    "book-bot",
@@ -8771,7 +8781,6 @@
    "bot_adario",
    "botkingteam33",
    "bottios",
-   "boudiccazero",
    "bretemabot",
    "brotula",
    "brs-nano",
@@ -8792,7 +8801,6 @@
    "chessbook-1",
    "chesschildren",
    "chessdirbek",
-   "chessebot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -8827,7 +8835,6 @@
    "danerdbot",
    "darkdayonip",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -8864,12 +8871,10 @@
    "falconengine",
    "fathzer-jchess",
    "fatihbot",
-   "fay3z7778_bot",
    "felipe_bot_53",
    "fetacompli",
    "fischerbot1972",
    "fischerzeroengine",
-   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
    "friedchess-bot",
@@ -8967,7 +8972,6 @@
    "little-0",
    "littlepatricia",
    "llmate",
-   "lloydengine",
    "lukebot",
    "luminexbot",
    "lunaenginechess",
@@ -9015,7 +9019,6 @@
    "mostlyhuman1900",
    "motor-0",
    "mr_sandbar",
-   "mrada6",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
@@ -9065,6 +9068,7 @@
    "philidor-142m",
    "philidra",
    "pi0w",
+   "picosargon",
    "piebot",
    "piglet_engine",
    "playagainstmybot",
@@ -9080,7 +9084,7 @@
    "puisne",
    "pulsepatzer",
    "pzchessbot",
-   "quirkafleeg-pc",
+   "queensgambot",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -9104,7 +9108,6 @@
    "rookiemaia",
    "rookrusty",
    "rosaliaxadrez",
-   "rubyai",
    "rudim-bot",
    "rule-bot",
    "rust-in-pieces",
@@ -9138,6 +9141,7 @@
    "slate-engine",
    "smartysprout",
    "solobot",
+   "soulzero",
    "sparkchessengine",
    "spiderbotchess",
    "springerbot",
@@ -9200,6 +9204,7 @@
    "v7p3r_bot",
    "vanibot",
    "variantsbot",
+   "varient-chess-bot1",
    "vektr64",
    "vic98lg",
    "vicentlittle",
