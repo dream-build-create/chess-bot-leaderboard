@@ -12,7 +12,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -152,7 +152,7 @@
   },
   "ailenbot": {
    "first_seen": "2026-12-11",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "AilenBOT"
   },
   "aivean": {
@@ -2552,7 +2552,7 @@
   },
   "evilsmooch": {
    "first_seen": "2026-12-19",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-30",
    "username": "EvilSmooch"
   },
   "excellbot": {
@@ -2877,7 +2877,7 @@
   },
   "gaiachessengine": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-30",
    "username": "GaiaChessEngine"
   },
   "galaxy-stellar-bot": {
@@ -3749,6 +3749,11 @@
    "first_seen": "2026-12-13",
    "last_online": "2026-12-29",
    "username": "JYChessBot"
+  },
+  "jynxzibot": {
+   "first_seen": "2026-12-30",
+   "last_online": "2026-12-30",
+   "username": "JynxziBot"
   },
   "kagisane": {
    "first_seen": "2026-11-29",
@@ -4869,6 +4874,11 @@
    "first_seen": "2026-12-01",
    "last_online": "2026-12-01",
    "username": "MICRO-ENGINE"
+  },
+  "mifares22001": {
+   "first_seen": "2026-12-30",
+   "last_online": "2026-12-30",
+   "username": "Mifares22001"
   },
   "miguel676869": {
    "first_seen": "2026-12-20",
@@ -6507,7 +6517,7 @@
   },
   "ropobot": {
    "first_seen": "2026-10-17",
-   "last_online": "2026-10-17",
+   "last_online": "2026-12-30",
    "username": "ropobot"
   },
   "rosaliaxadrez": {
@@ -8137,7 +8147,7 @@
   },
   "uochess": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "uochess"
   },
   "uraniumbot": {
@@ -8817,8 +8827,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-30T07:43:15Z",
+  "checked_at": "2026-12-30T08:43:13Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "abirbot",
    "aconcaguabot",
@@ -8829,9 +8840,11 @@
    "aggressivestockfish",
    "ai-con",
    "ailedbot",
+   "ailenbot",
    "alarm2001",
    "alex9347_engine",
    "alexandrya",
+   "algoritibot",
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
@@ -8851,7 +8864,6 @@
    "athena-chessbot",
    "axiom-engine",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8937,7 +8949,6 @@
    "dala-900",
    "danerdbot",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -8970,20 +8981,19 @@
    "esperengine",
    "esperimental",
    "eubos",
+   "evilsmooch",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
    "fatihbot",
-   "fay3z7778_bot",
    "felipe_bot_53",
    "fetacompli",
-   "fischerzeroengine",
-   "fivedollarmcu",
    "flounderbot",
    "flower-queen",
    "friedchess-bot",
    "frostwolf-r",
    "fschess-engine",
+   "gaiachessengine",
    "garbobot",
    "gazihamle",
    "geotsibot",
@@ -8996,6 +9006,7 @@
    "goopis",
    "gortbot",
    "grail-bot",
+   "griffenginebot",
    "grindfish",
    "groundfish",
    "gryndor",
@@ -9034,6 +9045,7 @@
    "jpg-bot",
    "jurdbird",
    "justbot-v1",
+   "jynxzibot",
    "kagisane",
    "kahunabot",
    "karl-engine-v1",
@@ -9112,6 +9124,7 @@
    "melsh_bot",
    "miccoengine",
    "michaamateurbot",
+   "mifares22001",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -9125,7 +9138,6 @@
    "moteur441",
    "motor-0",
    "mr_sandbar",
-   "mrada6",
    "mrbeaubeauthebot",
    "mrcoachbot",
    "mrdeepseekgpt",
@@ -9188,10 +9200,7 @@
    "pufferfishb",
    "puisne",
    "pulsepatzer",
-   "pypassant",
    "pzchessbot",
-   "queensgambot",
-   "quirkafleeg-pc",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -9213,6 +9222,7 @@
    "rodrisala-bot",
    "rookiemaia",
    "rookrusty",
+   "ropobot",
    "rosaliaxadrez",
    "rudim-bot",
    "rule-bot",
@@ -9250,7 +9260,6 @@
    "stardustengine",
    "stickshark99",
    "stoatbot",
-   "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
@@ -9276,7 +9285,6 @@
    "the_chessmaster_3000",
    "thechessblazer",
    "therunnerb0t",
-   "throrbjorn",
    "thunfisch-bot",
    "tilapiabot",
    "to299d",
@@ -9289,6 +9297,7 @@
    "trenerhetman",
    "trident-bot",
    "troutbot",
+   "tsundre",
    "tucuengine",
    "turk_gambit",
    "turkjs",
@@ -9297,6 +9306,7 @@
    "twitchplayschess67",
    "ultrabrick",
    "unimark",
+   "uochess",
    "ursus_bot",
    "usunfish",
    "usunfish-l0",
