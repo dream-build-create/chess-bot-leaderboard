@@ -522,7 +522,7 @@
   },
   "axiom-engine": {
    "first_seen": "2026-12-28",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "axiom-engine"
   },
   "axiom_bot": {
@@ -2137,7 +2137,7 @@
   },
   "devilfishzerotwo": {
    "first_seen": "2026-11-15",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "DevilfishZeroTwo"
   },
   "dfy-bot": {
@@ -2317,7 +2317,7 @@
   },
   "easternknightbot": {
    "first_seen": "2026-12-16",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "EasternKnightBot"
   },
   "echekinator": {
@@ -3527,7 +3527,7 @@
   },
   "isacrificeitall": {
    "first_seen": "2026-12-15",
-   "last_online": "2026-12-26",
+   "last_online": "2026-12-30",
    "username": "ISacrificeItAll"
   },
   "iskelt-corax": {
@@ -3592,7 +3592,7 @@
   },
   "jass_b628": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "JASS_B628"
   },
   "jaxakos13_bot": {
@@ -4667,7 +4667,7 @@
   },
   "marsengine": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "MarsEngine"
   },
   "martuni": {
@@ -5032,7 +5032,7 @@
   },
   "mrada6": {
    "first_seen": "2026-12-24",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "mrada6"
   },
   "mraubot": {
@@ -6582,7 +6582,7 @@
   },
   "rustyrival": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-16",
+   "last_online": "2026-12-30",
    "username": "RustyRival"
   },
   "rutomustgooo": {
@@ -8277,7 +8277,7 @@
   },
   "vic98lg": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "Vic98lg"
   },
   "vicentlittle": {
@@ -8802,7 +8802,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-30T01:43:14Z",
+  "checked_at": "2026-12-30T02:43:13Z",
   "ids": [
    "aaa_bot",
    "abcd_engine",
@@ -8812,13 +8812,11 @@
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
-   "aggressivestockfish",
    "ai-con",
    "ailedbot",
    "alarm2001",
    "alex9347_engine",
    "alexandrya",
-   "algoritibot",
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
@@ -8837,8 +8835,8 @@
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
+   "axiom-engine",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "ballin-bot",
@@ -8848,7 +8846,6 @@
    "ben-bot",
    "bernstein-2ply",
    "bernstein-4ply",
-   "berrycow2",
    "bertbot",
    "bfiedler-bot",
    "bhaaibot",
@@ -8873,7 +8870,6 @@
    "brs-nano",
    "bubblebot2",
    "cadabrabot",
-   "cakrawala_x",
    "calvinbot9000",
    "cannotcheckmateme",
    "canopychess",
@@ -8940,6 +8936,7 @@
    "devilfishalpha",
    "devilfishbot",
    "devilfishzero",
+   "devilfishzerotwo",
    "diogenes-bot",
    "disrespect_fish",
    "dravox",
@@ -8947,6 +8944,7 @@
    "drewschessmachine",
    "duchessai",
    "duckchessengine",
+   "easternknightbot",
    "edwardkillick",
    "elexunix_chess_bot",
    "elmichess",
@@ -8978,7 +8976,6 @@
    "gnupassant",
    "goldfish-engine",
    "goliaths3",
-   "goopis",
    "gortbot",
    "grail-bot",
    "grindfish",
@@ -9004,9 +9001,11 @@
    "incipit_bot",
    "instant500elo",
    "io-bot",
+   "isacrificeitall",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
+   "jass_b628",
    "jaxman_n",
    "jibbby",
    "jjugle",
@@ -9081,6 +9080,7 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
+   "marsengine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -9095,7 +9095,6 @@
    "melsh_bot",
    "miccoengine",
    "michaamateurbot",
-   "miguelv2_bot",
    "milanbot",
    "mimirbot",
    "minopponentmoves",
@@ -9109,6 +9108,7 @@
    "moteur441",
    "motor-0",
    "mr_sandbar",
+   "mrada6",
    "mrbeaubeauthebot",
    "mrcoachbot",
    "mrdeepseekgpt",
@@ -9137,7 +9137,6 @@
    "ojdaw1",
    "onechessbot",
    "ovaltable",
-   "oyasumuse",
    "pacu_bot",
    "pangubot",
    "panic-fish",
@@ -9200,6 +9199,7 @@
    "rule-bot",
    "rust-in-pieces",
    "rust-in-pieces-nnue",
+   "rustyrival",
    "ryu-ishigori",
    "s1hn",
    "sableengine",
@@ -9292,10 +9292,10 @@
    "vanibot",
    "variantsbot",
    "vektr64",
+   "vic98lg",
    "vicentlittle",
    "vidbot",
    "viet-ai",
-   "vietchessbot",
    "vietnamesecoffee",
    "virutor",
    "voigtsbach",
