@@ -132,7 +132,7 @@
   },
   "ai-archer": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-30",
    "username": "AI-Archer"
   },
   "ai-con": {
@@ -4452,7 +4452,7 @@
   },
   "lumenengine": {
    "first_seen": "2026-12-29",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "LumenEngine"
   },
   "luminexbot": {
@@ -6177,7 +6177,7 @@
   },
   "quirkafleeg-pc": {
    "first_seen": "2026-11-03",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-30",
    "username": "Quirkafleeg-PC"
   },
   "quirkafleeg-zx128k": {
@@ -8817,9 +8817,8 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-30T05:43:12Z",
+  "checked_at": "2026-12-30T06:43:15Z",
   "ids": [
-   "aaa_bot",
    "abcd_engine",
    "abirbot",
    "aconcaguabot",
@@ -8828,6 +8827,7 @@
    "aetherbot",
    "aethertal_bot",
    "aggressivestockfish",
+   "ai-archer",
    "ai-con",
    "ailedbot",
    "alarm2001",
@@ -8901,6 +8901,7 @@
    "cheng-4",
    "cheng-4-nn",
    "chess_set_manager",
+   "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
    "chesschildren",
@@ -8996,7 +8997,6 @@
    "goopis",
    "gortbot",
    "grail-bot",
-   "griffenginebot",
    "grindfish",
    "groundfish",
    "gryndor",
@@ -9018,7 +9018,6 @@
    "imacg3-400mhz",
    "incipit_bot",
    "instant500elo",
-   "io-bot",
    "iris-engine",
    "isacrificeitall",
    "iskelt-corax",
@@ -9037,6 +9036,7 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "karpsen",
    "kern-0",
    "kestrelchess",
@@ -9067,7 +9067,6 @@
    "leelonardo",
    "legotechniccontrolpl",
    "lentuschess",
-   "less_than_one",
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
@@ -9077,6 +9076,7 @@
    "llmate",
    "lowhangingfruits",
    "lukebot",
+   "lumenengine",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
@@ -9106,6 +9106,7 @@
    "mate1-bot",
    "matmoi",
    "mayflyengine",
+   "mcdonalds1955",
    "mchess-engine",
    "mdbot",
    "mega-noob-bot",
@@ -9189,6 +9190,7 @@
    "pulsepatzer",
    "pzchessbot",
    "queensgambot",
+   "quirkafleeg-pc",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
@@ -9230,8 +9232,6 @@
    "scipio-bot",
    "seirawan-system-bot",
    "seitogakatsu",
-   "shamatabot",
-   "sharkfishinfo",
    "sharprustic",
    "sharptools",
    "shrevenbot",
