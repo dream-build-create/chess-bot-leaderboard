@@ -235,6 +235,11 @@
    "last_online": "2026-12-31",
    "username": "AllieTheChessBot"
   },
+  "allrustbot": {
+   "first_seen": "2026-12-31",
+   "last_online": "2026-12-31",
+   "username": "AllRustBot"
+  },
   "alphadescent": {
    "first_seen": "2026-11-27",
    "last_online": "2026-11-28",
@@ -1827,7 +1832,7 @@
   },
   "cordmass": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-29",
+   "last_online": "2026-12-31",
    "username": "cordmass"
   },
   "cosettebot": {
@@ -2972,7 +2977,7 @@
   },
   "georgii_ai": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-30",
+   "last_online": "2026-12-31",
    "username": "georgii_ai"
   },
   "geotsibot": {
@@ -3122,7 +3127,7 @@
   },
   "grandmasters_1": {
    "first_seen": "2026-11-28",
-   "last_online": "2026-12-30",
+   "last_online": "2026-12-31",
    "username": "Grandmasters_1"
   },
   "grandpafish": {
@@ -7545,6 +7550,11 @@
    "last_online": "2026-12-31",
    "username": "StoneChessGo"
   },
+  "storchbot": {
+   "first_seen": "2026-12-31",
+   "last_online": "2026-12-31",
+   "username": "StorchBOT"
+  },
   "stormbot": {
    "first_seen": "2026-10-30",
    "last_online": "2026-11-08",
@@ -7669,6 +7679,11 @@
    "first_seen": "2026-12-18",
    "last_online": "2026-12-31",
    "username": "sunsnake-engine"
+  },
+  "sunsnake-pico": {
+   "first_seen": "2026-12-31",
+   "last_online": "2026-12-31",
+   "username": "sunsnake-pico"
   },
   "superdalix": {
    "first_seen": "2026-11-30",
@@ -8942,7 +8957,7 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-31T05:43:15Z",
+  "checked_at": "2026-12-31T06:43:13Z",
   "ids": [
    "abcd_engine",
    "abirbot",
@@ -8960,6 +8975,7 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "allrustbot",
    "anak-bot",
    "angela_eng",
    "annie_archy",
@@ -8969,13 +8985,13 @@
    "aoi-flow",
    "aposeij",
    "arkchessbot",
+   "arkiplayschess",
    "arniememorialbot",
    "arsbot",
    "artidigm_research",
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "babyshark_bot",
@@ -9003,7 +9019,6 @@
    "boberchessbot",
    "bongaclang",
    "book-bot",
-   "boris-trapsky",
    "borkatower",
    "bot5551",
    "bot_adario",
@@ -9044,13 +9059,13 @@
    "chuckmate_bot",
    "cinder-bot",
    "classical-leela",
-   "claudeopus56",
    "cloudia-chess",
    "clrsrc_lc0",
    "coda_bot",
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -9064,7 +9079,6 @@
    "dala-900",
    "danerdbot",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -9112,9 +9126,9 @@
    "frostwolf-r",
    "fschess-engine",
    "gaiachessengine",
-   "gambitonlybot",
    "garbobot",
    "gazihamle",
+   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -9122,9 +9136,9 @@
    "gnupassant",
    "goldfish-engine",
    "goliaths3",
-   "goopis",
    "gortbot",
    "grail-bot",
+   "grandmasters_1",
    "greatflash",
    "grindfish",
    "guitarfish-engine",
@@ -9165,6 +9179,7 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "karpsen",
    "kbelludoo",
    "kern-0",
@@ -9173,6 +9188,7 @@
    "kestrelstrike",
    "kilochess16",
    "kilochess256",
+   "kingbobiv",
    "kirinchessbot",
    "koi_engine",
    "kopyto_dev",
@@ -9202,6 +9218,7 @@
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
+   "lingyunchess",
    "little-0",
    "littlepatricia",
    "llmate",
@@ -9229,7 +9246,6 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
-   "makaluengine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -9250,7 +9266,6 @@
    "minopponentmoves",
    "mithandros",
    "mochi_bot",
-   "mohamedsabrbot",
    "moorwen",
    "morabandbot",
    "mostlyhuman1900",
@@ -9319,7 +9334,6 @@
    "puisne",
    "pulsepatzer",
    "pypassant",
-   "queensgambot",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
@@ -9367,6 +9381,7 @@
    "simpleeval",
    "sketchmate-bot",
    "slate-engine",
+   "slon-nara",
    "smartysprout",
    "solobot",
    "spiderbotchess",
@@ -9375,12 +9390,12 @@
    "stardustengine",
    "stickshark99",
    "stoatbot",
-   "stockcotsfish",
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stockpapagei",
    "stonechessgo",
+   "storchbot",
    "stormefish",
    "streamervschat",
    "stroberibot",
@@ -9393,6 +9408,7 @@
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
    "sunsnake-engine",
+   "sunsnake-pico",
    "sxphia",
    "sybaibot",
    "sykorabot",
@@ -9441,7 +9457,6 @@
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
-   "walleye_bot",
    "walpurti",
    "wannalearnbot",
    "weiawaga",
