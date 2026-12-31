@@ -12,7 +12,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-30",
+   "last_online": "2026-12-31",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -1197,7 +1197,7 @@
   },
   "caissa-x": {
    "first_seen": "2026-09-29",
-   "last_online": "2026-12-28",
+   "last_online": "2026-12-31",
    "username": "caissa-x"
   },
   "cakrawala_x": {
@@ -8137,7 +8137,7 @@
   },
   "trrchessbot": {
    "first_seen": "2026-11-08",
-   "last_online": "2026-12-20",
+   "last_online": "2026-12-31",
    "username": "TrrChessBot"
   },
   "truckybot": {
@@ -8277,7 +8277,7 @@
   },
   "uochess": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-30",
+   "last_online": "2026-12-31",
    "username": "uochess"
   },
   "uraniumbot": {
@@ -8957,8 +8957,9 @@
   }
  },
  "online": {
-  "checked_at": "2026-12-31T07:43:14Z",
+  "checked_at": "2026-12-31T08:43:25Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "adi_chess_engine",
@@ -8990,11 +8991,11 @@
    "ashnostromo",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "babyshark_bot",
    "ballin-bot",
+   "barbabrancabot",
    "batyarapro",
    "bb_iceland_bot",
    "belzedarian",
@@ -9024,6 +9025,7 @@
    "bretemabot",
    "bubblebot2",
    "cadabrabot",
+   "caissa-x",
    "cakrawala_x",
    "calibanbot",
    "calvinbot9000",
@@ -9040,7 +9042,6 @@
    "cheng-4",
    "cheng-4-nn",
    "chess_set_manager",
-   "chessailab",
    "chessbook-1",
    "chesschildren",
    "chessdirbek",
@@ -9064,6 +9065,7 @@
    "colinbot",
    "confidencebuilder",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -9116,7 +9118,6 @@
    "fay3z7778_bot",
    "felipe_bot_53",
    "fetacompli",
-   "fischerzeroengine",
    "fivedollarmcu",
    "flounderbot",
    "flower-queen",
@@ -9126,7 +9127,6 @@
    "gaiachessengine",
    "garbobot",
    "gazihamle",
-   "georgii_ai",
    "geotsibot",
    "germaz",
    "giffibot",
@@ -9219,11 +9219,11 @@
    "lingyunchess",
    "little-0",
    "littlepatricia",
-   "littleply",
    "llmate",
    "lowhangingfruits",
    "lucy_ai",
    "lukebot",
+   "lumenengine",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
@@ -9245,7 +9245,6 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
-   "makaluengine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -9254,7 +9253,6 @@
    "matetieu_bot",
    "matmoi",
    "mayflyengine",
-   "mcdonalds1955",
    "mchess-engine",
    "mdbot",
    "mega-noob-bot",
@@ -9288,7 +9286,6 @@
    "nimbus-engine",
    "nmai252withnnue",
    "noabot",
-   "notropis",
    "nx_horse",
    "o-rei-cx",
    "octarine-bot",
@@ -9379,6 +9376,7 @@
    "simple-bot",
    "simplechessengine",
    "simpleeval",
+   "sketchmate-bot",
    "slate-engine",
    "smartysprout",
    "solobot",
@@ -9430,6 +9428,7 @@
    "trident-bot",
    "trinculobot",
    "troutbot",
+   "trrchessbot",
    "tucuengine",
    "turk_gambit",
    "turkjs",
@@ -9438,6 +9437,7 @@
    "twitchplayschess67",
    "ultrabrick",
    "unimark",
+   "uochess",
    "ursus_bot",
    "usunfish",
    "usunfish-l0",
