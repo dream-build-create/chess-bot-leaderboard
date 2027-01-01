@@ -2822,7 +2822,7 @@
   },
   "flipperstheseal": {
    "first_seen": "2026-12-23",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "FlippersTheSeal"
   },
   "flompiebot": {
@@ -5267,7 +5267,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "Musashi-thebot"
   },
   "musebotrafa": {
@@ -5742,7 +5742,7 @@
   },
   "openingsbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2026-12-29",
+   "last_online": "2027-01-01",
    "username": "OpeningsBot"
   },
   "opycep": {
@@ -6404,6 +6404,11 @@
    "first_seen": "2026-12-26",
    "last_online": "2026-12-26",
    "username": "Radiummm"
+  },
+  "ragozin2": {
+   "first_seen": "2027-01-01",
+   "last_online": "2027-01-01",
+   "username": "RagoZin2"
   },
   "randmaster_bot": {
    "first_seen": "2026-09-27",
@@ -7202,7 +7207,7 @@
   },
   "sketchmate-bot": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "sketchmate-bot"
   },
   "skybotinok": {
@@ -9032,14 +9037,13 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-01T04:43:11Z",
+  "checked_at": "2027-01-01T05:43:09Z",
   "ids": [
    "a_r_k_i_s",
    "aaa_bot",
    "abcd_engine",
    "aconcaguabot",
    "acuti",
-   "adi_chess_engine",
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
@@ -9084,7 +9088,6 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
-   "black-icebot",
    "bleedtheking",
    "blobfish-bot",
    "bloodybot",
@@ -9104,7 +9107,6 @@
    "bretemabot",
    "brillo-bot",
    "brs-nano",
-   "brs-pro",
    "bubblebot2",
    "cadabrabot",
    "cakrawala_x",
@@ -9124,6 +9126,7 @@
    "checkmatex1",
    "cheng-4",
    "cheng-4-nn",
+   "chess_set_manager",
    "chessai4f",
    "chessbook-1",
    "chesschildren",
@@ -9203,6 +9206,7 @@
    "fetacompli",
    "fischerzeroengine",
    "fivedollarmcu",
+   "flipperstheseal",
    "flounderbot",
    "friedchess-bot",
    "frostwolf-r",
@@ -9221,11 +9225,10 @@
    "gortbot",
    "grail-bot",
    "grandmasters_1",
+   "greatflash",
    "grindfish",
-   "guitarfish-engine",
    "hackerchessbot",
    "halcyonbot",
-   "hardrok",
    "homoludensbot",
    "honzovy-sachy",
    "honzovy-sachy-2",
@@ -9271,6 +9274,7 @@
    "kybot",
    "lambdaloopers_bot",
    "lamprook",
+   "lantern_bot",
    "lantern_version01",
    "laoch-vi",
    "latrunculi-bot",
@@ -9296,10 +9300,10 @@
    "lingyunchess",
    "little-0",
    "littlepatricia",
-   "littleply",
    "llmate",
    "lowhangingfruits",
    "lukebot",
+   "lumenengine",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
@@ -9348,6 +9352,7 @@
    "mrcoachbot",
    "mrdeepseekgpt",
    "mudskipperbot",
+   "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -9367,6 +9372,7 @@
    "octarine-bot",
    "officalshadowbot",
    "onechessbot",
+   "openingsbot",
    "ovaltable",
    "pacu_bot",
    "pangubot",
@@ -9411,6 +9417,7 @@
    "r0bspierre",
    "rachiep",
    "radianceengine",
+   "ragozin2",
    "raspfish",
    "rastahippo",
    "ratsu-bot",
@@ -9427,7 +9434,6 @@
    "rosaliaxadrez",
    "rudim-bot",
    "rule-bot",
-   "rust-in-pieces",
    "rust-in-pieces-nnue",
    "rustyrival",
    "ryu-ishigori",
@@ -9453,10 +9459,10 @@
    "simple-bot",
    "simplechessengine",
    "simpleeval",
+   "sketchmate-bot",
    "slate-engine",
    "smartysprout",
    "solobot",
-   "sparkchessengine",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -9524,7 +9530,6 @@
    "vic98lg",
    "vicentlittle",
    "vidbot",
-   "viet-ai",
    "vietnamesecoffee",
    "virutor",
    "voigtsbach",
