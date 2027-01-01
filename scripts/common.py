@@ -17,6 +17,11 @@ API_BASE = "https://lichess.org"
 CONTACT = os.environ.get("LEADERBOARD_CONTACT", "CHANGE-ME@example.com")
 USER_AGENT = f"bot-leaderboard/1.0 (contact: {CONTACT})"
 
+# Optional Lichess personal access token (no scopes needed). Without one,
+# /api/users shares a very small rate limit with everyone else on GitHub's
+# network. Comes from the LICHESS_TOKEN repository secret.
+TOKEN = os.environ.get("LICHESS_TOKEN", "").strip()
+
 PAUSE_SECONDS = 3        # between consecutive requests
 RATE_LIMIT_WAIT = 60     # after an HTTP 429
 MAX_ATTEMPTS = 4         # total tries per request when rate-limited
@@ -59,6 +64,9 @@ def request(path, *, accept, method="GET", body=None, content_type=None):
         req = urllib.request.Request(url, data=data, method=method)
         req.add_header("User-Agent", USER_AGENT)
         req.add_header("Accept", accept)
+        if TOKEN:
+            # Unredirected: never forwarded if the server redirects elsewhere.
+            req.add_unredirected_header("Authorization", f"Bearer {TOKEN}")
         if content_type:
             req.add_header("Content-Type", content_type)
         try:
