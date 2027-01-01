@@ -1295,6 +1295,11 @@
    "last_online": "2026-11-03",
    "username": "CapraStar"
   },
+  "capybara-by-sar": {
+   "first_seen": "2027-01-01",
+   "last_online": "2027-01-01",
+   "username": "Capybara-by-sar"
+  },
   "capybara_chessbot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-10-04",
@@ -3637,7 +3642,7 @@
   },
   "is_boss": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-30",
+   "last_online": "2027-01-01",
    "username": "is_BOSS"
   },
   "isacrificeitall": {
@@ -6822,7 +6827,7 @@
   },
   "sacrifice-engine": {
    "first_seen": "2026-11-13",
-   "last_online": "2026-12-22",
+   "last_online": "2027-01-01",
    "username": "Sacrifice-Engine"
   },
   "sacrificeme67": {
@@ -6867,7 +6872,7 @@
   },
   "salmaandpeter": {
    "first_seen": "2026-12-18",
-   "last_online": "2026-12-28",
+   "last_online": "2027-01-01",
    "username": "SalmaandPeter"
   },
   "saltettorrfisk": {
@@ -8097,7 +8102,7 @@
   },
   "tinyairun": {
    "first_seen": "2026-11-16",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "tinyairun"
   },
   "tinynnue-bot": {
@@ -9077,8 +9082,9 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-01T10:43:10Z",
+  "checked_at": "2027-01-01T11:43:08Z",
   "ids": [
+   "aaa_bot",
    "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
@@ -9109,7 +9115,6 @@
    "arniememorialbot",
    "artidigm_research",
    "athena-chessbot",
-   "aurora-bot",
    "axiom_bot",
    "azally",
    "b0ldpilot",
@@ -9154,6 +9159,7 @@
    "calvinbot9000",
    "cannotcheckmateme",
    "canopychess",
+   "capybara-by-sar",
    "casanchess-nnue",
    "cascade-ai",
    "cassidychess-bot",
@@ -9162,12 +9168,10 @@
    "cce_v2",
    "chamberiajedrez",
    "charibot",
-   "chatgpt5_5",
    "checkmatev2",
    "checkmatex1",
    "cheng-4",
    "cheng-4-nn",
-   "chessai4f",
    "chessbook-1",
    "chessbotbuddy",
    "chesschildren",
@@ -9240,7 +9244,6 @@
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
-   "fay3z7778_bot",
    "felipe_bot_53",
    "fetacompli",
    "fivedollarmcu",
@@ -9281,6 +9284,7 @@
    "imacg3-400mhz",
    "incipit_bot",
    "ironrook_bot",
+   "is_boss",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -9330,7 +9334,6 @@
    "leelarookodds",
    "leelatroll",
    "leelonardo",
-   "legotechniccontrolpl",
    "lentuschess",
    "less_than_one",
    "levymaia",
@@ -9343,7 +9346,6 @@
    "lloydengine",
    "lowhangingfruits",
    "lukebot",
-   "lumenengine",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
@@ -9365,7 +9367,6 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
-   "makaluengine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -9386,17 +9387,16 @@
    "mohamedsabrbot",
    "moorwen",
    "morabandbot",
-   "morumori",
    "mostlyhuman1900",
    "moteur441",
    "motor-0",
    "mr_sandbar",
-   "mrada6",
    "mrbeaubeauthebot",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
    "mudskipperbot",
+   "munzurbot2",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -9468,7 +9468,6 @@
    "robodoxadrez",
    "rodrisala-bot",
    "rookiemaia",
-   "rookrusty",
    "rosaliaxadrez",
    "rudim-bot",
    "rule-bot",
@@ -9478,7 +9477,9 @@
    "ryu-ishigori",
    "s1hn",
    "sableengine",
+   "sacrifice-engine",
    "saleybot",
+   "salmaandpeter",
    "sandalbot",
    "sargon-1ply",
    "sargon-2ply",
@@ -9527,6 +9528,7 @@
    "sybaibot",
    "sykorabot",
    "t1n1",
+   "tactix-bot",
    "tandavbot",
    "taudambot",
    "tente-v2",
@@ -9536,6 +9538,7 @@
    "therunnerb0t",
    "thunfisch-bot",
    "tilapiabot",
+   "tinyairun",
    "to299d",
    "togaii",
    "tomasdfgh",
@@ -9565,6 +9568,7 @@
    "usunfish-l7",
    "uxugin-bot",
    "v7p3r_bot",
+   "vanibot",
    "vap0rz",
    "variantsbot",
    "vektr64",
@@ -9573,6 +9577,7 @@
    "vidbot",
    "vietnamesecoffee",
    "virutor",
+   "vnamebotv1",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
