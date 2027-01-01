@@ -530,6 +530,11 @@
    "last_online": "2026-11-02",
    "username": "atwell-chess-bot"
   },
+  "aurora-bot": {
+   "first_seen": "2027-01-01",
+   "last_online": "2027-01-01",
+   "username": "aurora-bot"
+  },
   "autochessmaster": {
    "first_seen": "2026-12-22",
    "last_online": "2026-12-23",
@@ -3227,7 +3232,7 @@
   },
   "groot123456": {
    "first_seen": "2026-12-05",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "Groot123456"
   },
   "groshboss": {
@@ -4797,7 +4802,7 @@
   },
   "makaluengine": {
    "first_seen": "2026-12-28",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "MakaluEngine"
   },
   "makechessbetter": {
@@ -5187,7 +5192,7 @@
   },
   "morumori": {
    "first_seen": "2026-12-29",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "MoruMori"
   },
   "mossthebot": {
@@ -5237,7 +5242,7 @@
   },
   "mrbeaubeauthebot": {
    "first_seen": "2026-11-10",
-   "last_online": "2026-12-30",
+   "last_online": "2027-01-01",
    "username": "MrBeauBeauTheBot"
   },
   "mrcoachbot": {
@@ -6517,7 +6522,7 @@
   },
   "reality_bot": {
    "first_seen": "2026-10-10",
-   "last_online": "2026-12-22",
+   "last_online": "2027-01-01",
    "username": "Reality_BOT"
   },
   "reaper1bot": {
@@ -8247,7 +8252,7 @@
   },
   "truezero-bot": {
    "first_seen": "2026-11-23",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "TrueZero-Bot"
   },
   "trusia12345678": {
@@ -9072,13 +9077,12 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-01T09:43:08Z",
+  "checked_at": "2027-01-01T10:43:10Z",
   "ids": [
    "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "acuti",
-   "adi_chess_engine",
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
@@ -9105,6 +9109,7 @@
    "arniememorialbot",
    "artidigm_research",
    "athena-chessbot",
+   "aurora-bot",
    "axiom_bot",
    "azally",
    "b0ldpilot",
@@ -9113,7 +9118,6 @@
    "babyshark_bot",
    "ballin-bot",
    "barbabrancabot",
-   "batyarapro",
    "belzedarian",
    "ben-bot",
    "bernstein-2ply",
@@ -9159,7 +9163,6 @@
    "chamberiajedrez",
    "charibot",
    "chatgpt5_5",
-   "chatplayschess247",
    "checkmatev2",
    "checkmatex1",
    "cheng-4",
@@ -9174,7 +9177,6 @@
    "chessiverse_luc",
    "chessiverse_pawnza",
    "chessiverse_raak",
-   "chessmind123vip",
    "chessmindbot",
    "chesstransformerbot",
    "cheszter",
@@ -9204,7 +9206,6 @@
    "dala-900",
    "danerdbot",
    "darkelectronbot",
-   "darkonbot",
    "darkonweakbot",
    "darwin-chess-bot",
    "david8266",
@@ -9262,8 +9263,8 @@
    "gortbot",
    "grail-bot",
    "grandmasters_1",
-   "greatflash",
    "grindfish",
+   "groot123456",
    "guitarfish-engine",
    "hackerchessbot",
    "halcyonbot",
@@ -9306,11 +9307,13 @@
    "kilochess16",
    "kilochess256",
    "kirinchessbot",
+   "kittyenginev5",
    "koi_engine",
    "kopyto_dev",
    "kybot",
    "lambdaloopers_bot",
    "lamprook",
+   "lantern_bot",
    "lantern_version01",
    "laoch-vi",
    "latrunculi-bot",
@@ -9337,6 +9340,7 @@
    "little-0",
    "littlepatricia",
    "llmate",
+   "lloydengine",
    "lowhangingfruits",
    "lukebot",
    "lumenengine",
@@ -9361,11 +9365,13 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
+   "makaluengine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
    "mate-in-twenty",
    "mate1-bot",
+   "matemakingmachine",
    "matmoi",
    "mchess-engine",
    "mdbot",
@@ -9380,11 +9386,13 @@
    "mohamedsabrbot",
    "moorwen",
    "morabandbot",
+   "morumori",
    "mostlyhuman1900",
    "moteur441",
    "motor-0",
    "mr_sandbar",
    "mrada6",
+   "mrbeaubeauthebot",
    "mrcoachbot",
    "mrdeepseekgpt",
    "mrtonnerre",
@@ -9440,13 +9448,11 @@
    "psion-chess",
    "puisne",
    "pulsepatzer",
-   "pypassant",
    "quirkafleeg-pc",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
-   "rachiep",
    "radianceengine",
    "raspfish",
    "rastahippo",
@@ -9454,6 +9460,7 @@
    "raven030",
    "ravenengine",
    "rdtchessbot",
+   "reality_bot",
    "renegadeengine",
    "resolutebot",
    "rictuschess",
@@ -9491,7 +9498,6 @@
    "sim3million",
    "simple-bot",
    "simpleeval",
-   "sketchmate-bot",
    "slate-engine",
    "smartysprout",
    "solobot",
@@ -9521,7 +9527,6 @@
    "sybaibot",
    "sykorabot",
    "t1n1",
-   "tactix-bot",
    "tandavbot",
    "taudambot",
    "tente-v2",
@@ -9542,6 +9547,7 @@
    "trident-bot",
    "trinculobot",
    "troutbot",
+   "truezero-bot",
    "tucuengine",
    "turk_gambit",
    "turkastle",
@@ -9567,7 +9573,6 @@
    "vidbot",
    "vietnamesecoffee",
    "virutor",
-   "vnamebotv1",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
