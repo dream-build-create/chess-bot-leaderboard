@@ -5,6 +5,11 @@
    "last_online": "2026-11-11",
    "username": "a-elo"
   },
+  "a_r_k_i_s": {
+   "first_seen": "2027-01-01",
+   "last_online": "2027-01-01",
+   "username": "A_R_K_I_S"
+  },
   "aaa_bot": {
    "first_seen": "2026-12-28",
    "last_online": "2027-01-01",
@@ -1097,7 +1102,7 @@
   },
   "brillo-bot": {
    "first_seen": "2026-12-31",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "brillo-bot"
   },
   "brotula": {
@@ -3607,7 +3612,7 @@
   },
   "ironrook_bot": {
    "first_seen": "2026-12-13",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "IronRook_Bot"
   },
   "ironrooks": {
@@ -7422,7 +7427,7 @@
   },
   "sparkchessengine": {
    "first_seen": "2026-10-21",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "SparkchessEngine"
   },
   "sparkfish-hce": {
@@ -8437,7 +8442,7 @@
   },
   "vap0rz": {
    "first_seen": "2026-12-27",
-   "last_online": "2026-12-28",
+   "last_online": "2027-01-01",
    "username": "Vap0rz"
   },
   "variantsbot": {
@@ -8807,7 +8812,7 @@
   },
   "xen-0": {
    "first_seen": "2026-11-18",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-01",
    "username": "xen-0"
   },
   "xerachessai": {
@@ -9027,8 +9032,9 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-01T03:43:10Z",
+  "checked_at": "2027-01-01T04:43:11Z",
   "ids": [
+   "a_r_k_i_s",
    "aaa_bot",
    "abcd_engine",
    "aconcaguabot",
@@ -9096,10 +9102,10 @@
    "bot_adario",
    "bottios",
    "bretemabot",
+   "brillo-bot",
    "brs-nano",
    "brs-pro",
    "bubblebot2",
-   "burakdotbot",
    "cadabrabot",
    "cakrawala_x",
    "calibanbot",
@@ -9120,7 +9126,6 @@
    "cheng-4-nn",
    "chessai4f",
    "chessbook-1",
-   "chessbotbuddy",
    "chesschildren",
    "chessdirbek",
    "chessiverse_ethan",
@@ -9212,6 +9217,7 @@
    "gnupassant",
    "goldfish-engine",
    "goliaths3",
+   "goopis",
    "gortbot",
    "grail-bot",
    "grandmasters_1",
@@ -9234,6 +9240,7 @@
    "ilovecatgirl",
    "imacg3-400mhz",
    "incipit_bot",
+   "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
    "jangine",
@@ -9250,7 +9257,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "karpsen",
    "kavinengine",
    "kbelludoo",
@@ -9265,7 +9271,6 @@
    "kybot",
    "lambdaloopers_bot",
    "lamprook",
-   "lantern_bot",
    "lantern_version01",
    "laoch-vi",
    "latrunculi-bot",
@@ -9291,10 +9296,10 @@
    "lingyunchess",
    "little-0",
    "littlepatricia",
+   "littleply",
    "llmate",
    "lowhangingfruits",
    "lukebot",
-   "lumenengine",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
@@ -9316,7 +9321,6 @@
    "maia9",
    "maia960-1600",
    "maia960-1900",
-   "marsengine",
    "martuni",
    "mate-in-forty",
    "mate-in-thirty",
@@ -9331,7 +9335,6 @@
    "michaamateurbot",
    "milanbot",
    "mimirbot",
-   "minihuman",
    "minopponentmoves",
    "mithandros",
    "mochi_bot",
@@ -9344,7 +9347,6 @@
    "mrada6",
    "mrcoachbot",
    "mrdeepseekgpt",
-   "mrtonnerre",
    "mudskipperbot",
    "mychessjava",
    "nanozeroorg",
@@ -9400,12 +9402,14 @@
    "pufferfishb",
    "puisne",
    "pulsepatzer",
+   "pypassant",
    "queensgambot",
    "quirkafleeg-pc",
    "quirkafleeg-zx128k",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
+   "rachiep",
    "radianceengine",
    "raspfish",
    "rastahippo",
@@ -9439,7 +9443,6 @@
    "scalaqueen",
    "schnecken_bot",
    "scipio-bot",
-   "seirawan-system-bot",
    "seitogakatsu",
    "sharprustic",
    "sharptools",
@@ -9450,10 +9453,10 @@
    "simple-bot",
    "simplechessengine",
    "simpleeval",
-   "sisyphosbot",
    "slate-engine",
    "smartysprout",
    "solobot",
+   "sparkchessengine",
    "spiderbotchess",
    "springerbot",
    "squarefish-900",
@@ -9515,6 +9518,7 @@
    "uxugin-bot",
    "v7p3r_bot",
    "vanibot",
+   "vap0rz",
    "variantsbot",
    "vektr64",
    "vic98lg",
@@ -9534,6 +9538,7 @@
    "wizard_bot",
    "worstfish",
    "wustite",
+   "xen-0",
    "yuligpro5",
    "yumei_1",
    "z-o_aspenlabs",
