@@ -19,6 +19,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/refresh.py
+        env:
+          LICHESS_TOKEN: ${{ secrets.LICHESS_TOKEN }}
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
