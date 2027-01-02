@@ -22,7 +22,7 @@
   },
   "aaronsengine": {
    "first_seen": "2026-09-27",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "AaronsEngine"
   },
   "aathena101": {
@@ -392,7 +392,7 @@
   },
   "aqueval-chess": {
    "first_seen": "2026-11-06",
-   "last_online": "2026-12-28",
+   "last_online": "2027-01-02",
    "username": "aqueval-chess"
   },
   "arabicahce": {
@@ -1572,7 +1572,7 @@
   },
   "chessgeniusbot": {
    "first_seen": "2026-10-02",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "ChessGeniusBot"
   },
   "chessiq_bot": {
@@ -6657,7 +6657,7 @@
   },
   "rictuschess": {
    "first_seen": "2026-12-19",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "RictusChess"
   },
   "rilke1999": {
@@ -6882,7 +6882,7 @@
   },
   "sacrifice-engine": {
    "first_seen": "2026-11-13",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Sacrifice-Engine"
   },
   "sacrificeme67": {
@@ -8447,7 +8447,7 @@
   },
   "uochess": {
    "first_seen": "2026-12-27",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "uochess"
   },
   "uraniumbot": {
@@ -8647,7 +8647,7 @@
   },
   "vnamebotv1": {
    "first_seen": "2026-12-25",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "VnamebotV1"
   },
   "void_bot": {
@@ -9137,11 +9137,13 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-02T07:43:20Z",
+  "checked_at": "2027-01-02T08:43:21Z",
   "ids": [
+   "aaronsengine",
    "abcd_engine",
    "aconcaguabot",
    "acuti",
+   "adi_chess_engine",
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
@@ -9164,12 +9166,13 @@
    "antibotv3-7",
    "aoi-flow",
    "aposeij",
+   "aqueval-chess",
    "arkchessbot",
    "arniememorialbot",
+   "arsbot",
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "babyshark_bot",
@@ -9208,7 +9211,6 @@
    "bubblebot2",
    "bytefish",
    "cadabrabot",
-   "cakrawala_x",
    "calibanbot",
    "calvinbot9000",
    "cannotcheckmateme",
@@ -9230,7 +9232,7 @@
    "chessbook-1",
    "chesschildren",
    "chessdirbek",
-   "chessebot",
+   "chessgeniusbot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -9243,7 +9245,6 @@
    "chronicgambler",
    "chuckmate_bot",
    "cinder-bot",
-   "cinder_v5",
    "classical-leela",
    "cloudia-chess",
    "clown1331bot",
@@ -9296,6 +9297,7 @@
    "esperengine",
    "esperimental",
    "eubos",
+   "evilmittensbot",
    "evilsmooch",
    "excellbot",
    "fairytailregimebot",
@@ -9327,7 +9329,6 @@
    "gortbot",
    "grail-bot",
    "grandmasters_1",
-   "greatflash",
    "grindfish",
    "halcyonbot",
    "hemorook",
@@ -9346,7 +9347,6 @@
    "imacg3-400mhz",
    "incipit_bot",
    "instant500elo",
-   "ironfang",
    "ironrook_bot",
    "iskelt-corax",
    "jamchess_app",
@@ -9403,7 +9403,6 @@
    "lilitbot",
    "little-0",
    "littlepatricia",
-   "littleply",
    "llmate",
    "louischess48-6k",
    "lowhangingfruits",
@@ -9521,7 +9520,6 @@
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
-   "rachiep",
    "raspfish",
    "rastahippo",
    "ratsu-bot",
@@ -9530,6 +9528,8 @@
    "rdtchessbot",
    "renegadeengine",
    "resolutebot",
+   "rictuschess",
+   "robodoxadrez",
    "rodent-iv",
    "rodent-v",
    "rodrisala-bot",
@@ -9540,6 +9540,7 @@
    "rustyrival",
    "s1hn",
    "sableengine",
+   "sacrifice-engine",
    "sandalbot",
    "sargon-1ply",
    "sargon-2ply",
@@ -9559,7 +9560,6 @@
    "sim3million",
    "simple-bot",
    "simpleeval",
-   "sinopiabot",
    "sisyphosbot",
    "smartysprout",
    "solobot",
@@ -9576,7 +9576,6 @@
    "streamervschat",
    "stroberibot",
    "stronggoliath",
-   "stuchessengine",
    "stupidfishbotbydscs",
    "styx_reckless",
    "sudo12345",
@@ -9617,6 +9616,7 @@
    "twitchplayschess67",
    "ultrabrick",
    "unimark",
+   "uochess",
    "ursus_bot",
    "usunfish",
    "usunfish-l0",
@@ -9633,11 +9633,11 @@
    "vidbot",
    "vietnamesecoffee",
    "virutor",
+   "vnamebotv1",
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
    "walpurti",
-   "wedge_engine",
    "weiawaga",
    "wizard_bot",
    "worstfish",
