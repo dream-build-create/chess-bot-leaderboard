@@ -437,7 +437,7 @@
   },
   "arkiplayschess": {
    "first_seen": "2026-09-27",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "ArkiPlaysChess"
   },
   "arniememorialbot": {
@@ -1917,7 +1917,7 @@
   },
   "cordmass": {
    "first_seen": "2026-12-18",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "cordmass"
   },
   "cosettebot": {
@@ -3247,7 +3247,7 @@
   },
   "griffenginebot": {
    "first_seen": "2026-12-30",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-02",
    "username": "GriffEngineBot"
   },
   "grindfish": {
@@ -3762,7 +3762,7 @@
   },
   "jdva-ci": {
    "first_seen": "2026-12-31",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-02",
    "username": "JdVA-CI"
   },
   "jembok": {
@@ -4602,7 +4602,7 @@
   },
   "louischess48-6k": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-28",
+   "last_online": "2027-01-02",
    "username": "LouisChess48-6K"
   },
   "lowhangingfruits": {
@@ -7687,7 +7687,7 @@
   },
   "storchbot": {
    "first_seen": "2026-12-31",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "StorchBOT"
   },
   "stormbot": {
@@ -9122,7 +9122,7 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-02T02:43:08Z",
+  "checked_at": "2027-01-02T03:43:30Z",
   "ids": [
    "aaa_bot",
    "abcd_engine",
@@ -9140,7 +9140,6 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
-   "allrustbot",
    "alphazizobot",
    "anak-bot",
    "angela_eng",
@@ -9151,10 +9150,12 @@
    "aoi-flow",
    "aposeij",
    "arkchessbot",
+   "arkiplayschess",
    "arniememorialbot",
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "babyshark_bot",
@@ -9211,8 +9212,6 @@
    "checkmatrixqr",
    "cheng-4",
    "cheng-4-nn",
-   "chess_set_manager",
-   "chessai4f",
    "chessbook-1",
    "chesschildren",
    "chessdirbek",
@@ -9228,7 +9227,6 @@
    "chuckmate_bot",
    "cinder-bot",
    "classical-leela",
-   "claude_opus_5dot6",
    "cloudia-chess",
    "clown1331bot",
    "clrsrc_lc0",
@@ -9237,6 +9235,7 @@
    "compact256",
    "confidencebuilder",
    "cookiebot711",
+   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -9265,7 +9264,6 @@
    "devilfishzero",
    "devilfishzerotwo",
    "disrespect_fish",
-   "dot-idk-sfbot",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
@@ -9290,7 +9288,6 @@
    "fay3z7778_bot",
    "felipe_bot_53",
    "fetacompli",
-   "fischerzeroengine",
    "fivedollarmcu",
    "flipperstheseal",
    "flounderbot",
@@ -9313,6 +9310,7 @@
    "grail-bot",
    "grandmasters_1",
    "greatflash",
+   "griffenginebot",
    "grindfish",
    "guitarfish-engine",
    "halcyonbot",
@@ -9338,6 +9336,7 @@
    "jangine",
    "jass_b628",
    "jaxman_n",
+   "jdva-ci",
    "jibbby",
    "jjugle",
    "joan_clone",
@@ -9388,9 +9387,12 @@
    "lingyunchess",
    "little-0",
    "littlepatricia",
+   "littleply",
    "llmate",
+   "louischess48-6k",
    "lowhangingfruits",
    "lukebot",
+   "lumenengine",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
@@ -9440,7 +9442,6 @@
    "mrada6",
    "mrcoachbot",
    "mrdeepseekgpt",
-   "mrtonnerre",
    "mudskipperbot",
    "muralwingsbot",
    "mychessjava",
@@ -9465,7 +9466,6 @@
    "ojdaw",
    "ojdaw1",
    "onechessbot",
-   "onlytherules256",
    "ovaltable",
    "pacu_bot",
    "pangubot",
@@ -9486,7 +9486,6 @@
    "philidor-142m",
    "philidra",
    "pi0w",
-   "picosargon",
    "piebot",
    "pifishbob",
    "piglet_engine",
@@ -9548,19 +9547,20 @@
    "simple-bot",
    "simpleeval",
    "sinopiabot",
+   "sisyphosbot",
    "sketchmate-bot",
    "smartysprout",
    "solobot",
    "springerbot",
    "squarefish-900",
    "stardustengine",
-   "stargazerengine",
    "stickshark99",
    "stoatbot",
    "stockdory",
    "stockfishlowdepth",
    "stockfishroulettebot",
    "stonechessgo",
+   "storchbot",
    "streamervschat",
    "stroberibot",
    "stronggoliath",
