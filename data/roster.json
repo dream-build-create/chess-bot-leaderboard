@@ -452,7 +452,7 @@
   },
   "arsbot": {
    "first_seen": "2026-12-17",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-02",
    "username": "ArsBot"
   },
   "arsenic_bot": {
@@ -1407,7 +1407,7 @@
   },
   "chatgpt5_5": {
    "first_seen": "2026-10-04",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "chatgpt5_5"
   },
   "chatgpt6_chess": {
@@ -2687,7 +2687,7 @@
   },
   "excellbot": {
    "first_seen": "2026-12-16",
-   "last_online": "2026-12-24",
+   "last_online": "2027-01-02",
    "username": "ExcellBot"
   },
   "extrapawncom": {
@@ -3667,7 +3667,7 @@
   },
   "ironfang": {
    "first_seen": "2026-10-24",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Ironfang"
   },
   "ironrook_bot": {
@@ -5342,7 +5342,7 @@
   },
   "musashi-thebot": {
    "first_seen": "2026-09-28",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Musashi-thebot"
   },
   "musebotrafa": {
@@ -6422,7 +6422,7 @@
   },
   "quirkafleeg-pc": {
    "first_seen": "2026-11-03",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Quirkafleeg-PC"
   },
   "quirkafleeg-zx128k": {
@@ -7987,12 +7987,12 @@
   },
   "tente-v2": {
    "first_seen": "2026-11-09",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Tente-V2"
   },
   "tente8x": {
    "first_seen": "2026-10-27",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Tente8x"
   },
   "terconari": {
@@ -9132,9 +9132,8 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-02T05:43:08Z",
+  "checked_at": "2027-01-02T06:43:09Z",
   "ids": [
-   "aaa_bot",
    "abcd_engine",
    "aconcaguabot",
    "acuti",
@@ -9162,11 +9161,12 @@
    "aoi-flow",
    "aposeij",
    "arkchessbot",
+   "arkiplayschess",
    "arniememorialbot",
+   "arsbot",
    "artidigm_research",
    "athena-chessbot",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "babyshark_bot",
@@ -9218,6 +9218,7 @@
    "catriever",
    "cce_v2",
    "charibot",
+   "chatgpt5_5",
    "chatplayschess247",
    "checkmatrixqr",
    "cheng-4",
@@ -9250,7 +9251,6 @@
    "croco_bot",
    "croco_little_bot",
    "crocodile_bot",
-   "cssm_test",
    "dala-1100",
    "dala-1300",
    "dala-1600",
@@ -9275,7 +9275,6 @@
    "devilfishzero",
    "devilfishzerotwo",
    "disrespect_fish",
-   "dot-idk-sfbot",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
@@ -9292,6 +9291,7 @@
    "esperimental",
    "eubos",
    "evilsmooch",
+   "excellbot",
    "fairytailregimebot",
    "falconengine",
    "fathzer-jchess",
@@ -9310,7 +9310,6 @@
    "garbobot",
    "geotsibot",
    "germaz",
-   "ghidorah_x",
    "giffibot",
    "gjingolf",
    "gnu4u",
@@ -9341,8 +9340,10 @@
    "imacg3-400mhz",
    "incipit_bot",
    "instant500elo",
+   "ironfang",
    "ironrook_bot",
    "iskelt-corax",
+   "jamchess_app",
    "jangine",
    "jass_b628",
    "jaxman_n",
@@ -9370,7 +9371,6 @@
    "koi_engine",
    "kopyto_dev",
    "kybot",
-   "kyrod-bot",
    "lambdaloopers_bot",
    "lamprook",
    "lantern_version01",
@@ -9452,7 +9452,7 @@
    "mrcoachbot",
    "mrdeepseekgpt",
    "mudskipperbot",
-   "muralwingsbot",
+   "musashi-thebot",
    "mychessjava",
    "nanozeroorg",
    "ndr1sn",
@@ -9511,12 +9511,11 @@
    "puisne",
    "pulsepatzer",
    "pypassant",
+   "quirkafleeg-pc",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
    "rachiep",
-   "ragozin2",
-   "randomkerbal",
    "raspfish",
    "rastahippo",
    "ratsu-bot",
@@ -9585,6 +9584,8 @@
    "t1n1",
    "tandavbot",
    "taudambot",
+   "tente-v2",
+   "tente8x",
    "territorybot",
    "the_chessmaster_3000",
    "therunnerb0t",
@@ -9630,7 +9631,6 @@
    "voigtsbach",
    "vortex_bot",
    "vortexaurafarm",
-   "walleye_bot",
    "walpurti",
    "wedge_engine",
    "weiawaga",
