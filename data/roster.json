@@ -77,7 +77,7 @@
   },
   "adi_chess_engine": {
    "first_seen": "2026-12-31",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "adi_chess_engine"
   },
   "admete_bot": {
@@ -577,7 +577,7 @@
   },
   "azally": {
    "first_seen": "2026-11-26",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "AZALLY"
   },
   "azchess-1": {
@@ -987,7 +987,7 @@
   },
   "bot_schuh": {
    "first_seen": "2026-12-29",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Bot_Schuh"
   },
   "bot_stockfish13": {
@@ -1242,7 +1242,7 @@
   },
   "cakrawala_x": {
    "first_seen": "2026-12-27",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Cakrawala_X"
   },
   "calciumengine": {
@@ -2315,6 +2315,11 @@
    "last_online": "2026-12-20",
    "username": "DorukBot"
   },
+  "dot-idk-sfbot": {
+   "first_seen": "2027-01-02",
+   "last_online": "2027-01-02",
+   "username": "dot-idk-sfbot"
+  },
   "dottedch": {
    "first_seen": "2026-12-21",
    "last_online": "2026-12-21",
@@ -2727,7 +2732,7 @@
   },
   "fay3z7778_bot": {
    "first_seen": "2026-12-29",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "fay3z7778_Bot"
   },
   "fayefish": {
@@ -4527,7 +4532,7 @@
   },
   "littleply": {
    "first_seen": "2026-10-28",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "littleply"
   },
   "livefishbot": {
@@ -4702,7 +4707,7 @@
   },
   "magic11bot_coach": {
    "first_seen": "2026-10-01",
-   "last_online": "2026-12-31",
+   "last_online": "2027-01-02",
    "username": "Magic11bot_Coach"
   },
   "magicmanic": {
@@ -7252,7 +7257,7 @@
   },
   "sisyphosbot": {
    "first_seen": "2026-12-30",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "sisyphosbot"
   },
   "sisyphus-engine": {
@@ -9107,12 +9112,13 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-02T00:43:07Z",
+  "checked_at": "2027-01-02T01:43:08Z",
   "ids": [
    "aaa_bot",
    "abcd_engine",
    "aconcaguabot",
    "acuti",
+   "adi_chess_engine",
    "aegis-chess-engine",
    "aetherbot",
    "aethertal_bot",
@@ -9138,10 +9144,10 @@
    "arkchessbot",
    "arniememorialbot",
    "artidigm_research",
-   "ashasevidence",
    "athena-chessbot",
    "axiom-engine",
    "axiom_bot",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "babyshark_bot",
@@ -9172,13 +9178,14 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
-   "botkingteam33",
+   "bot_schuh",
    "bottios",
    "bretemabot",
    "brs-nano",
    "bubblebot2",
    "bytefish",
    "cadabrabot",
+   "cakrawala_x",
    "calibanbot",
    "calvinbot9000",
    "cannotcheckmateme",
@@ -9231,7 +9238,6 @@
    "dala-700",
    "dala-900",
    "danerdbot",
-   "darkdayonip",
    "darkelectronbot",
    "darkonweakbot",
    "darwin-chess-bot",
@@ -9249,6 +9255,7 @@
    "devilfishzero",
    "devilfishzerotwo",
    "disrespect_fish",
+   "dot-idk-sfbot",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
@@ -9270,6 +9277,7 @@
    "falconengine",
    "fathzer-jchess",
    "fatihbot",
+   "fay3z7778_bot",
    "felipe_bot_53",
    "fetacompli",
    "fischerzeroengine",
@@ -9368,14 +9376,15 @@
    "lingyunchess",
    "little-0",
    "littlepatricia",
+   "littleply",
    "llmate",
    "lowhangingfruits",
    "lukebot",
-   "lumenengine",
    "luminexbot",
    "lunaenginechess",
    "lynx_bot",
    "maello_bot",
+   "magic11bot_coach",
    "mahixbot",
    "maia1",
    "maia3-79m_1000",
@@ -9487,7 +9496,6 @@
    "r0bspierre",
    "radianceengine",
    "randomkerbal",
-   "rapidplayero",
    "raspfish",
    "rastahippo",
    "ratsu-bot",
@@ -9521,17 +9529,16 @@
    "scipio-bot",
    "seitogakatsu",
    "sharptools",
-   "shayanytbot",
    "shrevenbot",
    "silasly",
    "silitho",
    "sim3million",
    "simple-bot",
    "simpleeval",
+   "sisyphosbot",
    "smartysprout",
    "solidor59",
    "solobot",
-   "spiderbotchess",
    "springerbot",
    "squarefish-900",
    "stardustengine",
@@ -9564,7 +9571,6 @@
    "therunnerb0t",
    "thunfisch-bot",
    "tilapiabot",
-   "to299d",
    "togaii",
    "tomasdfgh",
    "tomokonn",
@@ -9619,8 +9625,7 @@
    "zenorite",
    "zeroplychess",
    "zhugeliangbot",
-   "zion-bot",
-   "zoo_amrica"
+   "zion-bot"
   ]
  },
  "schema_version": 1
