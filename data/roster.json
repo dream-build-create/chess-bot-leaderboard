@@ -515,6 +515,11 @@
    "last_online": "2027-01-02",
    "username": "Athena-ChessBot"
   },
+  "atlasknightbot27": {
+   "first_seen": "2027-01-02",
+   "last_online": "2027-01-02",
+   "username": "AtlasKnightBot27"
+  },
   "atomicenginev1": {
    "first_seen": "2026-09-28",
    "last_online": "2026-12-31",
@@ -1117,7 +1122,7 @@
   },
   "brillo-bot": {
    "first_seen": "2026-12-31",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "brillo-bot"
   },
   "brotula": {
@@ -1562,7 +1567,7 @@
   },
   "chessebot": {
    "first_seen": "2026-12-19",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "ChesseBot"
   },
   "chessgeniusbot": {
@@ -3662,7 +3667,7 @@
   },
   "ironrook_bot": {
    "first_seen": "2026-12-13",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "IronRook_Bot"
   },
   "ironrooks": {
@@ -4272,7 +4277,7 @@
   },
   "lantern_bot": {
    "first_seen": "2026-10-15",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Lantern_BOT"
   },
   "lantern_version01": {
@@ -8092,7 +8097,7 @@
   },
   "thousandatom": {
    "first_seen": "2026-12-24",
-   "last_online": "2026-12-25",
+   "last_online": "2027-01-02",
    "username": "thousandatom"
   },
   "throrbjorn": {
@@ -9122,7 +9127,7 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-02T03:43:30Z",
+  "checked_at": "2027-01-02T04:43:07Z",
   "ids": [
    "aaa_bot",
    "abcd_engine",
@@ -9140,6 +9145,7 @@
    "aliceshiro",
    "alieknek",
    "alliethechessbot",
+   "allrustbot",
    "alphazizobot",
    "anak-bot",
    "angela_eng",
@@ -9150,12 +9156,11 @@
    "aoi-flow",
    "aposeij",
    "arkchessbot",
-   "arkiplayschess",
    "arniememorialbot",
    "artidigm_research",
    "athena-chessbot",
+   "atlasknightbot27",
    "axiom_bot",
-   "azally",
    "b0ldpilot",
    "baby_eubos",
    "babyshark_bot",
@@ -9171,7 +9176,6 @@
    "bfiedler-bot",
    "bhaaibot",
    "bitbitbot",
-   "black-icebot",
    "bleedtheking",
    "blobfish-bot",
    "bloodybot",
@@ -9188,9 +9192,9 @@
    "bot5551",
    "bot64jaques",
    "bot_adario",
-   "bot_schuh",
    "bottios",
    "bretemabot",
+   "brillo-bot",
    "brs-nano",
    "bubblebot2",
    "bytefish",
@@ -9212,9 +9216,11 @@
    "checkmatrixqr",
    "cheng-4",
    "cheng-4-nn",
+   "chess_set_manager",
    "chessbook-1",
    "chesschildren",
    "chessdirbek",
+   "chessebot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -9235,7 +9241,6 @@
    "compact256",
    "confidencebuilder",
    "cookiebot711",
-   "cordmass",
    "craftyuci",
    "croco_bot",
    "croco_little_bot",
@@ -9264,6 +9269,7 @@
    "devilfishzero",
    "devilfishzerotwo",
    "disrespect_fish",
+   "dot-idk-sfbot",
    "dravox",
    "drawfish-reborn",
    "drewschessmachine",
@@ -9288,6 +9294,7 @@
    "fay3z7778_bot",
    "felipe_bot_53",
    "fetacompli",
+   "fischerzeroengine",
    "fivedollarmcu",
    "flipperstheseal",
    "flounderbot",
@@ -9310,9 +9317,7 @@
    "grail-bot",
    "grandmasters_1",
    "greatflash",
-   "griffenginebot",
    "grindfish",
-   "guitarfish-engine",
    "halcyonbot",
    "hardrok",
    "hemorook",
@@ -9331,8 +9336,8 @@
    "imacg3-400mhz",
    "incipit_bot",
    "instant500elo",
+   "ironrook_bot",
    "iskelt-corax",
-   "jamchess_app",
    "jangine",
    "jass_b628",
    "jaxman_n",
@@ -9348,7 +9353,6 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
-   "karl-engine-v1",
    "karpsen",
    "kavinengine",
    "kbelludoo",
@@ -9362,6 +9366,7 @@
    "kybot",
    "lambdaloopers_bot",
    "lamprook",
+   "lantern_bot",
    "lantern_version01",
    "latrunculi-bot",
    "laura-bot",
@@ -9384,10 +9389,8 @@
    "levymaia",
    "likeawizard-bot",
    "lilitbot",
-   "lingyunchess",
    "little-0",
    "littlepatricia",
-   "littleply",
    "llmate",
    "louischess48-6k",
    "lowhangingfruits",
@@ -9486,6 +9489,7 @@
    "philidor-142m",
    "philidra",
    "pi0w",
+   "picosargon",
    "piebot",
    "pifishbob",
    "piglet_engine",
@@ -9580,6 +9584,7 @@
    "territorybot",
    "the_chessmaster_3000",
    "therunnerb0t",
+   "thousandatom",
    "thunfisch-bot",
    "tilapiabot",
    "togaii",
