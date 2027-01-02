@@ -2000,6 +2000,11 @@
    "last_online": "2027-01-02",
    "username": "CSchessmsx"
   },
+  "cssm_test": {
+   "first_seen": "2027-01-02",
+   "last_online": "2027-01-02",
+   "username": "CSSM_test"
+  },
   "cutebot": {
    "first_seen": "2026-09-27",
    "last_online": "2026-11-14",
@@ -3092,7 +3097,7 @@
   },
   "ghidorah_x": {
    "first_seen": "2026-09-27",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "Ghidorah_X"
   },
   "gianglmao": {
@@ -4237,7 +4242,7 @@
   },
   "kyrod-bot": {
    "first_seen": "2027-01-01",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "kyrod-bot"
   },
   "l1nc3": {
@@ -6182,7 +6187,7 @@
   },
   "playmarius": {
    "first_seen": "2026-09-27",
-   "last_online": "2026-12-30",
+   "last_online": "2027-01-02",
    "username": "PlayMarius"
   },
   "playmimir": {
@@ -6482,7 +6487,7 @@
   },
   "ragozin2": {
    "first_seen": "2027-01-01",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "RagoZin2"
   },
   "randmaster_bot": {
@@ -7832,7 +7837,7 @@
   },
   "sunsnake-teensy": {
    "first_seen": "2027-01-01",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "sunsnake-teensy"
   },
   "superdalix": {
@@ -8222,7 +8227,7 @@
   },
   "torres3mcu": {
    "first_seen": "2026-12-11",
-   "last_online": "2027-01-01",
+   "last_online": "2027-01-02",
    "username": "torreS3MCU"
   },
   "traductus_chess_bot": {
@@ -9127,11 +9132,12 @@
   }
  },
  "online": {
-  "checked_at": "2027-01-02T04:43:07Z",
+  "checked_at": "2027-01-02T05:43:08Z",
   "ids": [
    "aaa_bot",
    "abcd_engine",
    "aconcaguabot",
+   "acuti",
    "adi_chess_engine",
    "aegis-chess-engine",
    "aetherbot",
@@ -9159,8 +9165,8 @@
    "arniememorialbot",
    "artidigm_research",
    "athena-chessbot",
-   "atlasknightbot27",
    "axiom_bot",
+   "azally",
    "b0ldpilot",
    "baby_eubos",
    "babyshark_bot",
@@ -9220,7 +9226,6 @@
    "chessbook-1",
    "chesschildren",
    "chessdirbek",
-   "chessebot",
    "chessiverse_ethan",
    "chessiverse_luc",
    "chessiverse_pawnza",
@@ -9245,6 +9250,7 @@
    "croco_bot",
    "croco_little_bot",
    "crocodile_bot",
+   "cssm_test",
    "dala-1100",
    "dala-1300",
    "dala-1600",
@@ -9285,7 +9291,6 @@
    "esperengine",
    "esperimental",
    "eubos",
-   "evilmittensbot",
    "evilsmooch",
    "fairytailregimebot",
    "falconengine",
@@ -9305,6 +9310,7 @@
    "garbobot",
    "geotsibot",
    "germaz",
+   "ghidorah_x",
    "giffibot",
    "gjingolf",
    "gnu4u",
@@ -9319,7 +9325,6 @@
    "greatflash",
    "grindfish",
    "halcyonbot",
-   "hardrok",
    "hemorook",
    "homoludensbot",
    "honzovy-sachy",
@@ -9353,6 +9358,7 @@
    "justbot-v1",
    "kagisane",
    "kahunabot",
+   "karl-engine-v1",
    "karpsen",
    "kavinengine",
    "kbelludoo",
@@ -9364,9 +9370,9 @@
    "koi_engine",
    "kopyto_dev",
    "kybot",
+   "kyrod-bot",
    "lambdaloopers_bot",
    "lamprook",
-   "lantern_bot",
    "lantern_version01",
    "latrunculi-bot",
    "laura-bot",
@@ -9494,6 +9500,7 @@
    "pifishbob",
    "piglet_engine",
    "playagainstmybot",
+   "playmarius",
    "ponderbot",
    "potential_engine",
    "prokopakop",
@@ -9504,12 +9511,11 @@
    "puisne",
    "pulsepatzer",
    "pypassant",
-   "queensgambot",
    "quirkafleeg-zx48k",
    "quirkafleeg-zxnext",
    "r0bspierre",
    "rachiep",
-   "radianceengine",
+   "ragozin2",
    "randomkerbal",
    "raspfish",
    "rastahippo",
@@ -9525,14 +9531,11 @@
    "rodrisala-bot",
    "rookiemaia",
    "rosaliaxadrez",
-   "rp2350-elo",
    "rudim-bot",
-   "rust-in-pieces",
    "rust-in-pieces-nnue",
    "rustyrival",
    "s1hn",
    "sableengine",
-   "sandalbot",
    "sargon-1ply",
    "sargon-2ply",
    "sargon-3ply",
@@ -9575,6 +9578,7 @@
    "sunfish-nnue-engine",
    "sunfish_rs_v2",
    "sunsnake-engine",
+   "sunsnake-teensy",
    "sxphia",
    "sybaibot",
    "sykorabot",
@@ -9591,6 +9595,7 @@
    "tomasdfgh",
    "tomokonn",
    "topasbot",
+   "torres3mcu",
    "traductus_chess_bot",
    "trainer-bot",
    "trenerhetman",
